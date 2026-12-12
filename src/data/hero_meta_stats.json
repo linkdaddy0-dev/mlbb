@@ -13,7 +13,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_087f15d931d74f75b577f5aff372ce25.png",
     "win_rate": 57.6,
     "pick_rate": 0.45,
-    "ban_rate": 39.67,
+    "ban_rate": 39.58,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Masha guide videos",
@@ -120,34 +120,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 58.6,
+          "win_rate": 58.62,
           "pick_rate": 0.46,
-          "ban_rate": 40.46
+          "ban_rate": 40.31
         },
         "9": {
-          "win_rate": 58.93,
+          "win_rate": 58.96,
           "pick_rate": 0.64,
-          "ban_rate": 65.38
+          "ban_rate": 64.95
         },
         "8": {
-          "win_rate": 58.97,
-          "pick_rate": 0.39,
-          "ban_rate": 26.94
+          "win_rate": 58.93,
+          "pick_rate": 0.38,
+          "ban_rate": 26.03
         },
         "7": {
-          "win_rate": 57.52,
-          "pick_rate": 0.25,
-          "ban_rate": 11.62
+          "win_rate": 57.51,
+          "pick_rate": 0.24,
+          "ban_rate": 11.32
         },
         "6": {
-          "win_rate": 55.65,
-          "pick_rate": 0.17,
-          "ban_rate": 3.49
+          "win_rate": 55.58,
+          "pick_rate": 0.16,
+          "ban_rate": 3.4
         },
         "5": {
-          "win_rate": 52.68,
+          "win_rate": 52.63,
           "pick_rate": 0.13,
-          "ban_rate": 1.27
+          "ban_rate": 1.26
         }
       }
     },
@@ -273,34 +273,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 52.27,
+          "win_rate": 52.26,
           "pick_rate": 0.57,
-          "ban_rate": 0.56
+          "ban_rate": 0.57
         },
         "9": {
-          "win_rate": 51.94,
+          "win_rate": 51.93,
           "pick_rate": 0.44,
           "ban_rate": 0.15
         },
         "8": {
-          "win_rate": 52.37,
+          "win_rate": 52.36,
           "pick_rate": 0.61,
-          "ban_rate": 0.49
+          "ban_rate": 0.5
         },
         "7": {
           "win_rate": 52.72,
-          "pick_rate": 0.69,
-          "ban_rate": 0.86
+          "pick_rate": 0.7,
+          "ban_rate": 0.87
         },
         "6": {
-          "win_rate": 52.44,
+          "win_rate": 52.43,
           "pick_rate": 0.79,
-          "ban_rate": 1.41
+          "ban_rate": 1.42
         },
         "5": {
           "win_rate": 52.45,
           "pick_rate": 0.8,
-          "ban_rate": 2.33
+          "ban_rate": 2.35
         }
       }
     },
@@ -319,7 +319,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_088134981d9d9753f9d77648c0361fa3.png",
     "win_rate": 48.88,
     "pick_rate": 0.65,
-    "ban_rate": 35.72,
+    "ban_rate": 35.49,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Gloo guide videos",
@@ -426,34 +426,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 51.58,
-          "pick_rate": 0.66,
-          "ban_rate": 38.04
+          "win_rate": 51.61,
+          "pick_rate": 0.65,
+          "ban_rate": 37.68
         },
         "9": {
-          "win_rate": 50.17,
-          "pick_rate": 0.76,
-          "ban_rate": 34.96
+          "win_rate": 50.21,
+          "pick_rate": 0.75,
+          "ban_rate": 34.64
         },
         "8": {
-          "win_rate": 52.96,
-          "pick_rate": 0.63,
-          "ban_rate": 48.65
+          "win_rate": 53.03,
+          "pick_rate": 0.62,
+          "ban_rate": 48.3
         },
         "7": {
-          "win_rate": 54.13,
+          "win_rate": 54.17,
           "pick_rate": 0.56,
-          "ban_rate": 48.1
+          "ban_rate": 47.76
         },
         "6": {
-          "win_rate": 54.18,
+          "win_rate": 54.23,
           "pick_rate": 0.5,
-          "ban_rate": 33.42
+          "ban_rate": 33.09
         },
         "5": {
-          "win_rate": 54.1,
+          "win_rate": 54.14,
           "pick_rate": 0.35,
-          "ban_rate": 14.86
+          "ban_rate": 14.71
         }
       }
     },
@@ -472,7 +472,7 @@
     "cover_thumb": "/assets/banners/hero_132.webp",
     "win_rate": 37.48,
     "pick_rate": 0.26,
-    "ban_rate": 45.29,
+    "ban_rate": 45.36,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Marcel guide videos",
@@ -579,32 +579,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 57.08,
+          "win_rate": 57.04,
           "pick_rate": 0.27,
-          "ban_rate": 44.46
+          "ban_rate": 44.53
         },
         "9": {
-          "win_rate": 56.98,
-          "pick_rate": 0.36,
-          "ban_rate": 69.32
+          "win_rate": 56.95,
+          "pick_rate": 0.35,
+          "ban_rate": 69.18
         },
         "8": {
-          "win_rate": 57.77,
-          "pick_rate": 0.25,
-          "ban_rate": 33.27
+          "win_rate": 57.73,
+          "pick_rate": 0.24,
+          "ban_rate": 32.72
         },
         "7": {
-          "win_rate": 57.12,
+          "win_rate": 57.11,
           "pick_rate": 0.17,
-          "ban_rate": 15.87
+          "ban_rate": 15.67
         },
         "6": {
-          "win_rate": 56.44,
+          "win_rate": 56.38,
           "pick_rate": 0.11,
-          "ban_rate": 5.38
+          "ban_rate": 5.32
         },
         "5": {
-          "win_rate": 55.36,
+          "win_rate": 55.34,
           "pick_rate": 0.06,
           "ban_rate": 1.81
         }
@@ -733,34 +733,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 53.69,
+          "win_rate": 53.71,
           "pick_rate": 0.08,
           "ban_rate": 0.21
         },
         "9": {
-          "win_rate": 52.64,
+          "win_rate": 52.7,
           "pick_rate": 0.08,
           "ban_rate": 0.16
         },
         "8": {
-          "win_rate": 54.79,
+          "win_rate": 54.85,
           "pick_rate": 0.08,
           "ban_rate": 0.2
         },
         "7": {
-          "win_rate": 55.33,
+          "win_rate": 55.34,
           "pick_rate": 0.07,
           "ban_rate": 0.24
         },
         "6": {
-          "win_rate": 55.34,
+          "win_rate": 55.31,
           "pick_rate": 0.06,
           "ban_rate": 0.27
         },
         "5": {
-          "win_rate": 54.67,
+          "win_rate": 54.63,
           "pick_rate": 0.03,
-          "ban_rate": 0.51
+          "ban_rate": 0.52
         }
       }
     },
@@ -778,8 +778,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_aa86eb7d1c6db212d6cfd3921a8dfab2.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_aa86eb7d1c6db212d6cfd3921a8dfab2.png",
     "win_rate": 47.69,
-    "pick_rate": 2.47,
-    "ban_rate": 4.13,
+    "pick_rate": 2.46,
+    "ban_rate": 4.14,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Hanabi guide videos",
@@ -886,34 +886,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 52.96,
+          "win_rate": 52.97,
           "pick_rate": 2.44,
-          "ban_rate": 4.1
+          "ban_rate": 4.11
         },
         "9": {
-          "win_rate": 51.43,
+          "win_rate": 51.44,
           "pick_rate": 1.63,
-          "ban_rate": 1.67
+          "ban_rate": 1.69
         },
         "8": {
-          "win_rate": 52.64,
-          "pick_rate": 2.67,
-          "ban_rate": 4.61
+          "win_rate": 52.68,
+          "pick_rate": 2.69,
+          "ban_rate": 4.68
         },
         "7": {
-          "win_rate": 53.98,
-          "pick_rate": 3.2,
-          "ban_rate": 7.08
+          "win_rate": 54.01,
+          "pick_rate": 3.22,
+          "ban_rate": 7.14
         },
         "6": {
-          "win_rate": 54.34,
-          "pick_rate": 3.91,
-          "ban_rate": 8.82
+          "win_rate": 54.37,
+          "pick_rate": 3.92,
+          "ban_rate": 8.85
         },
         "5": {
-          "win_rate": 54.5,
+          "win_rate": 54.51,
           "pick_rate": 4.35,
-          "ban_rate": 7.56
+          "ban_rate": 7.55
         }
       }
     },
@@ -932,7 +932,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_45ea26bab973b16071fe6e3d52e18a66.png",
     "win_rate": 29.62,
     "pick_rate": 0.21,
-    "ban_rate": 4.46,
+    "ban_rate": 4.5,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Diggie guide videos",
@@ -1039,32 +1039,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 54.92,
+          "win_rate": 54.94,
           "pick_rate": 0.21,
-          "ban_rate": 4.16
+          "ban_rate": 4.2
         },
         "9": {
-          "win_rate": 55.97,
+          "win_rate": 55.98,
           "pick_rate": 0.27,
-          "ban_rate": 5.69
+          "ban_rate": 5.73
         },
         "8": {
-          "win_rate": 53.7,
+          "win_rate": 53.67,
           "pick_rate": 0.17,
           "ban_rate": 3.83
         },
         "7": {
-          "win_rate": 52.54,
+          "win_rate": 52.52,
           "pick_rate": 0.15,
-          "ban_rate": 2.84
+          "ban_rate": 2.81
         },
         "6": {
-          "win_rate": 51.47,
+          "win_rate": 51.48,
           "pick_rate": 0.11,
-          "ban_rate": 1.19
+          "ban_rate": 1.18
         },
         "5": {
-          "win_rate": 51.17,
+          "win_rate": 51.14,
           "pick_rate": 0.07,
           "ban_rate": 0.48
         }
@@ -1084,8 +1084,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_da4cfb603eab2b975aa8f7630881e3a9.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_da4cfb603eab2b975aa8f7630881e3a9.png",
     "win_rate": 52.8,
-    "pick_rate": 1.66,
-    "ban_rate": 53.95,
+    "pick_rate": 1.65,
+    "ban_rate": 54.13,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Sun guide videos",
@@ -1192,29 +1192,29 @@
       },
       "30d": {
         "101": {
-          "win_rate": 54.01,
+          "win_rate": 53.99,
           "pick_rate": 1.68,
-          "ban_rate": 50.24
+          "ban_rate": 50.77
         },
         "9": {
-          "win_rate": 52.89,
+          "win_rate": 52.84,
           "pick_rate": 1.5,
-          "ban_rate": 58.28
+          "ban_rate": 58.83
         },
         "8": {
-          "win_rate": 53.89,
-          "pick_rate": 1.81,
-          "ban_rate": 47.58
+          "win_rate": 53.91,
+          "pick_rate": 1.82,
+          "ban_rate": 48.12
         },
         "7": {
-          "win_rate": 55.26,
+          "win_rate": 55.27,
           "pick_rate": 1.97,
-          "ban_rate": 45.17
+          "ban_rate": 45.48
         },
         "6": {
           "win_rate": 55.86,
           "pick_rate": 1.89,
-          "ban_rate": 35.46
+          "ban_rate": 35.57
         },
         "5": {
           "win_rate": 55.8,
@@ -1239,7 +1239,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_92b841a4898314b3a4f1996492bb0b24.png",
     "win_rate": 47.08,
     "pick_rate": 0.62,
-    "ban_rate": 18.75,
+    "ban_rate": 18.6,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Kaja guide videos",
@@ -1347,33 +1347,33 @@
       "30d": {
         "101": {
           "win_rate": 49.67,
-          "pick_rate": 0.65,
-          "ban_rate": 19.22
+          "pick_rate": 0.64,
+          "ban_rate": 19.2
         },
         "9": {
           "win_rate": 49.71,
-          "pick_rate": 0.89,
-          "ban_rate": 29.16
+          "pick_rate": 0.88,
+          "ban_rate": 29.01
         },
         "8": {
-          "win_rate": 50.03,
-          "pick_rate": 0.54,
-          "ban_rate": 15.05
+          "win_rate": 50.02,
+          "pick_rate": 0.53,
+          "ban_rate": 14.85
         },
         "7": {
           "win_rate": 49.37,
-          "pick_rate": 0.39,
-          "ban_rate": 8.56
+          "pick_rate": 0.38,
+          "ban_rate": 8.44
         },
         "6": {
-          "win_rate": 48.79,
+          "win_rate": 48.78,
           "pick_rate": 0.26,
-          "ban_rate": 2.87
+          "ban_rate": 2.82
         },
         "5": {
-          "win_rate": 48.59,
+          "win_rate": 48.64,
           "pick_rate": 0.16,
-          "ban_rate": 0.91
+          "ban_rate": 0.9
         }
       }
     },
@@ -1392,7 +1392,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_6541be939404a7e45c28a30bd2f2aa16.png",
     "win_rate": 48.74,
     "pick_rate": 0.41,
-    "ban_rate": 3.13,
+    "ban_rate": 3.17,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Khufra guide videos",
@@ -1499,29 +1499,29 @@
       },
       "30d": {
         "101": {
-          "win_rate": 55.06,
+          "win_rate": 55.07,
           "pick_rate": 0.4,
-          "ban_rate": 2.75
+          "ban_rate": 2.8
         },
         "9": {
-          "win_rate": 55.06,
+          "win_rate": 55.08,
           "pick_rate": 0.59,
-          "ban_rate": 4.33
+          "ban_rate": 4.38
         },
         "8": {
-          "win_rate": 55.35,
+          "win_rate": 55.36,
           "pick_rate": 0.27,
-          "ban_rate": 2.02
+          "ban_rate": 2.04
         },
         "7": {
-          "win_rate": 54.62,
+          "win_rate": 54.64,
           "pick_rate": 0.18,
           "ban_rate": 0.63
         },
         "6": {
-          "win_rate": 54.71,
-          "pick_rate": 0.12,
-          "ban_rate": 0.49
+          "win_rate": 54.7,
+          "pick_rate": 0.11,
+          "ban_rate": 0.5
         },
         "5": {
           "win_rate": 55.01,
@@ -1545,7 +1545,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_fd49844ff3811155b149ea6bf67be24e.png",
     "win_rate": 33.82,
     "pick_rate": 1.0,
-    "ban_rate": 15.15,
+    "ban_rate": 15.24,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Floryn guide videos",
@@ -1652,34 +1652,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 54.04,
+          "win_rate": 54.06,
           "pick_rate": 0.98,
-          "ban_rate": 14.43
+          "ban_rate": 14.53
         },
         "9": {
-          "win_rate": 53.95,
+          "win_rate": 53.98,
           "pick_rate": 1.26,
-          "ban_rate": 14.67
+          "ban_rate": 14.83
         },
         "8": {
-          "win_rate": 54.03,
+          "win_rate": 54.04,
           "pick_rate": 0.82,
-          "ban_rate": 16.6
+          "ban_rate": 16.75
         },
         "7": {
-          "win_rate": 53.88,
-          "pick_rate": 0.7,
-          "ban_rate": 18.04
+          "win_rate": 53.87,
+          "pick_rate": 0.69,
+          "ban_rate": 18.01
         },
         "6": {
-          "win_rate": 54.57,
+          "win_rate": 54.6,
           "pick_rate": 0.59,
-          "ban_rate": 10.52
+          "ban_rate": 10.48
         },
         "5": {
-          "win_rate": 55.7,
+          "win_rate": 55.76,
           "pick_rate": 0.39,
-          "ban_rate": 3.86
+          "ban_rate": 3.85
         }
       }
     },
@@ -1805,32 +1805,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 49.99,
+          "win_rate": 50.01,
           "pick_rate": 0.26,
           "ban_rate": 0.62
         },
         "9": {
-          "win_rate": 49.96,
+          "win_rate": 49.99,
           "pick_rate": 0.31,
           "ban_rate": 0.19
         },
         "8": {
-          "win_rate": 49.92,
-          "pick_rate": 0.27,
-          "ban_rate": 0.57
+          "win_rate": 49.93,
+          "pick_rate": 0.26,
+          "ban_rate": 0.58
         },
         "7": {
-          "win_rate": 49.67,
+          "win_rate": 49.68,
           "pick_rate": 0.22,
-          "ban_rate": 1.12
+          "ban_rate": 1.13
         },
         "6": {
-          "win_rate": 50.43,
-          "pick_rate": 0.17,
-          "ban_rate": 1.57
+          "win_rate": 50.46,
+          "pick_rate": 0.16,
+          "ban_rate": 1.58
         },
         "5": {
-          "win_rate": 51.8,
+          "win_rate": 51.79,
           "pick_rate": 0.1,
           "ban_rate": 1.48
         }
@@ -1851,7 +1851,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_88b057a88cdb623936e6d9d49e081aa7.png",
     "win_rate": 50.62,
     "pick_rate": 1.34,
-    "ban_rate": 6.05,
+    "ban_rate": 6.13,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Valir guide videos",
@@ -1958,34 +1958,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 53.71,
+          "win_rate": 53.7,
           "pick_rate": 1.3,
-          "ban_rate": 5.28
+          "ban_rate": 5.37
         },
         "9": {
           "win_rate": 53.39,
-          "pick_rate": 1.31,
-          "ban_rate": 4.6
+          "pick_rate": 1.32,
+          "ban_rate": 4.71
         },
         "8": {
-          "win_rate": 53.96,
+          "win_rate": 53.97,
           "pick_rate": 1.27,
-          "ban_rate": 6.1
+          "ban_rate": 6.24
         },
         "7": {
-          "win_rate": 54.28,
-          "pick_rate": 1.32,
-          "ban_rate": 7.08
+          "win_rate": 54.26,
+          "pick_rate": 1.33,
+          "ban_rate": 7.18
         },
         "6": {
           "win_rate": 53.96,
           "pick_rate": 1.31,
-          "ban_rate": 5.53
+          "ban_rate": 5.57
         },
         "5": {
-          "win_rate": 54.07,
+          "win_rate": 54.08,
           "pick_rate": 1.1,
-          "ban_rate": 3.83
+          "ban_rate": 3.84
         }
       }
     },
@@ -2004,7 +2004,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_1582f0613b6c03e1f4f147a3da23d70a.png",
     "win_rate": 52.8,
     "pick_rate": 1.04,
-    "ban_rate": 2.49,
+    "ban_rate": 2.5,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Silvanna guide videos",
@@ -2111,29 +2111,29 @@
       },
       "30d": {
         "101": {
-          "win_rate": 51.6,
+          "win_rate": 51.62,
           "pick_rate": 1.03,
-          "ban_rate": 2.35
+          "ban_rate": 2.37
         },
         "9": {
-          "win_rate": 50.45,
-          "pick_rate": 0.63,
-          "ban_rate": 0.76
+          "win_rate": 50.49,
+          "pick_rate": 0.64,
+          "ban_rate": 0.77
         },
         "8": {
-          "win_rate": 51.38,
-          "pick_rate": 1.15,
-          "ban_rate": 2.62
+          "win_rate": 51.4,
+          "pick_rate": 1.16,
+          "ban_rate": 2.69
         },
         "7": {
-          "win_rate": 52.66,
-          "pick_rate": 1.49,
-          "ban_rate": 4.68
+          "win_rate": 52.68,
+          "pick_rate": 1.5,
+          "ban_rate": 4.74
         },
         "6": {
-          "win_rate": 52.41,
+          "win_rate": 52.4,
           "pick_rate": 1.72,
-          "ban_rate": 5.39
+          "ban_rate": 5.44
         },
         "5": {
           "win_rate": 52.1,
@@ -2264,34 +2264,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 49.92,
-          "pick_rate": 0.42,
-          "ban_rate": 1.29
+          "win_rate": 50.19,
+          "pick_rate": 0.39,
+          "ban_rate": 1.12
         },
         "9": {
-          "win_rate": 48.61,
-          "pick_rate": 0.39,
-          "ban_rate": 1.24
+          "win_rate": 48.96,
+          "pick_rate": 0.36,
+          "ban_rate": 1.05
         },
         "8": {
-          "win_rate": 50.47,
-          "pick_rate": 0.46,
-          "ban_rate": 1.68
+          "win_rate": 50.73,
+          "pick_rate": 0.42,
+          "ban_rate": 1.44
         },
         "7": {
-          "win_rate": 51.07,
-          "pick_rate": 0.46,
-          "ban_rate": 1.47
+          "win_rate": 51.25,
+          "pick_rate": 0.44,
+          "ban_rate": 1.34
         },
         "6": {
-          "win_rate": 51.72,
-          "pick_rate": 0.46,
-          "ban_rate": 0.99
+          "win_rate": 51.87,
+          "pick_rate": 0.45,
+          "ban_rate": 0.93
         },
         "5": {
-          "win_rate": 52.37,
-          "pick_rate": 0.35,
-          "ban_rate": 0.67
+          "win_rate": 52.46,
+          "pick_rate": 0.34,
+          "ban_rate": 0.65
         }
       }
     },
@@ -2310,7 +2310,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_29fa60e268304ff61fce131a158e0ad2.png",
     "win_rate": 49.05,
     "pick_rate": 1.58,
-    "ban_rate": 56.16,
+    "ban_rate": 56.14,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Belerick guide videos",
@@ -2417,34 +2417,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 51.99,
+          "win_rate": 52.01,
           "pick_rate": 1.62,
-          "ban_rate": 56.0
+          "ban_rate": 56.02
         },
         "9": {
-          "win_rate": 50.45,
-          "pick_rate": 1.7,
-          "ban_rate": 56.77
+          "win_rate": 50.48,
+          "pick_rate": 1.69,
+          "ban_rate": 56.86
         },
         "8": {
-          "win_rate": 52.19,
-          "pick_rate": 1.48,
-          "ban_rate": 62.68
+          "win_rate": 52.26,
+          "pick_rate": 1.47,
+          "ban_rate": 62.7
         },
         "7": {
-          "win_rate": 53.83,
+          "win_rate": 53.88,
           "pick_rate": 1.41,
-          "ban_rate": 62.07
+          "ban_rate": 62.0
         },
         "6": {
-          "win_rate": 55.01,
+          "win_rate": 55.04,
           "pick_rate": 1.67,
-          "ban_rate": 47.94
+          "ban_rate": 47.8
         },
         "5": {
-          "win_rate": 55.73,
+          "win_rate": 55.75,
           "pick_rate": 1.77,
-          "ban_rate": 26.55
+          "ban_rate": 26.44
         }
       }
     },
@@ -2570,32 +2570,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 50.33,
+          "win_rate": 50.35,
           "pick_rate": 0.13,
           "ban_rate": 0.09
         },
         "9": {
-          "win_rate": 49.07,
+          "win_rate": 49.1,
           "pick_rate": 0.15,
-          "ban_rate": 0.06
+          "ban_rate": 0.07
         },
         "8": {
-          "win_rate": 51.76,
+          "win_rate": 51.85,
           "pick_rate": 0.12,
           "ban_rate": 0.1
         },
         "7": {
-          "win_rate": 52.34,
+          "win_rate": 52.43,
           "pick_rate": 0.11,
           "ban_rate": 0.13
         },
         "6": {
-          "win_rate": 52.88,
+          "win_rate": 52.86,
           "pick_rate": 0.09,
           "ban_rate": 0.12
         },
         "5": {
-          "win_rate": 52.42,
+          "win_rate": 52.43,
           "pick_rate": 0.06,
           "ban_rate": 0.12
         }
@@ -2616,8 +2616,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_1d1c6132b7cb0a2031972d45029967db.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_1d1c6132b7cb0a2031972d45029967db.png",
     "win_rate": 43.17,
-    "pick_rate": 0.98,
-    "ban_rate": 9.63,
+    "pick_rate": 0.97,
+    "ban_rate": 9.64,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Minotaur guide videos",
@@ -2724,34 +2724,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 54.03,
-          "pick_rate": 1.01,
-          "ban_rate": 9.2
+          "win_rate": 54.04,
+          "pick_rate": 1.0,
+          "ban_rate": 9.25
         },
         "9": {
-          "win_rate": 53.64,
-          "pick_rate": 1.32,
-          "ban_rate": 10.34
+          "win_rate": 53.66,
+          "pick_rate": 1.31,
+          "ban_rate": 10.36
         },
         "8": {
-          "win_rate": 54.78,
-          "pick_rate": 0.91,
-          "ban_rate": 8.81
+          "win_rate": 54.8,
+          "pick_rate": 0.9,
+          "ban_rate": 8.87
         },
         "7": {
-          "win_rate": 55.07,
-          "pick_rate": 0.66,
-          "ban_rate": 9.43
+          "win_rate": 55.09,
+          "pick_rate": 0.65,
+          "ban_rate": 9.47
         },
         "6": {
-          "win_rate": 54.85,
+          "win_rate": 54.86,
           "pick_rate": 0.48,
-          "ban_rate": 6.57
+          "ban_rate": 6.6
         },
         "5": {
-          "win_rate": 53.71,
+          "win_rate": 53.72,
           "pick_rate": 0.3,
-          "ban_rate": 4.76
+          "ban_rate": 4.78
         }
       }
     },
@@ -2771,7 +2771,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_e71f7aa2d75cd340da108318b3d5a3f1.png",
     "win_rate": 45.26,
     "pick_rate": 0.58,
-    "ban_rate": 16.0,
+    "ban_rate": 16.06,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Hilda guide videos",
@@ -2878,34 +2878,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 51.21,
+          "win_rate": 51.22,
           "pick_rate": 0.58,
-          "ban_rate": 15.19
+          "ban_rate": 15.32
         },
         "9": {
-          "win_rate": 48.73,
+          "win_rate": 48.77,
           "pick_rate": 0.42,
-          "ban_rate": 4.5
+          "ban_rate": 4.62
         },
         "8": {
-          "win_rate": 50.93,
+          "win_rate": 51.01,
           "pick_rate": 0.72,
-          "ban_rate": 17.21
+          "ban_rate": 17.71
         },
         "7": {
-          "win_rate": 53.23,
+          "win_rate": 53.25,
           "pick_rate": 0.76,
-          "ban_rate": 32.01
+          "ban_rate": 32.46
         },
         "6": {
-          "win_rate": 53.79,
+          "win_rate": 53.82,
           "pick_rate": 0.8,
-          "ban_rate": 33.97
+          "ban_rate": 34.23
         },
         "5": {
-          "win_rate": 54.77,
-          "pick_rate": 0.62,
-          "ban_rate": 26.29
+          "win_rate": 54.75,
+          "pick_rate": 0.61,
+          "ban_rate": 26.3
         }
       }
     },
@@ -3037,12 +3037,12 @@
           "ban_rate": 0.18
         },
         "9": {
-          "win_rate": 49.89,
-          "pick_rate": 0.33,
+          "win_rate": 49.91,
+          "pick_rate": 0.32,
           "ban_rate": 0.08
         },
         "8": {
-          "win_rate": 51.1,
+          "win_rate": 51.13,
           "pick_rate": 0.38,
           "ban_rate": 0.2
         },
@@ -3052,7 +3052,7 @@
           "ban_rate": 0.3
         },
         "6": {
-          "win_rate": 51.6,
+          "win_rate": 51.58,
           "pick_rate": 0.36,
           "ban_rate": 0.38
         },
@@ -3078,7 +3078,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_e6c706529acaf3f6c703405673af945b.png",
     "win_rate": 57.98,
     "pick_rate": 0.59,
-    "ban_rate": 1.18,
+    "ban_rate": 1.19,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Argus guide videos",
@@ -3185,34 +3185,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 57.16,
+          "win_rate": 57.17,
           "pick_rate": 0.56,
-          "ban_rate": 1.09
+          "ban_rate": 1.1
         },
         "9": {
           "win_rate": 57.35,
           "pick_rate": 0.55,
-          "ban_rate": 0.69
+          "ban_rate": 0.7
         },
         "8": {
-          "win_rate": 57.24,
-          "pick_rate": 0.52,
-          "ban_rate": 0.96
+          "win_rate": 57.25,
+          "pick_rate": 0.53,
+          "ban_rate": 0.98
         },
         "7": {
-          "win_rate": 57.84,
+          "win_rate": 57.86,
           "pick_rate": 0.55,
-          "ban_rate": 1.33
+          "ban_rate": 1.35
         },
         "6": {
-          "win_rate": 56.56,
+          "win_rate": 56.54,
           "pick_rate": 0.61,
-          "ban_rate": 1.94
+          "ban_rate": 1.96
         },
         "5": {
-          "win_rate": 55.28,
-          "pick_rate": 0.7,
-          "ban_rate": 2.99
+          "win_rate": 55.27,
+          "pick_rate": 0.71,
+          "ban_rate": 3.02
         }
       }
     },
@@ -3231,7 +3231,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_c10f7328de015adbc999254a72c912d8.png",
     "win_rate": 34.09,
     "pick_rate": 0.59,
-    "ban_rate": 48.21,
+    "ban_rate": 48.19,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Estes guide videos",
@@ -3340,32 +3340,32 @@
         "101": {
           "win_rate": 52.79,
           "pick_rate": 0.6,
-          "ban_rate": 47.84
+          "ban_rate": 47.89
         },
         "9": {
-          "win_rate": 52.54,
+          "win_rate": 52.55,
           "pick_rate": 0.62,
-          "ban_rate": 33.37
+          "ban_rate": 33.58
         },
         "8": {
-          "win_rate": 52.47,
+          "win_rate": 52.48,
           "pick_rate": 0.6,
-          "ban_rate": 57.78
+          "ban_rate": 58.24
         },
         "7": {
-          "win_rate": 53.25,
+          "win_rate": 53.26,
           "pick_rate": 0.54,
-          "ban_rate": 68.28
+          "ban_rate": 68.41
         },
         "6": {
-          "win_rate": 53.44,
+          "win_rate": 53.45,
           "pick_rate": 0.6,
-          "ban_rate": 67.22
+          "ban_rate": 67.25
         },
         "5": {
-          "win_rate": 53.94,
+          "win_rate": 53.91,
           "pick_rate": 0.57,
-          "ban_rate": 57.91
+          "ban_rate": 57.82
         }
       }
     },
@@ -3502,24 +3502,24 @@
           "ban_rate": 0.3
         },
         "8": {
-          "win_rate": 52.48,
+          "win_rate": 52.5,
           "pick_rate": 0.43,
           "ban_rate": 0.59
         },
         "7": {
-          "win_rate": 52.17,
+          "win_rate": 52.18,
           "pick_rate": 0.36,
           "ban_rate": 0.61
         },
         "6": {
-          "win_rate": 53.64,
+          "win_rate": 53.68,
           "pick_rate": 0.25,
           "ban_rate": 0.49
         },
         "5": {
-          "win_rate": 54.84,
+          "win_rate": 54.88,
           "pick_rate": 0.14,
-          "ban_rate": 0.28
+          "ban_rate": 0.29
         }
       }
     },
@@ -3537,7 +3537,7 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_1c74ac9a30e2fc665c118dce09a721d5.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_1c74ac9a30e2fc665c118dce09a721d5.png",
     "win_rate": 53.36,
-    "pick_rate": 0.61,
+    "pick_rate": 0.6,
     "ban_rate": 3.19,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
@@ -3650,9 +3650,9 @@
           "ban_rate": 3.28
         },
         "9": {
-          "win_rate": 52.15,
+          "win_rate": 52.16,
           "pick_rate": 0.6,
-          "ban_rate": 2.81
+          "ban_rate": 2.82
         },
         "8": {
           "win_rate": 52.77,
@@ -3662,17 +3662,17 @@
         "7": {
           "win_rate": 53.22,
           "pick_rate": 0.61,
-          "ban_rate": 4.38
+          "ban_rate": 4.35
         },
         "6": {
           "win_rate": 53.43,
-          "pick_rate": 0.61,
-          "ban_rate": 3.13
+          "pick_rate": 0.6,
+          "ban_rate": 3.1
         },
         "5": {
-          "win_rate": 54.1,
+          "win_rate": 54.12,
           "pick_rate": 0.47,
-          "ban_rate": 1.77
+          "ban_rate": 1.75
         }
       }
     },
@@ -3798,34 +3798,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 49.59,
+          "win_rate": 49.58,
           "pick_rate": 2.1,
-          "ban_rate": 3.84
+          "ban_rate": 3.83
         },
         "9": {
-          "win_rate": 50.15,
-          "pick_rate": 1.35,
+          "win_rate": 50.14,
+          "pick_rate": 1.36,
           "ban_rate": 1.72
         },
         "8": {
-          "win_rate": 49.92,
-          "pick_rate": 2.13,
-          "ban_rate": 4.15
+          "win_rate": 49.91,
+          "pick_rate": 2.15,
+          "ban_rate": 4.18
         },
         "7": {
-          "win_rate": 50.06,
-          "pick_rate": 2.62,
+          "win_rate": 50.05,
+          "pick_rate": 2.63,
           "ban_rate": 5.97
         },
         "6": {
-          "win_rate": 48.79,
-          "pick_rate": 3.56,
-          "ban_rate": 7.56
+          "win_rate": 48.77,
+          "pick_rate": 3.58,
+          "ban_rate": 7.57
         },
         "5": {
-          "win_rate": 48.14,
-          "pick_rate": 4.71,
-          "ban_rate": 9.74
+          "win_rate": 48.12,
+          "pick_rate": 4.72,
+          "ban_rate": 9.76
         }
       }
     },
@@ -3951,32 +3951,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 49.55,
+          "win_rate": 49.57,
           "pick_rate": 0.28,
           "ban_rate": 0.31
         },
         "9": {
-          "win_rate": 48.73,
+          "win_rate": 48.77,
           "pick_rate": 0.28,
           "ban_rate": 0.14
         },
         "8": {
-          "win_rate": 49.59,
+          "win_rate": 49.62,
           "pick_rate": 0.3,
-          "ban_rate": 0.33
+          "ban_rate": 0.34
         },
         "7": {
-          "win_rate": 50.52,
+          "win_rate": 50.55,
           "pick_rate": 0.29,
           "ban_rate": 0.5
         },
         "6": {
-          "win_rate": 51.24,
+          "win_rate": 51.25,
           "pick_rate": 0.27,
           "ban_rate": 0.6
         },
         "5": {
-          "win_rate": 51.86,
+          "win_rate": 51.84,
           "pick_rate": 0.19,
           "ban_rate": 0.8
         }
@@ -3996,7 +3996,7 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_d023ab101f269f45930140b8317a23d0.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_d023ab101f269f45930140b8317a23d0.png",
     "win_rate": 51.43,
-    "pick_rate": 0.34,
+    "pick_rate": 0.33,
     "ban_rate": 0.45,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
@@ -4106,22 +4106,22 @@
         "101": {
           "win_rate": 52.6,
           "pick_rate": 0.33,
-          "ban_rate": 0.43
+          "ban_rate": 0.44
         },
         "9": {
-          "win_rate": 51.63,
+          "win_rate": 51.64,
           "pick_rate": 0.26,
           "ban_rate": 0.13
         },
         "8": {
-          "win_rate": 52.88,
+          "win_rate": 52.89,
           "pick_rate": 0.37,
-          "ban_rate": 0.43
+          "ban_rate": 0.44
         },
         "7": {
-          "win_rate": 53.7,
+          "win_rate": 53.71,
           "pick_rate": 0.41,
-          "ban_rate": 0.66
+          "ban_rate": 0.67
         },
         "6": {
           "win_rate": 53.28,
@@ -4129,7 +4129,7 @@
           "ban_rate": 1.12
         },
         "5": {
-          "win_rate": 53.2,
+          "win_rate": 53.19,
           "pick_rate": 0.43,
           "ban_rate": 1.27
         }
@@ -4149,8 +4149,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_703d1d626507f05ff72c799f53b123b9.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_703d1d626507f05ff72c799f53b123b9.png",
     "win_rate": 51.74,
-    "pick_rate": 1.23,
-    "ban_rate": 13.04,
+    "pick_rate": 1.24,
+    "ban_rate": 13.44,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Freya guide videos",
@@ -4257,34 +4257,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 50.81,
+          "win_rate": 50.88,
           "pick_rate": 1.22,
-          "ban_rate": 11.19
+          "ban_rate": 11.54
         },
         "9": {
-          "win_rate": 52.2,
+          "win_rate": 52.28,
           "pick_rate": 1.36,
-          "ban_rate": 13.18
+          "ban_rate": 13.59
         },
         "8": {
-          "win_rate": 49.63,
+          "win_rate": 49.66,
           "pick_rate": 1.0,
-          "ban_rate": 8.73
+          "ban_rate": 8.96
         },
         "7": {
-          "win_rate": 49.09,
+          "win_rate": 49.1,
           "pick_rate": 0.99,
-          "ban_rate": 9.61
+          "ban_rate": 9.83
         },
         "6": {
-          "win_rate": 48.37,
+          "win_rate": 48.38,
           "pick_rate": 1.07,
-          "ban_rate": 9.44
+          "ban_rate": 9.68
         },
         "5": {
-          "win_rate": 47.99,
-          "pick_rate": 1.49,
-          "ban_rate": 8.16
+          "win_rate": 48.0,
+          "pick_rate": 1.5,
+          "ban_rate": 8.31
         }
       }
     },
@@ -4303,7 +4303,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_a19559a08211b32279c27d584478a4b2.png",
     "win_rate": 42.57,
     "pick_rate": 0.42,
-    "ban_rate": 0.93,
+    "ban_rate": 0.92,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Melissa guide videos",
@@ -4410,32 +4410,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 51.26,
-          "pick_rate": 0.45,
-          "ban_rate": 0.99
+          "win_rate": 51.19,
+          "pick_rate": 0.44,
+          "ban_rate": 0.97
         },
         "9": {
-          "win_rate": 52.37,
-          "pick_rate": 0.43,
-          "ban_rate": 0.58
+          "win_rate": 52.3,
+          "pick_rate": 0.42,
+          "ban_rate": 0.56
         },
         "8": {
-          "win_rate": 51.98,
-          "pick_rate": 0.48,
-          "ban_rate": 1.25
+          "win_rate": 51.88,
+          "pick_rate": 0.47,
+          "ban_rate": 1.24
         },
         "7": {
-          "win_rate": 49.38,
+          "win_rate": 49.3,
           "pick_rate": 0.44,
           "ban_rate": 1.46
         },
         "6": {
-          "win_rate": 49.06,
+          "win_rate": 49.02,
           "pick_rate": 0.46,
           "ban_rate": 1.67
         },
         "5": {
-          "win_rate": 48.52,
+          "win_rate": 48.53,
           "pick_rate": 0.56,
           "ban_rate": 1.33
         }
@@ -4455,7 +4455,7 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_a1faeef3e2187f0938c2eeff4a7bf962.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_a1faeef3e2187f0938c2eeff4a7bf962.png",
     "win_rate": 48.35,
-    "pick_rate": 0.47,
+    "pick_rate": 0.46,
     "ban_rate": 0.29,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
@@ -4563,32 +4563,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 53.17,
+          "win_rate": 53.18,
           "pick_rate": 0.45,
           "ban_rate": 0.28
         },
         "9": {
-          "win_rate": 53.34,
+          "win_rate": 53.35,
           "pick_rate": 0.49,
           "ban_rate": 0.12
         },
         "8": {
-          "win_rate": 53.99,
+          "win_rate": 54.0,
           "pick_rate": 0.44,
           "ban_rate": 0.29
         },
         "7": {
-          "win_rate": 53.33,
+          "win_rate": 53.34,
           "pick_rate": 0.39,
-          "ban_rate": 0.44
+          "ban_rate": 0.45
         },
         "6": {
-          "win_rate": 51.9,
+          "win_rate": 51.91,
           "pick_rate": 0.36,
-          "ban_rate": 0.56
+          "ban_rate": 0.57
         },
         "5": {
-          "win_rate": 50.18,
+          "win_rate": 50.17,
           "pick_rate": 0.42,
           "ban_rate": 0.75
         }
@@ -4609,7 +4609,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/gms/image/b617a6b4d9e2c22a5bc24d886e453399.jpg",
     "win_rate": 45.62,
     "pick_rate": 1.56,
-    "ban_rate": 4.81,
+    "ban_rate": 4.8,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Zetian guide videos",
@@ -4716,19 +4716,19 @@
       },
       "30d": {
         "101": {
-          "win_rate": 50.69,
-          "pick_rate": 1.58,
+          "win_rate": 50.7,
+          "pick_rate": 1.57,
           "ban_rate": 4.78
         },
         "9": {
-          "win_rate": 50.03,
+          "win_rate": 50.05,
           "pick_rate": 1.82,
-          "ban_rate": 3.27
+          "ban_rate": 3.29
         },
         "8": {
-          "win_rate": 51.46,
+          "win_rate": 51.48,
           "pick_rate": 1.63,
-          "ban_rate": 6.38
+          "ban_rate": 6.42
         },
         "7": {
           "win_rate": 52.04,
@@ -4736,12 +4736,12 @@
           "ban_rate": 7.54
         },
         "6": {
-          "win_rate": 51.83,
+          "win_rate": 51.82,
           "pick_rate": 1.05,
           "ban_rate": 5.99
         },
         "5": {
-          "win_rate": 50.66,
+          "win_rate": 50.65,
           "pick_rate": 0.78,
           "ban_rate": 4.13
         }
@@ -4762,7 +4762,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_c4d4ab4a6353c0dd1481a59d57d09cdf.png",
     "win_rate": 39.07,
     "pick_rate": 0.7,
-    "ban_rate": 8.35,
+    "ban_rate": 8.26,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Rafaela guide videos",
@@ -4869,34 +4869,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 53.89,
-          "pick_rate": 0.73,
-          "ban_rate": 9.21
+          "win_rate": 53.87,
+          "pick_rate": 0.72,
+          "ban_rate": 9.08
         },
         "9": {
-          "win_rate": 53.43,
-          "pick_rate": 0.79,
-          "ban_rate": 8.68
+          "win_rate": 53.41,
+          "pick_rate": 0.78,
+          "ban_rate": 8.55
         },
         "8": {
           "win_rate": 54.79,
           "pick_rate": 0.71,
-          "ban_rate": 11.82
+          "ban_rate": 11.72
         },
         "7": {
-          "win_rate": 54.7,
-          "pick_rate": 0.68,
-          "ban_rate": 12.02
+          "win_rate": 54.69,
+          "pick_rate": 0.67,
+          "ban_rate": 11.84
         },
         "6": {
           "win_rate": 54.13,
           "pick_rate": 0.63,
-          "ban_rate": 6.84
+          "ban_rate": 6.75
         },
         "5": {
           "win_rate": 52.85,
           "pick_rate": 0.53,
-          "ban_rate": 3.42
+          "ban_rate": 3.4
         }
       }
     },
@@ -4916,7 +4916,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_e57019805d928c886bd0ae01b8947c30.png",
     "win_rate": 49.65,
     "pick_rate": 1.11,
-    "ban_rate": 9.42,
+    "ban_rate": 9.26,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Paquito guide videos",
@@ -5024,33 +5024,33 @@
       "30d": {
         "101": {
           "win_rate": 49.93,
-          "pick_rate": 1.14,
-          "ban_rate": 11.11
+          "pick_rate": 1.13,
+          "ban_rate": 10.86
         },
         "9": {
-          "win_rate": 50.1,
+          "win_rate": 50.11,
           "pick_rate": 1.34,
-          "ban_rate": 10.09
+          "ban_rate": 9.9
         },
         "8": {
-          "win_rate": 50.04,
+          "win_rate": 50.0,
           "pick_rate": 1.05,
-          "ban_rate": 14.43
+          "ban_rate": 14.05
         },
         "7": {
-          "win_rate": 49.22,
+          "win_rate": 49.2,
           "pick_rate": 0.95,
-          "ban_rate": 13.79
+          "ban_rate": 13.51
         },
         "6": {
           "win_rate": 49.48,
-          "pick_rate": 0.81,
-          "ban_rate": 10.13
+          "pick_rate": 0.8,
+          "ban_rate": 9.89
         },
         "5": {
-          "win_rate": 49.69,
-          "pick_rate": 0.62,
-          "ban_rate": 4.6
+          "win_rate": 49.72,
+          "pick_rate": 0.61,
+          "ban_rate": 4.5
         }
       }
     },
@@ -5176,32 +5176,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 51.43,
+          "win_rate": 51.39,
           "pick_rate": 0.05,
           "ban_rate": 0.04
         },
         "9": {
-          "win_rate": 51.5,
+          "win_rate": 51.46,
           "pick_rate": 0.08,
           "ban_rate": 0.03
         },
         "8": {
-          "win_rate": 51.42,
+          "win_rate": 51.37,
           "pick_rate": 0.04,
           "ban_rate": 0.04
         },
         "7": {
-          "win_rate": 50.73,
+          "win_rate": 50.72,
           "pick_rate": 0.03,
           "ban_rate": 0.06
         },
         "6": {
-          "win_rate": 51.26,
+          "win_rate": 51.28,
           "pick_rate": 0.02,
           "ban_rate": 0.07
         },
         "5": {
-          "win_rate": 51.15,
+          "win_rate": 51.18,
           "pick_rate": 0.02,
           "ban_rate": 0.11
         }
@@ -5223,7 +5223,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_384c3e16350f91e191de2351d73a9980.png",
     "win_rate": 47.04,
     "pick_rate": 0.46,
-    "ban_rate": 0.31,
+    "ban_rate": 0.32,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Bane guide videos",
@@ -5330,34 +5330,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 51.65,
-          "pick_rate": 0.37,
-          "ban_rate": 0.24
+          "win_rate": 51.67,
+          "pick_rate": 0.38,
+          "ban_rate": 0.25
         },
         "9": {
-          "win_rate": 51.59,
+          "win_rate": 51.6,
           "pick_rate": 0.38,
           "ban_rate": 0.12
         },
         "8": {
-          "win_rate": 51.64,
+          "win_rate": 51.66,
           "pick_rate": 0.39,
-          "ban_rate": 0.2
+          "ban_rate": 0.21
         },
         "7": {
-          "win_rate": 51.54,
-          "pick_rate": 0.38,
-          "ban_rate": 0.31
+          "win_rate": 51.57,
+          "pick_rate": 0.39,
+          "ban_rate": 0.32
         },
         "6": {
-          "win_rate": 51.75,
+          "win_rate": 51.76,
           "pick_rate": 0.34,
-          "ban_rate": 0.45
+          "ban_rate": 0.47
         },
         "5": {
-          "win_rate": 52.74,
+          "win_rate": 52.8,
           "pick_rate": 0.26,
-          "ban_rate": 1.0
+          "ban_rate": 1.03
         }
       }
     },
@@ -5375,8 +5375,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_f7b43ccce0423507f62bbe555e9f2395.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_f7b43ccce0423507f62bbe555e9f2395.png",
     "win_rate": 39.81,
-    "pick_rate": 0.77,
-    "ban_rate": 6.71,
+    "pick_rate": 0.76,
+    "ban_rate": 6.61,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Atlas guide videos",
@@ -5483,34 +5483,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 50.08,
+          "win_rate": 50.09,
           "pick_rate": 0.81,
-          "ban_rate": 7.66
+          "ban_rate": 7.51
         },
         "9": {
-          "win_rate": 48.91,
-          "pick_rate": 0.97,
-          "ban_rate": 7.8
+          "win_rate": 48.92,
+          "pick_rate": 0.96,
+          "ban_rate": 7.64
         },
         "8": {
-          "win_rate": 51.08,
-          "pick_rate": 0.89,
-          "ban_rate": 9.61
+          "win_rate": 51.14,
+          "pick_rate": 0.87,
+          "ban_rate": 9.43
         },
         "7": {
-          "win_rate": 52.25,
-          "pick_rate": 0.67,
-          "ban_rate": 8.54
+          "win_rate": 52.29,
+          "pick_rate": 0.66,
+          "ban_rate": 8.39
         },
         "6": {
-          "win_rate": 53.45,
+          "win_rate": 53.49,
           "pick_rate": 0.44,
-          "ban_rate": 5.31
+          "ban_rate": 5.23
         },
         "5": {
-          "win_rate": 54.68,
-          "pick_rate": 0.21,
-          "ban_rate": 2.43
+          "win_rate": 54.69,
+          "pick_rate": 0.2,
+          "ban_rate": 2.4
         }
       }
     },
@@ -5530,7 +5530,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_429bbf3c9f1b16aa45bdfdeac80761e5.png",
     "win_rate": 52.37,
     "pick_rate": 1.27,
-    "ban_rate": 24.29,
+    "ban_rate": 24.31,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Carmilla guide videos",
@@ -5637,32 +5637,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 52.84,
+          "win_rate": 52.82,
           "pick_rate": 1.27,
-          "ban_rate": 23.74
+          "ban_rate": 23.81
         },
         "9": {
-          "win_rate": 52.28,
+          "win_rate": 52.27,
           "pick_rate": 1.61,
-          "ban_rate": 36.66
+          "ban_rate": 36.61
         },
         "8": {
           "win_rate": 53.66,
           "pick_rate": 1.23,
-          "ban_rate": 17.59
+          "ban_rate": 17.37
         },
         "7": {
-          "win_rate": 54.06,
+          "win_rate": 54.05,
           "pick_rate": 0.92,
-          "ban_rate": 9.74
+          "ban_rate": 9.7
         },
         "6": {
-          "win_rate": 54.31,
+          "win_rate": 54.29,
           "pick_rate": 0.63,
-          "ban_rate": 3.25
+          "ban_rate": 3.24
         },
         "5": {
-          "win_rate": 53.89,
+          "win_rate": 53.86,
           "pick_rate": 0.34,
           "ban_rate": 1.01
         }
@@ -5682,8 +5682,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_70d3453531870386192d20dd91aa882c.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_70d3453531870386192d20dd91aa882c.png",
     "win_rate": 47.26,
-    "pick_rate": 0.83,
-    "ban_rate": 0.85,
+    "pick_rate": 0.82,
+    "ban_rate": 0.84,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Cyclops guide videos",
@@ -5790,34 +5790,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 51.79,
-          "pick_rate": 0.87,
-          "ban_rate": 1.14
+          "win_rate": 51.8,
+          "pick_rate": 0.85,
+          "ban_rate": 1.07
         },
         "9": {
-          "win_rate": 51.06,
-          "pick_rate": 0.81,
-          "ban_rate": 0.79
+          "win_rate": 51.09,
+          "pick_rate": 0.79,
+          "ban_rate": 0.73
         },
         "8": {
-          "win_rate": 52.46,
-          "pick_rate": 0.95,
-          "ban_rate": 1.42
+          "win_rate": 52.47,
+          "pick_rate": 0.93,
+          "ban_rate": 1.32
         },
         "7": {
-          "win_rate": 52.68,
-          "pick_rate": 0.97,
-          "ban_rate": 1.66
+          "win_rate": 52.7,
+          "pick_rate": 0.96,
+          "ban_rate": 1.58
         },
         "6": {
-          "win_rate": 52.28,
-          "pick_rate": 0.93,
-          "ban_rate": 1.43
+          "win_rate": 52.27,
+          "pick_rate": 0.91,
+          "ban_rate": 1.38
         },
         "5": {
-          "win_rate": 52.25,
-          "pick_rate": 0.74,
-          "ban_rate": 1.75
+          "win_rate": 52.27,
+          "pick_rate": 0.72,
+          "ban_rate": 1.72
         }
       }
     },
@@ -5837,7 +5837,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_3834313607fefe7bf2c895f042d60f10.png",
     "win_rate": 39.03,
     "pick_rate": 0.48,
-    "ban_rate": 1.74,
+    "ban_rate": 1.75,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Fredrinn guide videos",
@@ -5944,32 +5944,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 51.68,
-          "pick_rate": 0.43,
-          "ban_rate": 1.64
+          "win_rate": 51.67,
+          "pick_rate": 0.44,
+          "ban_rate": 1.66
         },
         "9": {
-          "win_rate": 52.36,
+          "win_rate": 52.34,
           "pick_rate": 0.56,
-          "ban_rate": 1.22
+          "ban_rate": 1.23
         },
         "8": {
-          "win_rate": 50.59,
+          "win_rate": 50.55,
           "pick_rate": 0.38,
-          "ban_rate": 1.61
+          "ban_rate": 1.64
         },
         "7": {
-          "win_rate": 50.07,
-          "pick_rate": 0.3,
-          "ban_rate": 2.31
+          "win_rate": 50.04,
+          "pick_rate": 0.31,
+          "ban_rate": 2.33
         },
         "6": {
-          "win_rate": 49.89,
+          "win_rate": 49.92,
           "pick_rate": 0.22,
-          "ban_rate": 2.46
+          "ban_rate": 2.49
         },
         "5": {
-          "win_rate": 50.81,
+          "win_rate": 50.91,
           "pick_rate": 0.16,
           "ban_rate": 2.38
         }
@@ -5990,7 +5990,7 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_812f998f0d153ace42c9c55a10dd2533.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_812f998f0d153ace42c9c55a10dd2533.png",
     "win_rate": 46.28,
-    "pick_rate": 0.77,
+    "pick_rate": 0.78,
     "ban_rate": 2.67,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
@@ -6098,32 +6098,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 50.81,
+          "win_rate": 50.79,
           "pick_rate": 0.77,
           "ban_rate": 2.71
         },
         "9": {
-          "win_rate": 51.18,
+          "win_rate": 51.16,
           "pick_rate": 0.89,
-          "ban_rate": 1.9
+          "ban_rate": 1.91
         },
         "8": {
-          "win_rate": 50.67,
+          "win_rate": 50.64,
           "pick_rate": 0.75,
-          "ban_rate": 3.53
+          "ban_rate": 3.55
         },
         "7": {
-          "win_rate": 49.96,
+          "win_rate": 49.95,
           "pick_rate": 0.68,
-          "ban_rate": 4.05
+          "ban_rate": 4.06
         },
         "6": {
-          "win_rate": 50.09,
+          "win_rate": 50.07,
           "pick_rate": 0.54,
           "ban_rate": 3.68
         },
         "5": {
-          "win_rate": 49.54,
+          "win_rate": 49.53,
           "pick_rate": 0.41,
           "ban_rate": 2.07
         }
@@ -6144,8 +6144,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/gms/image/13912f0dbc96b6cf53a00e80ff731dab.jpg",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/gms/image/13912f0dbc96b6cf53a00e80ff731dab.jpg",
     "win_rate": 43.68,
-    "pick_rate": 1.73,
-    "ban_rate": 3.15,
+    "pick_rate": 1.77,
+    "ban_rate": 3.28,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Suyou guide videos",
@@ -6252,34 +6252,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 49.37,
-          "pick_rate": 1.46,
-          "ban_rate": 2.47
+          "win_rate": 49.36,
+          "pick_rate": 1.49,
+          "ban_rate": 2.55
         },
         "9": {
-          "win_rate": 49.16,
-          "pick_rate": 1.9,
-          "ban_rate": 2.67
+          "win_rate": 49.15,
+          "pick_rate": 1.93,
+          "ban_rate": 2.79
         },
         "8": {
-          "win_rate": 49.7,
-          "pick_rate": 1.28,
-          "ban_rate": 2.65
+          "win_rate": 49.68,
+          "pick_rate": 1.3,
+          "ban_rate": 2.74
         },
         "7": {
           "win_rate": 49.42,
-          "pick_rate": 1.04,
-          "ban_rate": 2.45
+          "pick_rate": 1.06,
+          "ban_rate": 2.48
         },
         "6": {
-          "win_rate": 50.28,
+          "win_rate": 50.32,
           "pick_rate": 0.74,
-          "ban_rate": 1.81
+          "ban_rate": 1.83
         },
         "5": {
-          "win_rate": 51.23,
+          "win_rate": 51.29,
           "pick_rate": 0.51,
-          "ban_rate": 1.32
+          "ban_rate": 1.33
         }
       }
     },
@@ -6406,32 +6406,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 53.15,
-          "pick_rate": 0.26,
+          "win_rate": 53.13,
+          "pick_rate": 0.25,
           "ban_rate": 0.11
         },
         "9": {
-          "win_rate": 52.35,
+          "win_rate": 52.34,
           "pick_rate": 0.25,
           "ban_rate": 0.08
         },
         "8": {
-          "win_rate": 53.34,
+          "win_rate": 53.31,
           "pick_rate": 0.28,
           "ban_rate": 0.13
         },
         "7": {
-          "win_rate": 54.19,
+          "win_rate": 54.18,
           "pick_rate": 0.27,
           "ban_rate": 0.17
         },
         "6": {
-          "win_rate": 54.55,
+          "win_rate": 54.56,
           "pick_rate": 0.25,
           "ban_rate": 0.15
         },
         "5": {
-          "win_rate": 54.84,
+          "win_rate": 54.77,
           "pick_rate": 0.16,
           "ban_rate": 0.11
         }
@@ -6451,8 +6451,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_e38297f23f285b88272894aa3c797c09.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_e38297f23f285b88272894aa3c797c09.png",
     "win_rate": 43.38,
-    "pick_rate": 0.88,
-    "ban_rate": 3.44,
+    "pick_rate": 0.87,
+    "ban_rate": 3.45,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Aamon guide videos",
@@ -6559,34 +6559,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 49.47,
-          "pick_rate": 0.79,
-          "ban_rate": 3.08
+          "win_rate": 49.42,
+          "pick_rate": 0.8,
+          "ban_rate": 3.12
         },
         "9": {
-          "win_rate": 49.53,
-          "pick_rate": 0.64,
-          "ban_rate": 1.1
+          "win_rate": 49.48,
+          "pick_rate": 0.65,
+          "ban_rate": 1.12
         },
         "8": {
-          "win_rate": 49.16,
-          "pick_rate": 0.9,
-          "ban_rate": 3.34
+          "win_rate": 49.11,
+          "pick_rate": 0.92,
+          "ban_rate": 3.44
         },
         "7": {
-          "win_rate": 49.72,
-          "pick_rate": 1.0,
-          "ban_rate": 5.58
+          "win_rate": 49.69,
+          "pick_rate": 1.02,
+          "ban_rate": 5.68
         },
         "6": {
-          "win_rate": 49.5,
-          "pick_rate": 1.0,
-          "ban_rate": 6.89
+          "win_rate": 49.46,
+          "pick_rate": 1.01,
+          "ban_rate": 6.96
         },
         "5": {
-          "win_rate": 49.31,
+          "win_rate": 49.26,
           "pick_rate": 0.84,
-          "ban_rate": 6.47
+          "ban_rate": 6.49
         }
       }
     },
@@ -6712,32 +6712,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 45.91,
+          "win_rate": 45.94,
           "pick_rate": 0.05,
           "ban_rate": 0.09
         },
         "9": {
-          "win_rate": 45.7,
+          "win_rate": 45.72,
           "pick_rate": 0.05,
           "ban_rate": 0.08
         },
         "8": {
-          "win_rate": 44.89,
+          "win_rate": 44.92,
           "pick_rate": 0.05,
           "ban_rate": 0.1
         },
         "7": {
-          "win_rate": 45.86,
+          "win_rate": 45.94,
           "pick_rate": 0.05,
           "ban_rate": 0.12
         },
         "6": {
-          "win_rate": 47.29,
-          "pick_rate": 0.05,
+          "win_rate": 47.33,
+          "pick_rate": 0.04,
           "ban_rate": 0.11
         },
         "5": {
-          "win_rate": 49.56,
+          "win_rate": 49.51,
           "pick_rate": 0.04,
           "ban_rate": 0.13
         }
@@ -6865,34 +6865,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 48.43,
+          "win_rate": 48.44,
           "pick_rate": 0.27,
-          "ban_rate": 1.01
+          "ban_rate": 1.02
         },
         "9": {
-          "win_rate": 48.55,
+          "win_rate": 48.56,
           "pick_rate": 0.31,
-          "ban_rate": 0.47
+          "ban_rate": 0.48
         },
         "8": {
-          "win_rate": 48.11,
+          "win_rate": 48.14,
           "pick_rate": 0.28,
-          "ban_rate": 1.21
+          "ban_rate": 1.24
         },
         "7": {
-          "win_rate": 48.1,
+          "win_rate": 48.09,
           "pick_rate": 0.25,
-          "ban_rate": 1.92
+          "ban_rate": 1.95
         },
         "6": {
-          "win_rate": 48.5,
+          "win_rate": 48.52,
           "pick_rate": 0.2,
-          "ban_rate": 1.8
+          "ban_rate": 1.83
         },
         "5": {
-          "win_rate": 49.38,
-          "pick_rate": 0.14,
-          "ban_rate": 1.45
+          "win_rate": 49.39,
+          "pick_rate": 0.13,
+          "ban_rate": 1.46
         }
       }
     },
@@ -6911,7 +6911,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_b18a4e09124187587ef09826dee69ec3.png",
     "win_rate": 45.72,
     "pick_rate": 0.44,
-    "ban_rate": 7.24,
+    "ban_rate": 6.89,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Aulus guide videos",
@@ -7019,33 +7019,33 @@
       "30d": {
         "101": {
           "win_rate": 52.97,
-          "pick_rate": 0.53,
-          "ban_rate": 12.49
+          "pick_rate": 0.52,
+          "ban_rate": 11.73
         },
         "9": {
-          "win_rate": 53.25,
-          "pick_rate": 0.69,
-          "ban_rate": 17.04
+          "win_rate": 53.26,
+          "pick_rate": 0.68,
+          "ban_rate": 15.96
         },
         "8": {
-          "win_rate": 53.15,
-          "pick_rate": 0.46,
-          "ban_rate": 12.61
+          "win_rate": 53.11,
+          "pick_rate": 0.44,
+          "ban_rate": 11.62
         },
         "7": {
-          "win_rate": 52.41,
-          "pick_rate": 0.36,
-          "ban_rate": 7.54
+          "win_rate": 52.39,
+          "pick_rate": 0.35,
+          "ban_rate": 7.16
         },
         "6": {
-          "win_rate": 51.31,
-          "pick_rate": 0.29,
-          "ban_rate": 3.16
+          "win_rate": 51.27,
+          "pick_rate": 0.28,
+          "ban_rate": 3.02
         },
         "5": {
-          "win_rate": 50.63,
-          "pick_rate": 0.24,
-          "ban_rate": 1.36
+          "win_rate": 50.59,
+          "pick_rate": 0.23,
+          "ban_rate": 1.33
         }
       }
     },
@@ -7176,29 +7176,29 @@
           "ban_rate": 0.26
         },
         "9": {
-          "win_rate": 51.11,
-          "pick_rate": 0.42,
+          "win_rate": 51.09,
+          "pick_rate": 0.43,
           "ban_rate": 0.09
         },
         "8": {
-          "win_rate": 49.49,
+          "win_rate": 49.48,
           "pick_rate": 0.54,
           "ban_rate": 0.21
         },
         "7": {
           "win_rate": 49.81,
-          "pick_rate": 0.6,
+          "pick_rate": 0.61,
           "ban_rate": 0.35
         },
         "6": {
-          "win_rate": 48.81,
+          "win_rate": 48.82,
           "pick_rate": 0.75,
           "ban_rate": 0.61
         },
         "5": {
-          "win_rate": 48.55,
+          "win_rate": 48.57,
           "pick_rate": 1.03,
-          "ban_rate": 1.12
+          "ban_rate": 1.13
         }
       }
     },
@@ -7217,7 +7217,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage_92/100_8991b456c4482e7170422f3d77d16b00.png",
     "win_rate": 57.25,
     "pick_rate": 0.18,
-    "ban_rate": 0.37,
+    "ban_rate": 0.36,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Zhuxin guide videos",
@@ -7324,22 +7324,22 @@
       },
       "30d": {
         "101": {
-          "win_rate": 49.13,
-          "pick_rate": 0.22,
+          "win_rate": 49.19,
+          "pick_rate": 0.21,
           "ban_rate": 0.4
         },
         "9": {
-          "win_rate": 49.37,
-          "pick_rate": 0.33,
-          "ban_rate": 0.5
+          "win_rate": 49.42,
+          "pick_rate": 0.32,
+          "ban_rate": 0.49
         },
         "8": {
-          "win_rate": 48.55,
-          "pick_rate": 0.14,
+          "win_rate": 48.62,
+          "pick_rate": 0.13,
           "ban_rate": 0.32
         },
         "7": {
-          "win_rate": 47.75,
+          "win_rate": 47.77,
           "pick_rate": 0.09,
           "ban_rate": 0.32
         },
@@ -7349,7 +7349,7 @@
           "ban_rate": 0.28
         },
         "5": {
-          "win_rate": 48.13,
+          "win_rate": 48.14,
           "pick_rate": 0.05,
           "ban_rate": 0.23
         }
@@ -7370,7 +7370,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_eabfca6f5eec4128626dba78d6aecc81.png",
     "win_rate": 35.57,
     "pick_rate": 0.36,
-    "ban_rate": 4.2,
+    "ban_rate": 4.18,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Hanzo guide videos",
@@ -7477,9 +7477,9 @@
       },
       "30d": {
         "101": {
-          "win_rate": 49.89,
+          "win_rate": 49.88,
           "pick_rate": 0.35,
-          "ban_rate": 4.41
+          "ban_rate": 4.37
         },
         "9": {
           "win_rate": 49.34,
@@ -7487,24 +7487,24 @@
           "ban_rate": 3.12
         },
         "8": {
-          "win_rate": 50.34,
+          "win_rate": 50.33,
           "pick_rate": 0.37,
-          "ban_rate": 6.32
+          "ban_rate": 6.29
         },
         "7": {
-          "win_rate": 50.39,
+          "win_rate": 50.38,
           "pick_rate": 0.36,
-          "ban_rate": 6.98
+          "ban_rate": 6.94
         },
         "6": {
-          "win_rate": 50.84,
+          "win_rate": 50.82,
           "pick_rate": 0.32,
-          "ban_rate": 5.06
+          "ban_rate": 4.99
         },
         "5": {
-          "win_rate": 50.72,
+          "win_rate": 50.69,
           "pick_rate": 0.21,
-          "ban_rate": 2.13
+          "ban_rate": 2.1
         }
       }
     },
@@ -7630,34 +7630,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 49.17,
+          "win_rate": 49.19,
           "pick_rate": 0.32,
           "ban_rate": 0.34
         },
         "9": {
-          "win_rate": 48.93,
+          "win_rate": 48.96,
           "pick_rate": 0.37,
           "ban_rate": 0.15
         },
         "8": {
-          "win_rate": 49.46,
+          "win_rate": 49.48,
           "pick_rate": 0.3,
-          "ban_rate": 0.4
+          "ban_rate": 0.41
         },
         "7": {
-          "win_rate": 49.32,
+          "win_rate": 49.34,
           "pick_rate": 0.27,
-          "ban_rate": 0.65
+          "ban_rate": 0.66
         },
         "6": {
-          "win_rate": 49.75,
+          "win_rate": 49.79,
           "pick_rate": 0.22,
           "ban_rate": 0.6
         },
         "5": {
-          "win_rate": 49.89,
+          "win_rate": 49.9,
           "pick_rate": 0.18,
-          "ban_rate": 0.62
+          "ban_rate": 0.63
         }
       }
     },
@@ -7675,7 +7675,7 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_8a6f5f1c20d001819222bd251bb594d1.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_8a6f5f1c20d001819222bd251bb594d1.png",
     "win_rate": 45.25,
-    "pick_rate": 1.38,
+    "pick_rate": 1.37,
     "ban_rate": 1.12,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
@@ -7784,33 +7784,33 @@
       "30d": {
         "101": {
           "win_rate": 49.24,
-          "pick_rate": 1.47,
+          "pick_rate": 1.46,
           "ban_rate": 1.14
         },
         "9": {
           "win_rate": 48.5,
-          "pick_rate": 1.05,
-          "ban_rate": 0.39
+          "pick_rate": 1.04,
+          "ban_rate": 0.4
         },
         "8": {
-          "win_rate": 49.25,
-          "pick_rate": 1.56,
-          "ban_rate": 1.09
+          "win_rate": 49.27,
+          "pick_rate": 1.55,
+          "ban_rate": 1.1
         },
         "7": {
           "win_rate": 49.79,
-          "pick_rate": 1.81,
-          "ban_rate": 1.77
+          "pick_rate": 1.8,
+          "ban_rate": 1.78
         },
         "6": {
           "win_rate": 49.79,
           "pick_rate": 2.24,
-          "ban_rate": 2.69
+          "ban_rate": 2.7
         },
         "5": {
-          "win_rate": 50.11,
+          "win_rate": 50.12,
           "pick_rate": 2.69,
-          "ban_rate": 3.52
+          "ban_rate": 3.53
         }
       }
     },
@@ -7936,34 +7936,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 49.92,
+          "win_rate": 49.91,
           "pick_rate": 0.74,
           "ban_rate": 0.65
         },
         "9": {
-          "win_rate": 50.2,
+          "win_rate": 50.19,
           "pick_rate": 0.9,
-          "ban_rate": 0.39
+          "ban_rate": 0.4
         },
         "8": {
-          "win_rate": 50.3,
+          "win_rate": 50.26,
           "pick_rate": 0.71,
-          "ban_rate": 0.78
+          "ban_rate": 0.8
         },
         "7": {
-          "win_rate": 49.19,
+          "win_rate": 49.16,
           "pick_rate": 0.59,
-          "ban_rate": 0.89
+          "ban_rate": 0.9
         },
         "6": {
-          "win_rate": 48.7,
+          "win_rate": 48.66,
           "pick_rate": 0.44,
-          "ban_rate": 0.97
+          "ban_rate": 0.98
         },
         "5": {
-          "win_rate": 47.26,
+          "win_rate": 47.25,
           "pick_rate": 0.41,
-          "ban_rate": 1.41
+          "ban_rate": 1.43
         }
       }
     },
@@ -7981,8 +7981,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_c6ee596036c7b8e25760559ab67ff698.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_c6ee596036c7b8e25760559ab67ff698.png",
     "win_rate": 51.22,
-    "pick_rate": 0.94,
-    "ban_rate": 1.83,
+    "pick_rate": 0.96,
+    "ban_rate": 1.86,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Guinevere guide videos",
@@ -8090,31 +8090,31 @@
       "30d": {
         "101": {
           "win_rate": 51.17,
-          "pick_rate": 0.87,
-          "ban_rate": 1.77
+          "pick_rate": 0.89,
+          "ban_rate": 1.79
         },
         "9": {
           "win_rate": 51.32,
-          "pick_rate": 1.1,
-          "ban_rate": 1.37
+          "pick_rate": 1.11,
+          "ban_rate": 1.39
         },
         "8": {
-          "win_rate": 50.95,
+          "win_rate": 50.94,
           "pick_rate": 0.79,
-          "ban_rate": 1.98
+          "ban_rate": 2.0
         },
         "7": {
-          "win_rate": 50.34,
+          "win_rate": 50.35,
           "pick_rate": 0.67,
-          "ban_rate": 2.42
+          "ban_rate": 2.44
         },
         "6": {
-          "win_rate": 51.12,
+          "win_rate": 51.18,
           "pick_rate": 0.51,
-          "ban_rate": 2.5
+          "ban_rate": 2.51
         },
         "5": {
-          "win_rate": 52.43,
+          "win_rate": 52.49,
           "pick_rate": 0.32,
           "ban_rate": 1.67
         }
@@ -8242,32 +8242,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 51.26,
+          "win_rate": 51.24,
           "pick_rate": 0.32,
           "ban_rate": 0.13
         },
         "9": {
-          "win_rate": 51.37,
+          "win_rate": 51.35,
           "pick_rate": 0.39,
           "ban_rate": 0.08
         },
         "8": {
-          "win_rate": 51.58,
+          "win_rate": 51.54,
           "pick_rate": 0.28,
           "ban_rate": 0.12
         },
         "7": {
-          "win_rate": 51.03,
+          "win_rate": 51.0,
           "pick_rate": 0.23,
           "ban_rate": 0.16
         },
         "6": {
-          "win_rate": 50.5,
+          "win_rate": 50.46,
           "pick_rate": 0.2,
           "ban_rate": 0.21
         },
         "5": {
-          "win_rate": 50.18,
+          "win_rate": 50.17,
           "pick_rate": 0.22,
           "ban_rate": 0.29
         }
@@ -8395,12 +8395,12 @@
       },
       "30d": {
         "101": {
-          "win_rate": 50.0,
-          "pick_rate": 0.8,
+          "win_rate": 50.01,
+          "pick_rate": 0.79,
           "ban_rate": 1.25
         },
         "9": {
-          "win_rate": 50.04,
+          "win_rate": 50.05,
           "pick_rate": 1.0,
           "ban_rate": 0.98
         },
@@ -8410,19 +8410,19 @@
           "ban_rate": 1.75
         },
         "7": {
-          "win_rate": 49.54,
-          "pick_rate": 0.61,
+          "win_rate": 49.53,
+          "pick_rate": 0.6,
           "ban_rate": 1.86
         },
         "6": {
-          "win_rate": 49.99,
+          "win_rate": 50.01,
           "pick_rate": 0.39,
-          "ban_rate": 1.23
+          "ban_rate": 1.22
         },
         "5": {
           "win_rate": 50.08,
           "pick_rate": 0.24,
-          "ban_rate": 0.63
+          "ban_rate": 0.62
         }
       }
     },
@@ -8548,34 +8548,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 50.22,
+          "win_rate": 50.24,
           "pick_rate": 0.5,
           "ban_rate": 0.2
         },
         "9": {
-          "win_rate": 49.0,
+          "win_rate": 49.02,
           "pick_rate": 0.3,
           "ban_rate": 0.06
         },
         "8": {
-          "win_rate": 49.95,
-          "pick_rate": 0.54,
+          "win_rate": 50.01,
+          "pick_rate": 0.55,
           "ban_rate": 0.18
         },
         "7": {
-          "win_rate": 51.0,
+          "win_rate": 51.02,
           "pick_rate": 0.68,
           "ban_rate": 0.3
         },
         "6": {
           "win_rate": 51.06,
           "pick_rate": 0.85,
-          "ban_rate": 0.52
+          "ban_rate": 0.53
         },
         "5": {
-          "win_rate": 51.5,
+          "win_rate": 51.51,
           "pick_rate": 0.95,
-          "ban_rate": 0.77
+          "ban_rate": 0.78
         }
       }
     },
@@ -8702,34 +8702,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 50.01,
+          "win_rate": 50.0,
           "pick_rate": 0.73,
           "ban_rate": 2.03
         },
         "9": {
-          "win_rate": 47.98,
-          "pick_rate": 0.5,
-          "ban_rate": 0.73
+          "win_rate": 47.99,
+          "pick_rate": 0.51,
+          "ban_rate": 0.74
         },
         "8": {
-          "win_rate": 49.56,
-          "pick_rate": 0.86,
-          "ban_rate": 2.31
+          "win_rate": 49.59,
+          "pick_rate": 0.87,
+          "ban_rate": 2.36
         },
         "7": {
-          "win_rate": 51.27,
-          "pick_rate": 1.01,
-          "ban_rate": 3.12
+          "win_rate": 51.29,
+          "pick_rate": 1.02,
+          "ban_rate": 3.15
         },
         "6": {
-          "win_rate": 52.04,
-          "pick_rate": 1.1,
-          "ban_rate": 4.64
+          "win_rate": 52.05,
+          "pick_rate": 1.11,
+          "ban_rate": 4.66
         },
         "5": {
           "win_rate": 53.56,
           "pick_rate": 0.86,
-          "ban_rate": 4.94
+          "ban_rate": 4.93
         }
       }
     },
@@ -8748,7 +8748,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_ae19689ee111addb7f2c0e6f8f30a4ec.png",
     "win_rate": 44.33,
     "pick_rate": 1.37,
-    "ban_rate": 4.33,
+    "ban_rate": 4.35,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Badang guide videos",
@@ -8855,32 +8855,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 50.13,
+          "win_rate": 50.12,
           "pick_rate": 1.37,
-          "ban_rate": 4.04
+          "ban_rate": 4.07
         },
         "9": {
           "win_rate": 49.91,
           "pick_rate": 1.47,
-          "ban_rate": 5.25
+          "ban_rate": 5.29
         },
         "8": {
-          "win_rate": 50.58,
+          "win_rate": 50.57,
           "pick_rate": 1.32,
-          "ban_rate": 3.87
+          "ban_rate": 3.86
         },
         "7": {
-          "win_rate": 50.57,
+          "win_rate": 50.56,
           "pick_rate": 1.27,
-          "ban_rate": 2.85
+          "ban_rate": 2.83
         },
         "6": {
-          "win_rate": 50.14,
+          "win_rate": 50.12,
           "pick_rate": 1.17,
-          "ban_rate": 1.66
+          "ban_rate": 1.65
         },
         "5": {
-          "win_rate": 49.88,
+          "win_rate": 49.86,
           "pick_rate": 1.31,
           "ban_rate": 1.22
         }
@@ -9008,34 +9008,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 50.31,
+          "win_rate": 50.33,
           "pick_rate": 0.33,
           "ban_rate": 1.05
         },
         "9": {
-          "win_rate": 49.49,
+          "win_rate": 49.52,
           "pick_rate": 0.32,
-          "ban_rate": 0.71
+          "ban_rate": 0.72
         },
         "8": {
-          "win_rate": 50.87,
+          "win_rate": 50.91,
           "pick_rate": 0.37,
-          "ban_rate": 1.53
+          "ban_rate": 1.54
         },
         "7": {
-          "win_rate": 51.39,
+          "win_rate": 51.4,
           "pick_rate": 0.36,
-          "ban_rate": 1.65
+          "ban_rate": 1.64
         },
         "6": {
-          "win_rate": 51.23,
+          "win_rate": 51.24,
           "pick_rate": 0.32,
           "ban_rate": 1.18
         },
         "5": {
-          "win_rate": 51.3,
+          "win_rate": 51.28,
           "pick_rate": 0.22,
-          "ban_rate": 0.88
+          "ban_rate": 0.89
         }
       }
     },
@@ -9161,32 +9161,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 51.28,
+          "win_rate": 51.27,
           "pick_rate": 0.32,
           "ban_rate": 2.3
         },
         "9": {
-          "win_rate": 50.26,
+          "win_rate": 50.23,
           "pick_rate": 0.24,
-          "ban_rate": 1.19
+          "ban_rate": 1.21
         },
         "8": {
-          "win_rate": 51.26,
+          "win_rate": 51.28,
           "pick_rate": 0.37,
-          "ban_rate": 3.16
+          "ban_rate": 3.22
         },
         "7": {
-          "win_rate": 52.26,
+          "win_rate": 52.27,
           "pick_rate": 0.44,
-          "ban_rate": 4.44
+          "ban_rate": 4.46
         },
         "6": {
-          "win_rate": 52.36,
-          "pick_rate": 0.43,
+          "win_rate": 52.37,
+          "pick_rate": 0.42,
           "ban_rate": 3.47
         },
         "5": {
-          "win_rate": 52.38,
+          "win_rate": 52.39,
           "pick_rate": 0.27,
           "ban_rate": 1.8
         }
@@ -9207,7 +9207,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_564a14b35d0f172bdd7b3d04b33a1d68.png",
     "win_rate": 47.5,
     "pick_rate": 0.68,
-    "ban_rate": 0.46,
+    "ban_rate": 0.47,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Beatrix guide videos",
@@ -9314,34 +9314,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 50.17,
+          "win_rate": 50.16,
           "pick_rate": 0.66,
-          "ban_rate": 0.44
+          "ban_rate": 0.45
         },
         "9": {
-          "win_rate": 50.39,
+          "win_rate": 50.38,
           "pick_rate": 0.84,
           "ban_rate": 0.43
         },
         "8": {
-          "win_rate": 49.82,
+          "win_rate": 49.79,
           "pick_rate": 0.6,
           "ban_rate": 0.37
         },
         "7": {
-          "win_rate": 49.01,
+          "win_rate": 49.0,
           "pick_rate": 0.47,
-          "ban_rate": 0.46
+          "ban_rate": 0.47
         },
         "6": {
-          "win_rate": 50.2,
+          "win_rate": 50.22,
           "pick_rate": 0.34,
-          "ban_rate": 0.54
+          "ban_rate": 0.55
         },
         "5": {
-          "win_rate": 51.48,
+          "win_rate": 51.52,
           "pick_rate": 0.25,
-          "ban_rate": 0.53
+          "ban_rate": 0.54
         }
       }
     },
@@ -9359,8 +9359,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/gms/image/95b6f94a0e37fd02e069223493540e75.jpg",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/gms/image/95b6f94a0e37fd02e069223493540e75.jpg",
     "win_rate": 49.58,
-    "pick_rate": 0.63,
-    "ban_rate": 15.23,
+    "pick_rate": 0.62,
+    "ban_rate": 14.73,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Lukas guide videos",
@@ -9467,34 +9467,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 50.81,
-          "pick_rate": 0.68,
-          "ban_rate": 20.29
+          "win_rate": 50.8,
+          "pick_rate": 0.67,
+          "ban_rate": 19.59
         },
         "9": {
-          "win_rate": 50.97,
-          "pick_rate": 0.86,
-          "ban_rate": 26.91
+          "win_rate": 50.96,
+          "pick_rate": 0.85,
+          "ban_rate": 25.86
         },
         "8": {
-          "win_rate": 50.83,
-          "pick_rate": 0.6,
-          "ban_rate": 20.35
+          "win_rate": 50.79,
+          "pick_rate": 0.59,
+          "ban_rate": 19.47
         },
         "7": {
-          "win_rate": 50.33,
+          "win_rate": 50.29,
           "pick_rate": 0.48,
-          "ban_rate": 13.5
+          "ban_rate": 13.14
         },
         "6": {
-          "win_rate": 50.2,
-          "pick_rate": 0.38,
-          "ban_rate": 6.75
+          "win_rate": 50.18,
+          "pick_rate": 0.37,
+          "ban_rate": 6.61
         },
         "5": {
-          "win_rate": 49.95,
+          "win_rate": 49.94,
           "pick_rate": 0.32,
-          "ban_rate": 3.35
+          "ban_rate": 3.3
         }
       }
     },
@@ -9513,7 +9513,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_81334e359e0b00a4797ce3c80a49ca73.png",
     "win_rate": 48.39,
     "pick_rate": 0.78,
-    "ban_rate": 1.51,
+    "ban_rate": 1.5,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Kagura guide videos",
@@ -9620,34 +9620,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 50.62,
-          "pick_rate": 0.81,
-          "ban_rate": 1.46
+          "win_rate": 50.64,
+          "pick_rate": 0.8,
+          "ban_rate": 1.47
         },
         "9": {
-          "win_rate": 50.37,
+          "win_rate": 50.39,
           "pick_rate": 1.05,
-          "ban_rate": 1.42
+          "ban_rate": 1.43
         },
         "8": {
-          "win_rate": 51.17,
+          "win_rate": 51.2,
           "pick_rate": 0.7,
-          "ban_rate": 1.88
+          "ban_rate": 1.9
         },
         "7": {
-          "win_rate": 50.9,
+          "win_rate": 50.92,
           "pick_rate": 0.54,
           "ban_rate": 1.42
         },
         "6": {
-          "win_rate": 51.34,
+          "win_rate": 51.36,
           "pick_rate": 0.42,
           "ban_rate": 1.22
         },
         "5": {
-          "win_rate": 51.22,
+          "win_rate": 51.26,
           "pick_rate": 0.32,
-          "ban_rate": 0.99
+          "ban_rate": 1.0
         }
       }
     },
@@ -9666,7 +9666,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_4222a9efc85e75188d3048bd7d042d32.png",
     "win_rate": 54.24,
     "pick_rate": 0.57,
-    "ban_rate": 0.79,
+    "ban_rate": 0.8,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Aldous guide videos",
@@ -9773,34 +9773,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 53.45,
-          "pick_rate": 0.55,
-          "ban_rate": 0.75
+          "win_rate": 53.44,
+          "pick_rate": 0.56,
+          "ban_rate": 0.76
         },
         "9": {
-          "win_rate": 52.98,
+          "win_rate": 52.99,
           "pick_rate": 0.43,
           "ban_rate": 0.38
         },
         "8": {
           "win_rate": 53.48,
           "pick_rate": 0.64,
-          "ban_rate": 0.83
+          "ban_rate": 0.85
         },
         "7": {
-          "win_rate": 54.26,
+          "win_rate": 54.25,
           "pick_rate": 0.78,
-          "ban_rate": 1.28
+          "ban_rate": 1.3
         },
         "6": {
-          "win_rate": 53.63,
+          "win_rate": 53.62,
           "pick_rate": 0.71,
-          "ban_rate": 1.33
+          "ban_rate": 1.34
         },
         "5": {
-          "win_rate": 53.44,
-          "pick_rate": 0.56,
-          "ban_rate": 1.48
+          "win_rate": 53.42,
+          "pick_rate": 0.55,
+          "ban_rate": 1.49
         }
       }
     },
@@ -9818,8 +9818,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_ad36ae3824bc4853dcc2f48fef767be1.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_ad36ae3824bc4853dcc2f48fef767be1.png",
     "win_rate": 47.94,
-    "pick_rate": 0.85,
-    "ban_rate": 0.99,
+    "pick_rate": 0.84,
+    "ban_rate": 1.0,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Ixia guide videos",
@@ -9926,34 +9926,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 50.21,
-          "pick_rate": 0.82,
-          "ban_rate": 0.93
+          "win_rate": 50.2,
+          "pick_rate": 0.83,
+          "ban_rate": 0.94
         },
         "9": {
           "win_rate": 50.54,
-          "pick_rate": 0.75,
-          "ban_rate": 0.5
+          "pick_rate": 0.76,
+          "ban_rate": 0.51
         },
         "8": {
-          "win_rate": 49.88,
-          "pick_rate": 0.88,
-          "ban_rate": 1.05
+          "win_rate": 49.87,
+          "pick_rate": 0.89,
+          "ban_rate": 1.08
         },
         "7": {
-          "win_rate": 50.16,
-          "pick_rate": 0.89,
-          "ban_rate": 1.56
+          "win_rate": 50.14,
+          "pick_rate": 0.9,
+          "ban_rate": 1.58
         },
         "6": {
-          "win_rate": 49.92,
-          "pick_rate": 0.92,
-          "ban_rate": 1.73
+          "win_rate": 49.9,
+          "pick_rate": 0.93,
+          "ban_rate": 1.75
         },
         "5": {
-          "win_rate": 49.38,
+          "win_rate": 49.36,
           "pick_rate": 0.94,
-          "ban_rate": 1.16
+          "ban_rate": 1.17
         }
       }
     },
@@ -9972,7 +9972,7 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_e7ec78a2d7f84ef57deac87ec2b40dbf.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_e7ec78a2d7f84ef57deac87ec2b40dbf.png",
     "win_rate": 41.61,
-    "pick_rate": 0.92,
+    "pick_rate": 0.93,
     "ban_rate": 1.73,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
@@ -10080,32 +10080,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 48.7,
+          "win_rate": 48.68,
           "pick_rate": 0.9,
-          "ban_rate": 1.83
+          "ban_rate": 1.82
         },
         "9": {
-          "win_rate": 48.51,
+          "win_rate": 48.49,
           "pick_rate": 1.11,
-          "ban_rate": 1.47
+          "ban_rate": 1.46
         },
         "8": {
-          "win_rate": 48.86,
+          "win_rate": 48.83,
           "pick_rate": 0.84,
-          "ban_rate": 2.19
+          "ban_rate": 2.18
         },
         "7": {
-          "win_rate": 48.4,
+          "win_rate": 48.38,
           "pick_rate": 0.73,
           "ban_rate": 2.54
         },
         "6": {
           "win_rate": 49.69,
           "pick_rate": 0.53,
-          "ban_rate": 2.16
+          "ban_rate": 2.15
         },
         "5": {
-          "win_rate": 51.67,
+          "win_rate": 51.65,
           "pick_rate": 0.35,
           "ban_rate": 1.58
         }
@@ -10127,7 +10127,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_3197492c35e6a2918d9196e4989cfda9.png",
     "win_rate": 40.17,
     "pick_rate": 0.8,
-    "ban_rate": 2.82,
+    "ban_rate": 2.81,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Harley guide videos",
@@ -10234,34 +10234,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 48.4,
-          "pick_rate": 0.8,
-          "ban_rate": 2.89
+          "win_rate": 48.38,
+          "pick_rate": 0.81,
+          "ban_rate": 2.88
         },
         "9": {
-          "win_rate": 48.68,
+          "win_rate": 48.67,
           "pick_rate": 0.64,
-          "ban_rate": 0.84
+          "ban_rate": 0.85
         },
         "8": {
-          "win_rate": 48.23,
+          "win_rate": 48.21,
           "pick_rate": 0.89,
-          "ban_rate": 2.8
+          "ban_rate": 2.84
         },
         "7": {
-          "win_rate": 48.23,
-          "pick_rate": 1.06,
-          "ban_rate": 4.91
+          "win_rate": 48.21,
+          "pick_rate": 1.07,
+          "ban_rate": 4.95
         },
         "6": {
-          "win_rate": 48.16,
-          "pick_rate": 1.09,
-          "ban_rate": 7.61
+          "win_rate": 48.13,
+          "pick_rate": 1.08,
+          "ban_rate": 7.62
         },
         "5": {
-          "win_rate": 48.08,
+          "win_rate": 48.04,
           "pick_rate": 0.82,
-          "ban_rate": 7.2
+          "ban_rate": 7.18
         }
       }
     },
@@ -10280,7 +10280,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_2fc38a2e465b275a72c3308152cab77d.png",
     "win_rate": 48.95,
     "pick_rate": 0.85,
-    "ban_rate": 1.69,
+    "ban_rate": 1.7,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Thamuz guide videos",
@@ -10387,34 +10387,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 48.8,
+          "win_rate": 48.81,
           "pick_rate": 0.85,
-          "ban_rate": 1.64
+          "ban_rate": 1.65
         },
         "9": {
-          "win_rate": 48.43,
+          "win_rate": 48.44,
           "pick_rate": 0.54,
           "ban_rate": 0.45
         },
         "8": {
-          "win_rate": 49.07,
-          "pick_rate": 0.82,
-          "ban_rate": 1.38
+          "win_rate": 49.1,
+          "pick_rate": 0.83,
+          "ban_rate": 1.42
         },
         "7": {
           "win_rate": 49.61,
           "pick_rate": 1.03,
-          "ban_rate": 2.54
+          "ban_rate": 2.57
         },
         "6": {
-          "win_rate": 48.71,
-          "pick_rate": 1.46,
-          "ban_rate": 4.24
+          "win_rate": 48.73,
+          "pick_rate": 1.47,
+          "ban_rate": 4.3
         },
         "5": {
-          "win_rate": 48.52,
-          "pick_rate": 2.26,
-          "ban_rate": 6.16
+          "win_rate": 48.54,
+          "pick_rate": 2.28,
+          "ban_rate": 6.21
         }
       }
     },
@@ -10433,7 +10433,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_141cd91af493fe420541835221d24c18.png",
     "win_rate": 44.35,
     "pick_rate": 0.61,
-    "ban_rate": 0.91,
+    "ban_rate": 0.93,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Karrie guide videos",
@@ -10540,34 +10540,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 49.31,
-          "pick_rate": 0.59,
-          "ban_rate": 0.88
+          "win_rate": 49.32,
+          "pick_rate": 0.6,
+          "ban_rate": 0.89
         },
         "9": {
-          "win_rate": 49.41,
+          "win_rate": 49.42,
           "pick_rate": 0.63,
-          "ban_rate": 0.67
+          "ban_rate": 0.68
         },
         "8": {
-          "win_rate": 49.71,
+          "win_rate": 49.72,
           "pick_rate": 0.6,
-          "ban_rate": 0.97
+          "ban_rate": 0.98
         },
         "7": {
-          "win_rate": 49.05,
+          "win_rate": 49.04,
           "pick_rate": 0.55,
-          "ban_rate": 1.1
+          "ban_rate": 1.11
         },
         "6": {
-          "win_rate": 48.54,
+          "win_rate": 48.53,
           "pick_rate": 0.51,
-          "ban_rate": 1.26
+          "ban_rate": 1.29
         },
         "5": {
-          "win_rate": 49.17,
+          "win_rate": 49.19,
           "pick_rate": 0.46,
-          "ban_rate": 1.24
+          "ban_rate": 1.26
         }
       }
     },
@@ -10586,7 +10586,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/gms/image/1dca7f088da27d5a12faf83f7c1f8269.jpg",
     "win_rate": 48.76,
     "pick_rate": 1.94,
-    "ban_rate": 57.01,
+    "ban_rate": 57.13,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Obsidia guide videos",
@@ -10693,34 +10693,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 52.87,
-          "pick_rate": 2.0,
-          "ban_rate": 55.32
+          "win_rate": 52.86,
+          "pick_rate": 1.99,
+          "ban_rate": 55.54
         },
         "9": {
-          "win_rate": 52.56,
-          "pick_rate": 2.32,
-          "ban_rate": 65.62
+          "win_rate": 52.54,
+          "pick_rate": 2.31,
+          "ban_rate": 65.78
         },
         "8": {
-          "win_rate": 53.94,
-          "pick_rate": 1.96,
-          "ban_rate": 57.42
+          "win_rate": 53.95,
+          "pick_rate": 1.95,
+          "ban_rate": 57.44
         },
         "7": {
           "win_rate": 53.51,
           "pick_rate": 1.67,
-          "ban_rate": 49.34
+          "ban_rate": 49.45
         },
         "6": {
           "win_rate": 52.38,
           "pick_rate": 1.38,
-          "ban_rate": 31.28
+          "ban_rate": 31.36
         },
         "5": {
-          "win_rate": 51.78,
+          "win_rate": 51.8,
           "pick_rate": 1.16,
-          "ban_rate": 16.31
+          "ban_rate": 16.37
         }
       }
     },
@@ -10846,34 +10846,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 50.27,
+          "win_rate": 50.26,
           "pick_rate": 0.91,
           "ban_rate": 0.27
         },
         "9": {
-          "win_rate": 51.18,
-          "pick_rate": 1.07,
-          "ban_rate": 0.15
+          "win_rate": 51.15,
+          "pick_rate": 1.08,
+          "ban_rate": 0.16
         },
         "8": {
-          "win_rate": 50.22,
-          "pick_rate": 0.82,
+          "win_rate": 50.19,
+          "pick_rate": 0.81,
           "ban_rate": 0.24
         },
         "7": {
-          "win_rate": 48.79,
+          "win_rate": 48.76,
           "pick_rate": 0.73,
-          "ban_rate": 0.33
+          "ban_rate": 0.34
         },
         "6": {
-          "win_rate": 47.2,
-          "pick_rate": 0.61,
+          "win_rate": 47.19,
+          "pick_rate": 0.62,
           "ban_rate": 0.48
         },
         "5": {
-          "win_rate": 46.82,
+          "win_rate": 46.84,
           "pick_rate": 0.7,
-          "ban_rate": 0.96
+          "ban_rate": 0.97
         }
       }
     },
@@ -10892,7 +10892,7 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_af290850533bcaeaf7630d573969a74c.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_af290850533bcaeaf7630d573969a74c.png",
     "win_rate": 43.5,
-    "pick_rate": 0.69,
+    "pick_rate": 0.7,
     "ban_rate": 0.8,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
@@ -11000,34 +11000,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 49.8,
+          "win_rate": 49.78,
           "pick_rate": 0.69,
           "ban_rate": 0.79
         },
         "9": {
-          "win_rate": 49.27,
-          "pick_rate": 0.57,
+          "win_rate": 49.26,
+          "pick_rate": 0.58,
           "ban_rate": 0.3
         },
         "8": {
-          "win_rate": 49.87,
-          "pick_rate": 0.74,
-          "ban_rate": 0.87
+          "win_rate": 49.85,
+          "pick_rate": 0.75,
+          "ban_rate": 0.88
         },
         "7": {
           "win_rate": 50.06,
           "pick_rate": 0.82,
-          "ban_rate": 1.32
+          "ban_rate": 1.33
         },
         "6": {
-          "win_rate": 50.4,
-          "pick_rate": 0.85,
-          "ban_rate": 1.69
+          "win_rate": 50.38,
+          "pick_rate": 0.86,
+          "ban_rate": 1.7
         },
         "5": {
-          "win_rate": 51.04,
+          "win_rate": 51.03,
           "pick_rate": 0.87,
-          "ban_rate": 1.95
+          "ban_rate": 1.96
         }
       }
     },
@@ -11154,14 +11154,14 @@
       },
       "30d": {
         "101": {
-          "win_rate": 49.32,
+          "win_rate": 49.31,
           "pick_rate": 0.44,
           "ban_rate": 0.29
         },
         "9": {
           "win_rate": 49.46,
           "pick_rate": 0.36,
-          "ban_rate": 0.12
+          "ban_rate": 0.13
         },
         "8": {
           "win_rate": 49.07,
@@ -11169,17 +11169,17 @@
           "ban_rate": 0.27
         },
         "7": {
-          "win_rate": 49.48,
-          "pick_rate": 0.58,
+          "win_rate": 49.46,
+          "pick_rate": 0.57,
           "ban_rate": 0.43
         },
         "6": {
-          "win_rate": 49.14,
-          "pick_rate": 0.55,
+          "win_rate": 49.12,
+          "pick_rate": 0.54,
           "ban_rate": 0.56
         },
         "5": {
-          "win_rate": 49.17,
+          "win_rate": 49.15,
           "pick_rate": 0.53,
           "ban_rate": 1.07
         }
@@ -11200,8 +11200,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_34013ffb449baa842122de6126e43259.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_34013ffb449baa842122de6126e43259.png",
     "win_rate": 49.01,
-    "pick_rate": 0.73,
-    "ban_rate": 13.13,
+    "pick_rate": 0.72,
+    "ban_rate": 13.05,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Alice guide videos",
@@ -11308,34 +11308,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 50.13,
+          "win_rate": 50.11,
           "pick_rate": 0.79,
-          "ban_rate": 13.41
+          "ban_rate": 13.39
         },
         "9": {
-          "win_rate": 50.28,
-          "pick_rate": 0.92,
-          "ban_rate": 7.97
+          "win_rate": 50.26,
+          "pick_rate": 0.91,
+          "ban_rate": 7.95
         },
         "8": {
-          "win_rate": 49.88,
-          "pick_rate": 0.79,
-          "ban_rate": 17.58
+          "win_rate": 49.85,
+          "pick_rate": 0.78,
+          "ban_rate": 17.68
         },
         "7": {
-          "win_rate": 49.91,
-          "pick_rate": 0.69,
-          "ban_rate": 22.83
+          "win_rate": 49.87,
+          "pick_rate": 0.68,
+          "ban_rate": 22.97
         },
         "6": {
-          "win_rate": 49.99,
-          "pick_rate": 0.56,
-          "ban_rate": 19.81
+          "win_rate": 49.98,
+          "pick_rate": 0.55,
+          "ban_rate": 19.9
         },
         "5": {
-          "win_rate": 49.91,
-          "pick_rate": 0.37,
-          "ban_rate": 13.14
+          "win_rate": 49.86,
+          "pick_rate": 0.36,
+          "ban_rate": 13.17
         }
       }
     },
@@ -11354,7 +11354,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_4fcae9e3a7db0bd9f49aea013839d217.png",
     "win_rate": 47.88,
     "pick_rate": 0.64,
-    "ban_rate": 4.79,
+    "ban_rate": 4.81,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Helcurt guide videos",
@@ -11461,34 +11461,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 47.89,
-          "pick_rate": 0.62,
+          "win_rate": 47.88,
+          "pick_rate": 0.63,
           "ban_rate": 4.75
         },
         "9": {
           "win_rate": 46.73,
           "pick_rate": 0.45,
-          "ban_rate": 2.47
+          "ban_rate": 2.5
         },
         "8": {
-          "win_rate": 48.04,
-          "pick_rate": 0.7,
-          "ban_rate": 6.13
+          "win_rate": 48.06,
+          "pick_rate": 0.71,
+          "ban_rate": 6.21
         },
         "7": {
-          "win_rate": 48.74,
-          "pick_rate": 0.86,
-          "ban_rate": 8.65
+          "win_rate": 48.73,
+          "pick_rate": 0.87,
+          "ban_rate": 8.66
         },
         "6": {
-          "win_rate": 48.83,
+          "win_rate": 48.82,
           "pick_rate": 0.91,
-          "ban_rate": 7.63
+          "ban_rate": 7.61
         },
         "5": {
-          "win_rate": 48.95,
+          "win_rate": 48.97,
           "pick_rate": 0.82,
-          "ban_rate": 5.61
+          "ban_rate": 5.58
         }
       }
     },
@@ -11507,7 +11507,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_e3171fbce7f67586df05233bfa1635c5.png",
     "win_rate": 41.96,
     "pick_rate": 1.1,
-    "ban_rate": 28.07,
+    "ban_rate": 28.22,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Saber guide videos",
@@ -11614,34 +11614,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 51.55,
-          "pick_rate": 1.07,
-          "ban_rate": 26.99
+          "win_rate": 51.57,
+          "pick_rate": 1.08,
+          "ban_rate": 27.15
         },
         "9": {
           "win_rate": 53.54,
-          "pick_rate": 0.86,
-          "ban_rate": 14.91
+          "pick_rate": 0.87,
+          "ban_rate": 15.23
         },
         "8": {
           "win_rate": 50.82,
-          "pick_rate": 1.04,
-          "ban_rate": 33.7
+          "pick_rate": 1.05,
+          "ban_rate": 34.23
         },
         "7": {
-          "win_rate": 51.04,
-          "pick_rate": 1.21,
-          "ban_rate": 45.31
+          "win_rate": 51.05,
+          "pick_rate": 1.22,
+          "ban_rate": 45.55
         },
         "6": {
-          "win_rate": 49.72,
-          "pick_rate": 1.52,
-          "ban_rate": 43.8
+          "win_rate": 49.71,
+          "pick_rate": 1.53,
+          "ban_rate": 43.79
         },
         "5": {
-          "win_rate": 48.06,
-          "pick_rate": 1.87,
-          "ban_rate": 36.31
+          "win_rate": 48.03,
+          "pick_rate": 1.88,
+          "ban_rate": 36.23
         }
       }
     },
@@ -11661,7 +11661,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_dd47c9cac5a4848e8d4d0246a6739fec.png",
     "win_rate": 43.66,
     "pick_rate": 0.53,
-    "ban_rate": 2.05,
+    "ban_rate": 2.02,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Barats guide videos",
@@ -11769,31 +11769,31 @@
       "30d": {
         "101": {
           "win_rate": 51.73,
-          "pick_rate": 0.58,
-          "ban_rate": 2.36
+          "pick_rate": 0.57,
+          "ban_rate": 2.33
         },
         "9": {
-          "win_rate": 51.78,
-          "pick_rate": 0.7,
-          "ban_rate": 2.79
+          "win_rate": 51.79,
+          "pick_rate": 0.69,
+          "ban_rate": 2.75
         },
         "8": {
-          "win_rate": 51.86,
-          "pick_rate": 0.53,
-          "ban_rate": 2.86
+          "win_rate": 51.87,
+          "pick_rate": 0.52,
+          "ban_rate": 2.82
         },
         "7": {
-          "win_rate": 51.93,
-          "pick_rate": 0.46,
-          "ban_rate": 2.09
+          "win_rate": 51.92,
+          "pick_rate": 0.45,
+          "ban_rate": 2.04
         },
         "6": {
-          "win_rate": 51.19,
+          "win_rate": 51.17,
           "pick_rate": 0.38,
-          "ban_rate": 0.9
+          "ban_rate": 0.89
         },
         "5": {
-          "win_rate": 50.52,
+          "win_rate": 50.51,
           "pick_rate": 0.33,
           "ban_rate": 0.4
         }
@@ -11922,32 +11922,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 50.4,
+          "win_rate": 50.37,
           "pick_rate": 0.09,
           "ban_rate": 0.35
         },
         "9": {
-          "win_rate": 50.79,
-          "pick_rate": 0.13,
+          "win_rate": 50.75,
+          "pick_rate": 0.12,
           "ban_rate": 0.37
         },
         "8": {
-          "win_rate": 49.97,
+          "win_rate": 49.94,
           "pick_rate": 0.08,
-          "ban_rate": 0.42
+          "ban_rate": 0.41
         },
         "7": {
-          "win_rate": 49.07,
+          "win_rate": 49.03,
           "pick_rate": 0.05,
           "ban_rate": 0.34
         },
         "6": {
-          "win_rate": 48.74,
+          "win_rate": 48.73,
           "pick_rate": 0.04,
           "ban_rate": 0.22
         },
         "5": {
-          "win_rate": 48.4,
+          "win_rate": 48.32,
           "pick_rate": 0.02,
           "ban_rate": 0.2
         }
@@ -11968,7 +11968,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_3f372795b38be1e2b2037229928bfe57.png",
     "win_rate": 49.49,
     "pick_rate": 0.54,
-    "ban_rate": 2.0,
+    "ban_rate": 1.99,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "X.Borg guide videos",
@@ -12075,34 +12075,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 49.86,
+          "win_rate": 49.85,
           "pick_rate": 0.55,
           "ban_rate": 1.98
         },
         "9": {
-          "win_rate": 48.91,
+          "win_rate": 48.92,
           "pick_rate": 0.53,
-          "ban_rate": 0.96
+          "ban_rate": 0.97
         },
         "8": {
           "win_rate": 50.36,
           "pick_rate": 0.62,
-          "ban_rate": 2.81
+          "ban_rate": 2.85
         },
         "7": {
-          "win_rate": 50.76,
+          "win_rate": 50.74,
           "pick_rate": 0.6,
-          "ban_rate": 3.52
+          "ban_rate": 3.54
         },
         "6": {
           "win_rate": 51.35,
-          "pick_rate": 0.57,
+          "pick_rate": 0.56,
           "ban_rate": 3.39
         },
         "5": {
-          "win_rate": 51.08,
-          "pick_rate": 0.41,
-          "ban_rate": 1.68
+          "win_rate": 51.07,
+          "pick_rate": 0.4,
+          "ban_rate": 1.67
         }
       }
     },
@@ -12121,7 +12121,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_526c87ad0a41e34499fedefdc90357c6.png",
     "win_rate": 44.08,
     "pick_rate": 0.76,
-    "ban_rate": 0.22,
+    "ban_rate": 0.23,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Claude guide videos",
@@ -12228,33 +12228,33 @@
       },
       "30d": {
         "101": {
-          "win_rate": 48.57,
+          "win_rate": 48.54,
           "pick_rate": 0.76,
           "ban_rate": 0.22
         },
         "9": {
-          "win_rate": 48.24,
+          "win_rate": 48.22,
           "pick_rate": 0.94,
           "ban_rate": 0.14
         },
         "8": {
-          "win_rate": 49.15,
-          "pick_rate": 0.74,
-          "ban_rate": 0.24
+          "win_rate": 49.13,
+          "pick_rate": 0.73,
+          "ban_rate": 0.25
         },
         "7": {
-          "win_rate": 48.67,
+          "win_rate": 48.65,
           "pick_rate": 0.6,
           "ban_rate": 0.33
         },
         "6": {
-          "win_rate": 49.47,
+          "win_rate": 49.44,
           "pick_rate": 0.38,
-          "ban_rate": 0.35
+          "ban_rate": 0.36
         },
         "5": {
-          "win_rate": 51.03,
-          "pick_rate": 0.26,
+          "win_rate": 51.01,
+          "pick_rate": 0.27,
           "ban_rate": 0.34
         }
       }
@@ -12386,12 +12386,12 @@
           "ban_rate": 0.06
         },
         "9": {
-          "win_rate": 48.58,
-          "pick_rate": 0.21,
+          "win_rate": 48.57,
+          "pick_rate": 0.22,
           "ban_rate": 0.05
         },
         "8": {
-          "win_rate": 46.36,
+          "win_rate": 46.35,
           "pick_rate": 0.13,
           "ban_rate": 0.06
         },
@@ -12401,12 +12401,12 @@
           "ban_rate": 0.07
         },
         "6": {
-          "win_rate": 45.85,
+          "win_rate": 45.91,
           "pick_rate": 0.06,
           "ban_rate": 0.07
         },
         "5": {
-          "win_rate": 46.57,
+          "win_rate": 46.6,
           "pick_rate": 0.05,
           "ban_rate": 0.08
         }
@@ -12427,7 +12427,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_b0de2d71aeb40a289c44288b1861b641.png",
     "win_rate": 43.44,
     "pick_rate": 1.26,
-    "ban_rate": 3.22,
+    "ban_rate": 3.21,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Gusion guide videos",
@@ -12534,34 +12534,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 48.7,
+          "win_rate": 48.69,
           "pick_rate": 1.25,
           "ban_rate": 3.22
         },
         "9": {
-          "win_rate": 48.87,
+          "win_rate": 48.86,
           "pick_rate": 1.16,
-          "ban_rate": 1.86
+          "ban_rate": 1.87
         },
         "8": {
-          "win_rate": 48.62,
-          "pick_rate": 1.42,
-          "ban_rate": 4.17
+          "win_rate": 48.61,
+          "pick_rate": 1.43,
+          "ban_rate": 4.22
         },
         "7": {
-          "win_rate": 48.28,
+          "win_rate": 48.27,
           "pick_rate": 1.49,
           "ban_rate": 4.56
         },
         "6": {
           "win_rate": 48.59,
-          "pick_rate": 1.25,
-          "ban_rate": 5.49
+          "pick_rate": 1.24,
+          "ban_rate": 5.48
         },
         "5": {
-          "win_rate": 49.12,
-          "pick_rate": 0.97,
-          "ban_rate": 4.58
+          "win_rate": 49.11,
+          "pick_rate": 0.96,
+          "ban_rate": 4.55
         }
       }
     },
@@ -12687,12 +12687,12 @@
       },
       "30d": {
         "101": {
-          "win_rate": 50.53,
+          "win_rate": 50.52,
           "pick_rate": 0.66,
           "ban_rate": 0.19
         },
         "9": {
-          "win_rate": 50.66,
+          "win_rate": 50.65,
           "pick_rate": 0.71,
           "ban_rate": 0.12
         },
@@ -12707,14 +12707,14 @@
           "ban_rate": 0.22
         },
         "6": {
-          "win_rate": 49.66,
+          "win_rate": 49.67,
           "pick_rate": 0.6,
-          "ban_rate": 0.29
+          "ban_rate": 0.3
         },
         "5": {
-          "win_rate": 50.0,
+          "win_rate": 49.98,
           "pick_rate": 0.61,
-          "ban_rate": 0.41
+          "ban_rate": 0.42
         }
       }
     },
@@ -12842,17 +12842,17 @@
       "30d": {
         "101": {
           "win_rate": 48.22,
-          "pick_rate": 0.26,
+          "pick_rate": 0.25,
           "ban_rate": 0.09
         },
         "9": {
-          "win_rate": 46.43,
+          "win_rate": 46.45,
           "pick_rate": 0.23,
           "ban_rate": 0.05
         },
         "8": {
-          "win_rate": 49.08,
-          "pick_rate": 0.3,
+          "win_rate": 49.12,
+          "pick_rate": 0.29,
           "ban_rate": 0.09
         },
         "7": {
@@ -12861,12 +12861,12 @@
           "ban_rate": 0.13
         },
         "6": {
-          "win_rate": 50.5,
+          "win_rate": 50.53,
           "pick_rate": 0.26,
           "ban_rate": 0.17
         },
         "5": {
-          "win_rate": 51.02,
+          "win_rate": 51.03,
           "pick_rate": 0.22,
           "ban_rate": 0.27
         }
@@ -12887,7 +12887,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_07643d046530288eb0ff56f13b5e31dd.png",
     "win_rate": 32.7,
     "pick_rate": 1.75,
-    "ban_rate": 13.67,
+    "ban_rate": 13.69,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Angela guide videos",
@@ -12996,32 +12996,32 @@
         "101": {
           "win_rate": 49.84,
           "pick_rate": 1.76,
-          "ban_rate": 13.3
+          "ban_rate": 13.36
         },
         "9": {
-          "win_rate": 49.52,
+          "win_rate": 49.5,
           "pick_rate": 1.93,
-          "ban_rate": 11.06
+          "ban_rate": 11.12
         },
         "8": {
-          "win_rate": 49.63,
+          "win_rate": 49.66,
           "pick_rate": 1.76,
-          "ban_rate": 14.78
+          "ban_rate": 14.97
         },
         "7": {
-          "win_rate": 50.23,
+          "win_rate": 50.25,
           "pick_rate": 1.59,
-          "ban_rate": 17.9
+          "ban_rate": 18.0
         },
         "6": {
-          "win_rate": 50.9,
-          "pick_rate": 1.49,
-          "ban_rate": 16.56
+          "win_rate": 50.92,
+          "pick_rate": 1.48,
+          "ban_rate": 16.59
         },
         "5": {
-          "win_rate": 51.76,
+          "win_rate": 51.78,
           "pick_rate": 1.15,
-          "ban_rate": 10.39
+          "ban_rate": 10.37
         }
       }
     },
@@ -13040,7 +13040,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_86c82f8ea9c76bfb38f5fa83320928e6.png",
     "win_rate": 49.19,
     "pick_rate": 1.68,
-    "ban_rate": 37.92,
+    "ban_rate": 37.7,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Eudora guide videos",
@@ -13147,34 +13147,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 50.25,
+          "win_rate": 50.26,
           "pick_rate": 1.68,
-          "ban_rate": 40.04
+          "ban_rate": 39.7
         },
         "9": {
-          "win_rate": 50.33,
-          "pick_rate": 1.64,
-          "ban_rate": 33.02
+          "win_rate": 50.35,
+          "pick_rate": 1.63,
+          "ban_rate": 32.77
         },
         "8": {
-          "win_rate": 50.09,
+          "win_rate": 50.12,
           "pick_rate": 1.67,
-          "ban_rate": 50.88
+          "ban_rate": 50.63
         },
         "7": {
-          "win_rate": 50.53,
+          "win_rate": 50.55,
           "pick_rate": 1.72,
-          "ban_rate": 52.87
+          "ban_rate": 52.63
         },
         "6": {
           "win_rate": 50.08,
           "pick_rate": 1.83,
-          "ban_rate": 43.83
+          "ban_rate": 43.47
         },
         "5": {
-          "win_rate": 49.6,
-          "pick_rate": 1.78,
-          "ban_rate": 28.65
+          "win_rate": 49.59,
+          "pick_rate": 1.77,
+          "ban_rate": 28.38
         }
       }
     },
@@ -13300,32 +13300,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 48.16,
+          "win_rate": 48.17,
           "pick_rate": 0.57,
           "ban_rate": 0.3
         },
         "9": {
-          "win_rate": 46.07,
+          "win_rate": 46.09,
           "pick_rate": 0.4,
           "ban_rate": 0.09
         },
         "8": {
-          "win_rate": 48.09,
+          "win_rate": 48.13,
           "pick_rate": 0.65,
-          "ban_rate": 0.27
+          "ban_rate": 0.28
         },
         "7": {
-          "win_rate": 49.17,
+          "win_rate": 49.18,
           "pick_rate": 0.78,
-          "ban_rate": 0.48
+          "ban_rate": 0.49
         },
         "6": {
-          "win_rate": 50.19,
+          "win_rate": 50.22,
           "pick_rate": 0.84,
-          "ban_rate": 0.77
+          "ban_rate": 0.78
         },
         "5": {
-          "win_rate": 51.32,
+          "win_rate": 51.33,
           "pick_rate": 0.76,
           "ban_rate": 0.93
         }
@@ -13454,32 +13454,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 47.87,
+          "win_rate": 47.89,
           "pick_rate": 0.04,
           "ban_rate": 0.23
         },
         "9": {
-          "win_rate": 48.28,
+          "win_rate": 48.27,
           "pick_rate": 0.05,
           "ban_rate": 0.21
         },
         "8": {
-          "win_rate": 47.08,
+          "win_rate": 47.11,
           "pick_rate": 0.04,
           "ban_rate": 0.2
         },
         "7": {
-          "win_rate": 47.31,
+          "win_rate": 47.3,
           "pick_rate": 0.03,
           "ban_rate": 0.23
         },
         "6": {
-          "win_rate": 47.22,
+          "win_rate": 47.28,
           "pick_rate": 0.02,
-          "ban_rate": 0.25
+          "ban_rate": 0.26
         },
         "5": {
-          "win_rate": 46.46,
+          "win_rate": 46.5,
           "pick_rate": 0.02,
           "ban_rate": 0.5
         }
@@ -13499,7 +13499,7 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_84a089c2608b908b87c01ce7af5c3162.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_84a089c2608b908b87c01ce7af5c3162.png",
     "win_rate": 43.28,
-    "pick_rate": 0.51,
+    "pick_rate": 0.52,
     "ban_rate": 0.43,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
@@ -13607,34 +13607,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 48.73,
-          "pick_rate": 0.48,
-          "ban_rate": 0.4
+          "win_rate": 48.72,
+          "pick_rate": 0.49,
+          "ban_rate": 0.41
         },
         "9": {
-          "win_rate": 47.7,
+          "win_rate": 47.69,
           "pick_rate": 0.52,
           "ban_rate": 0.18
         },
         "8": {
-          "win_rate": 49.45,
+          "win_rate": 49.47,
           "pick_rate": 0.46,
-          "ban_rate": 0.44
+          "ban_rate": 0.45
         },
         "7": {
-          "win_rate": 49.84,
-          "pick_rate": 0.43,
-          "ban_rate": 0.67
+          "win_rate": 49.85,
+          "pick_rate": 0.44,
+          "ban_rate": 0.68
         },
         "6": {
-          "win_rate": 50.53,
+          "win_rate": 50.56,
           "pick_rate": 0.46,
-          "ban_rate": 0.84
+          "ban_rate": 0.85
         },
         "5": {
-          "win_rate": 50.94,
+          "win_rate": 50.96,
           "pick_rate": 0.43,
-          "ban_rate": 0.77
+          "ban_rate": 0.78
         }
       }
     },
@@ -13653,8 +13653,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/gms/image/d6348e65d8d0d4ca8b0738d691cef440.jpg",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/gms/image/d6348e65d8d0d4ca8b0738d691cef440.jpg",
     "win_rate": 49.51,
-    "pick_rate": 0.69,
-    "ban_rate": 4.98,
+    "pick_rate": 0.7,
+    "ban_rate": 5.0,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Sora guide videos",
@@ -13763,32 +13763,32 @@
         "101": {
           "win_rate": 49.4,
           "pick_rate": 0.69,
-          "ban_rate": 4.81
+          "ban_rate": 4.83
         },
         "9": {
           "win_rate": 49.54,
           "pick_rate": 0.87,
-          "ban_rate": 3.13
+          "ban_rate": 3.16
         },
         "8": {
-          "win_rate": 49.28,
+          "win_rate": 49.29,
           "pick_rate": 0.63,
-          "ban_rate": 6.38
+          "ban_rate": 6.45
         },
         "7": {
           "win_rate": 49.01,
           "pick_rate": 0.5,
-          "ban_rate": 7.83
+          "ban_rate": 7.9
         },
         "6": {
           "win_rate": 49.03,
           "pick_rate": 0.38,
-          "ban_rate": 6.42
+          "ban_rate": 6.46
         },
         "5": {
           "win_rate": 48.65,
           "pick_rate": 0.28,
-          "ban_rate": 4.22
+          "ban_rate": 4.23
         }
       }
     },
@@ -13914,32 +13914,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 47.75,
+          "win_rate": 47.72,
           "pick_rate": 0.34,
           "ban_rate": 0.27
         },
         "9": {
-          "win_rate": 47.11,
+          "win_rate": 47.1,
           "pick_rate": 0.41,
-          "ban_rate": 0.1
+          "ban_rate": 0.11
         },
         "8": {
-          "win_rate": 48.34,
-          "pick_rate": 0.34,
+          "win_rate": 48.3,
+          "pick_rate": 0.35,
           "ban_rate": 0.29
         },
         "7": {
-          "win_rate": 48.57,
+          "win_rate": 48.54,
           "pick_rate": 0.3,
-          "ban_rate": 0.49
+          "ban_rate": 0.5
         },
         "6": {
-          "win_rate": 49.52,
+          "win_rate": 49.48,
           "pick_rate": 0.2,
-          "ban_rate": 0.61
+          "ban_rate": 0.62
         },
         "5": {
-          "win_rate": 51.0,
+          "win_rate": 51.02,
           "pick_rate": 0.13,
           "ban_rate": 0.54
         }
@@ -14067,32 +14067,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 47.27,
-          "pick_rate": 0.14,
+          "win_rate": 47.25,
+          "pick_rate": 0.15,
           "ban_rate": 0.14
         },
         "9": {
-          "win_rate": 47.0,
+          "win_rate": 46.99,
           "pick_rate": 0.16,
           "ban_rate": 0.08
         },
         "8": {
-          "win_rate": 48.24,
+          "win_rate": 48.23,
           "pick_rate": 0.15,
-          "ban_rate": 0.16
+          "ban_rate": 0.17
         },
         "7": {
-          "win_rate": 47.51,
+          "win_rate": 47.46,
           "pick_rate": 0.12,
           "ban_rate": 0.21
         },
         "6": {
-          "win_rate": 47.38,
+          "win_rate": 47.4,
           "pick_rate": 0.1,
           "ban_rate": 0.24
         },
         "5": {
-          "win_rate": 44.99,
+          "win_rate": 45.05,
           "pick_rate": 0.09,
           "ban_rate": 0.25
         }
@@ -14112,7 +14112,7 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_d6af7bfc2f67e7bc30dec2c3bd115f91.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_d6af7bfc2f67e7bc30dec2c3bd115f91.png",
     "win_rate": 47.36,
-    "pick_rate": 0.27,
+    "pick_rate": 0.26,
     "ban_rate": 0.22,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
@@ -14220,32 +14220,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 48.61,
+          "win_rate": 48.62,
           "pick_rate": 0.27,
           "ban_rate": 0.23
         },
         "9": {
-          "win_rate": 47.06,
+          "win_rate": 47.1,
           "pick_rate": 0.24,
           "ban_rate": 0.11
         },
         "8": {
-          "win_rate": 49.08,
+          "win_rate": 49.12,
           "pick_rate": 0.32,
           "ban_rate": 0.25
         },
         "7": {
-          "win_rate": 50.12,
-          "pick_rate": 0.32,
+          "win_rate": 50.13,
+          "pick_rate": 0.31,
           "ban_rate": 0.38
         },
         "6": {
-          "win_rate": 50.85,
+          "win_rate": 50.84,
           "pick_rate": 0.27,
           "ban_rate": 0.43
         },
         "5": {
-          "win_rate": 51.41,
+          "win_rate": 51.4,
           "pick_rate": 0.19,
           "ban_rate": 0.47
         }
@@ -14265,8 +14265,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_5a532838b7358fed58458c612da3d59b.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_5a532838b7358fed58458c612da3d59b.png",
     "win_rate": 44.84,
-    "pick_rate": 1.51,
-    "ban_rate": 1.63,
+    "pick_rate": 1.5,
+    "ban_rate": 1.62,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Layla guide videos",
@@ -14374,33 +14374,33 @@
       "30d": {
         "101": {
           "win_rate": 49.44,
-          "pick_rate": 1.62,
+          "pick_rate": 1.61,
           "ban_rate": 1.72
         },
         "9": {
-          "win_rate": 48.27,
+          "win_rate": 48.28,
           "pick_rate": 0.93,
           "ban_rate": 0.59
         },
         "8": {
           "win_rate": 49.03,
           "pick_rate": 1.77,
-          "ban_rate": 1.56
+          "ban_rate": 1.57
         },
         "7": {
           "win_rate": 50.18,
-          "pick_rate": 2.32,
-          "ban_rate": 2.75
+          "pick_rate": 2.31,
+          "ban_rate": 2.76
         },
         "6": {
-          "win_rate": 50.18,
-          "pick_rate": 2.83,
-          "ban_rate": 4.15
+          "win_rate": 50.17,
+          "pick_rate": 2.82,
+          "ban_rate": 4.16
         },
         "5": {
           "win_rate": 50.73,
-          "pick_rate": 3.36,
-          "ban_rate": 5.32
+          "pick_rate": 3.34,
+          "ban_rate": 5.33
         }
       }
     },
@@ -14526,34 +14526,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 48.13,
-          "pick_rate": 0.72,
+          "win_rate": 48.11,
+          "pick_rate": 0.73,
           "ban_rate": 1.48
         },
         "9": {
-          "win_rate": 48.23,
-          "pick_rate": 0.75,
-          "ban_rate": 0.58
+          "win_rate": 48.22,
+          "pick_rate": 0.76,
+          "ban_rate": 0.59
         },
         "8": {
-          "win_rate": 48.38,
+          "win_rate": 48.34,
           "pick_rate": 0.78,
-          "ban_rate": 1.49
+          "ban_rate": 1.51
         },
         "7": {
-          "win_rate": 47.84,
+          "win_rate": 47.82,
           "pick_rate": 0.75,
-          "ban_rate": 2.19
+          "ban_rate": 2.2
         },
         "6": {
           "win_rate": 47.67,
           "pick_rate": 0.58,
-          "ban_rate": 3.09
+          "ban_rate": 3.1
         },
         "5": {
-          "win_rate": 47.46,
+          "win_rate": 47.48,
           "pick_rate": 0.46,
-          "ban_rate": 4.94
+          "ban_rate": 4.96
         }
       }
     },
@@ -14571,7 +14571,7 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_ff9412a3d36170f98801085bb32f7bad.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_ff9412a3d36170f98801085bb32f7bad.png",
     "win_rate": 46.08,
-    "pick_rate": 1.51,
+    "pick_rate": 1.5,
     "ban_rate": 3.4,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
@@ -14679,34 +14679,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 47.11,
+          "win_rate": 47.12,
           "pick_rate": 1.54,
-          "ban_rate": 3.49
+          "ban_rate": 3.48
         },
         "9": {
-          "win_rate": 45.27,
+          "win_rate": 45.3,
           "pick_rate": 0.9,
-          "ban_rate": 0.95
+          "ban_rate": 0.96
         },
         "8": {
-          "win_rate": 46.39,
-          "pick_rate": 1.66,
-          "ban_rate": 2.98
+          "win_rate": 46.43,
+          "pick_rate": 1.67,
+          "ban_rate": 3.02
         },
         "7": {
-          "win_rate": 47.63,
+          "win_rate": 47.65,
           "pick_rate": 2.12,
-          "ban_rate": 5.34
+          "ban_rate": 5.37
         },
         "6": {
-          "win_rate": 48.56,
+          "win_rate": 48.57,
           "pick_rate": 2.77,
-          "ban_rate": 8.91
+          "ban_rate": 8.94
         },
         "5": {
           "win_rate": 49.82,
-          "pick_rate": 3.22,
-          "ban_rate": 13.3
+          "pick_rate": 3.21,
+          "ban_rate": 13.31
         }
       }
     },
@@ -14726,7 +14726,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_c0452c120fee6e5b762d7a2dd1c24cb8.png",
     "win_rate": 46.88,
     "pick_rate": 0.55,
-    "ban_rate": 1.83,
+    "ban_rate": 1.84,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Yin guide videos",
@@ -14833,34 +14833,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 49.78,
-          "pick_rate": 0.53,
-          "ban_rate": 1.79
+          "win_rate": 49.79,
+          "pick_rate": 0.54,
+          "ban_rate": 1.8
         },
         "9": {
-          "win_rate": 49.84,
+          "win_rate": 49.83,
           "pick_rate": 0.33,
-          "ban_rate": 0.5
+          "ban_rate": 0.51
         },
         "8": {
-          "win_rate": 49.3,
-          "pick_rate": 0.55,
-          "ban_rate": 1.5
+          "win_rate": 49.31,
+          "pick_rate": 0.56,
+          "ban_rate": 1.53
         },
         "7": {
           "win_rate": 50.21,
-          "pick_rate": 0.72,
-          "ban_rate": 2.52
+          "pick_rate": 0.73,
+          "ban_rate": 2.55
         },
         "6": {
           "win_rate": 49.7,
           "pick_rate": 0.96,
-          "ban_rate": 4.93
+          "ban_rate": 4.98
         },
         "5": {
           "win_rate": 49.98,
           "pick_rate": 1.05,
-          "ban_rate": 6.5
+          "ban_rate": 6.53
         }
       }
     },
@@ -14878,8 +14878,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_1ecb59cb5508be26cd90ac70d2177b76.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_1ecb59cb5508be26cd90ac70d2177b76.png",
     "win_rate": 48.69,
-    "pick_rate": 0.2,
-    "ban_rate": 0.36,
+    "pick_rate": 0.21,
+    "ban_rate": 0.39,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Joy guide videos",
@@ -14986,34 +14986,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 49.43,
+          "win_rate": 49.46,
           "pick_rate": 0.17,
-          "ban_rate": 0.26
-        },
-        "9": {
-          "win_rate": 50.03,
-          "pick_rate": 0.24,
           "ban_rate": 0.28
         },
+        "9": {
+          "win_rate": 50.04,
+          "pick_rate": 0.25,
+          "ban_rate": 0.3
+        },
         "8": {
-          "win_rate": 48.54,
+          "win_rate": 48.58,
           "pick_rate": 0.13,
-          "ban_rate": 0.27
+          "ban_rate": 0.29
         },
         "7": {
-          "win_rate": 46.29,
+          "win_rate": 46.33,
           "pick_rate": 0.09,
-          "ban_rate": 0.26
+          "ban_rate": 0.27
         },
         "6": {
-          "win_rate": 47.62,
+          "win_rate": 47.7,
           "pick_rate": 0.06,
-          "ban_rate": 0.22
+          "ban_rate": 0.23
         },
         "5": {
-          "win_rate": 49.4,
+          "win_rate": 49.52,
           "pick_rate": 0.04,
-          "ban_rate": 0.2
+          "ban_rate": 0.21
         }
       }
     },
@@ -15032,7 +15032,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_86a0c8cc7b2fc883b59a6dd63c766aef.png",
     "win_rate": 47.82,
     "pick_rate": 0.64,
-    "ban_rate": 1.75,
+    "ban_rate": 1.77,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Lunox guide videos",
@@ -15139,34 +15139,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 52.02,
+          "win_rate": 52.0,
           "pick_rate": 0.63,
-          "ban_rate": 1.62
+          "ban_rate": 1.66
         },
         "9": {
           "win_rate": 51.98,
-          "pick_rate": 0.9,
-          "ban_rate": 1.85
+          "pick_rate": 0.91,
+          "ban_rate": 1.9
         },
         "8": {
-          "win_rate": 52.45,
+          "win_rate": 52.41,
           "pick_rate": 0.47,
-          "ban_rate": 1.55
+          "ban_rate": 1.59
         },
         "7": {
-          "win_rate": 51.51,
+          "win_rate": 51.5,
           "pick_rate": 0.34,
-          "ban_rate": 1.6
+          "ban_rate": 1.63
         },
         "6": {
-          "win_rate": 51.9,
+          "win_rate": 51.92,
           "pick_rate": 0.21,
-          "ban_rate": 1.04
+          "ban_rate": 1.06
         },
         "5": {
-          "win_rate": 52.34,
+          "win_rate": 52.29,
           "pick_rate": 0.13,
-          "ban_rate": 0.97
+          "ban_rate": 0.99
         }
       }
     },
@@ -15184,8 +15184,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_ce1031d6d4e49f33719bd3d833a9b45b.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_ce1031d6d4e49f33719bd3d833a9b45b.png",
     "win_rate": 50.54,
-    "pick_rate": 1.64,
-    "ban_rate": 1.76,
+    "pick_rate": 1.63,
+    "ban_rate": 1.77,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Dyrroth guide videos",
@@ -15292,34 +15292,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 49.42,
+          "win_rate": 49.43,
           "pick_rate": 1.63,
           "ban_rate": 1.72
         },
         "9": {
-          "win_rate": 51.29,
-          "pick_rate": 1.09,
+          "win_rate": 51.28,
+          "pick_rate": 1.1,
           "ban_rate": 1.0
         },
         "8": {
           "win_rate": 50.61,
-          "pick_rate": 1.52,
-          "ban_rate": 1.92
+          "pick_rate": 1.53,
+          "ban_rate": 1.95
         },
         "7": {
-          "win_rate": 48.07,
-          "pick_rate": 1.71,
-          "ban_rate": 2.03
+          "win_rate": 48.08,
+          "pick_rate": 1.72,
+          "ban_rate": 2.05
         },
         "6": {
-          "win_rate": 47.55,
-          "pick_rate": 2.72,
-          "ban_rate": 3.01
+          "win_rate": 47.54,
+          "pick_rate": 2.74,
+          "ban_rate": 3.03
         },
         "5": {
-          "win_rate": 47.48,
-          "pick_rate": 4.71,
-          "ban_rate": 4.43
+          "win_rate": 47.49,
+          "pick_rate": 4.72,
+          "ban_rate": 4.46
         }
       }
     },
@@ -15337,7 +15337,7 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_83e246a50d2a27fe0d18f991dcb1bccb.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_83e246a50d2a27fe0d18f991dcb1bccb.png",
     "win_rate": 49.12,
-    "pick_rate": 0.59,
+    "pick_rate": 0.58,
     "ban_rate": 1.24,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
@@ -15445,32 +15445,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 48.95,
-          "pick_rate": 0.66,
+          "win_rate": 48.93,
+          "pick_rate": 0.65,
           "ban_rate": 1.27
         },
         "9": {
-          "win_rate": 48.43,
-          "pick_rate": 0.71,
+          "win_rate": 48.41,
+          "pick_rate": 0.7,
           "ban_rate": 0.69
         },
         "8": {
-          "win_rate": 49.2,
-          "pick_rate": 0.64,
-          "ban_rate": 1.49
+          "win_rate": 49.18,
+          "pick_rate": 0.62,
+          "ban_rate": 1.51
         },
         "7": {
           "win_rate": 49.83,
           "pick_rate": 0.59,
-          "ban_rate": 2.1
+          "ban_rate": 2.12
         },
         "6": {
-          "win_rate": 49.92,
+          "win_rate": 49.89,
           "pick_rate": 0.59,
-          "ban_rate": 2.32
+          "ban_rate": 2.34
         },
         "5": {
-          "win_rate": 49.66,
+          "win_rate": 49.63,
           "pick_rate": 0.51,
           "ban_rate": 1.51
         }
@@ -15610,22 +15610,22 @@
         "8": {
           "win_rate": 48.06,
           "pick_rate": 0.4,
-          "ban_rate": 0.41
+          "ban_rate": 0.42
         },
         "7": {
-          "win_rate": 48.62,
+          "win_rate": 48.64,
           "pick_rate": 0.5,
-          "ban_rate": 0.68
+          "ban_rate": 0.69
         },
         "6": {
           "win_rate": 48.14,
           "pick_rate": 0.57,
-          "ban_rate": 0.8
+          "ban_rate": 0.81
         },
         "5": {
-          "win_rate": 47.45,
-          "pick_rate": 0.51,
-          "ban_rate": 0.63
+          "win_rate": 47.41,
+          "pick_rate": 0.5,
+          "ban_rate": 0.64
         }
       }
     },
@@ -15752,32 +15752,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 46.82,
+          "win_rate": 46.83,
           "pick_rate": 0.34,
           "ban_rate": 0.75
         },
         "9": {
-          "win_rate": 45.88,
-          "pick_rate": 0.3,
-          "ban_rate": 0.49
+          "win_rate": 45.89,
+          "pick_rate": 0.31,
+          "ban_rate": 0.5
         },
         "8": {
-          "win_rate": 46.79,
+          "win_rate": 46.81,
           "pick_rate": 0.39,
-          "ban_rate": 1.05
+          "ban_rate": 1.06
         },
         "7": {
-          "win_rate": 47.42,
+          "win_rate": 47.45,
           "pick_rate": 0.41,
           "ban_rate": 1.19
         },
         "6": {
-          "win_rate": 48.26,
+          "win_rate": 48.28,
           "pick_rate": 0.39,
           "ban_rate": 0.96
         },
         "5": {
-          "win_rate": 50.12,
+          "win_rate": 50.13,
           "pick_rate": 0.3,
           "ban_rate": 0.58
         }
@@ -15905,34 +15905,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 48.81,
+          "win_rate": 48.79,
           "pick_rate": 0.67,
-          "ban_rate": 0.73
+          "ban_rate": 0.74
         },
         "9": {
-          "win_rate": 48.8,
+          "win_rate": 48.79,
           "pick_rate": 0.8,
           "ban_rate": 0.33
         },
         "8": {
-          "win_rate": 49.1,
-          "pick_rate": 0.64,
-          "ban_rate": 0.8
+          "win_rate": 49.06,
+          "pick_rate": 0.63,
+          "ban_rate": 0.81
         },
         "7": {
-          "win_rate": 48.39,
+          "win_rate": 48.37,
           "pick_rate": 0.54,
-          "ban_rate": 1.2
+          "ban_rate": 1.21
         },
         "6": {
-          "win_rate": 48.68,
+          "win_rate": 48.67,
           "pick_rate": 0.42,
-          "ban_rate": 1.51
+          "ban_rate": 1.53
         },
         "5": {
-          "win_rate": 49.31,
+          "win_rate": 49.28,
           "pick_rate": 0.3,
-          "ban_rate": 1.49
+          "ban_rate": 1.5
         }
       }
     },
@@ -15952,7 +15952,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_0e2fbc7a5f2e4ba45f7a740daf1910f6.png",
     "win_rate": 49.5,
     "pick_rate": 1.15,
-    "ban_rate": 3.47,
+    "ban_rate": 3.42,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Selena guide videos",
@@ -16059,34 +16059,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 48.7,
-          "pick_rate": 1.19,
-          "ban_rate": 4.04
+          "win_rate": 48.69,
+          "pick_rate": 1.18,
+          "ban_rate": 3.95
         },
         "9": {
           "win_rate": 48.32,
-          "pick_rate": 1.36,
-          "ban_rate": 3.37
+          "pick_rate": 1.35,
+          "ban_rate": 3.29
         },
         "8": {
-          "win_rate": 49.16,
-          "pick_rate": 1.24,
-          "ban_rate": 5.24
+          "win_rate": 49.15,
+          "pick_rate": 1.22,
+          "ban_rate": 5.13
         },
         "7": {
           "win_rate": 48.7,
           "pick_rate": 1.11,
-          "ban_rate": 5.55
+          "ban_rate": 5.46
         },
         "6": {
-          "win_rate": 49.77,
-          "pick_rate": 0.77,
-          "ban_rate": 4.0
+          "win_rate": 49.8,
+          "pick_rate": 0.76,
+          "ban_rate": 3.94
         },
         "5": {
-          "win_rate": 51.2,
+          "win_rate": 51.26,
           "pick_rate": 0.47,
-          "ban_rate": 2.6
+          "ban_rate": 2.57
         }
       }
     },
@@ -16104,8 +16104,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_890739c136c183bc1a128867baf2a357.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_890739c136c183bc1a128867baf2a357.png",
     "win_rate": 46.63,
-    "pick_rate": 0.76,
-    "ban_rate": 0.63,
+    "pick_rate": 0.77,
+    "ban_rate": 0.66,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Bruno guide videos",
@@ -16212,34 +16212,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 54.25,
-          "pick_rate": 0.72,
-          "ban_rate": 0.52
+          "win_rate": 54.26,
+          "pick_rate": 0.73,
+          "ban_rate": 0.54
         },
         "9": {
-          "win_rate": 54.78,
-          "pick_rate": 1.03,
-          "ban_rate": 0.67
+          "win_rate": 54.79,
+          "pick_rate": 1.04,
+          "ban_rate": 0.7
         },
         "8": {
-          "win_rate": 53.32,
+          "win_rate": 53.26,
           "pick_rate": 0.5,
-          "ban_rate": 0.27
+          "ban_rate": 0.28
         },
         "7": {
-          "win_rate": 52.39,
+          "win_rate": 52.34,
           "pick_rate": 0.39,
           "ban_rate": 0.29
         },
         "6": {
-          "win_rate": 52.16,
+          "win_rate": 52.11,
           "pick_rate": 0.3,
-          "ban_rate": 0.36
+          "ban_rate": 0.37
         },
         "5": {
-          "win_rate": 52.72,
-          "pick_rate": 0.26,
-          "ban_rate": 0.88
+          "win_rate": 52.7,
+          "pick_rate": 0.27,
+          "ban_rate": 0.9
         }
       }
     },
@@ -16257,8 +16257,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_0c97d1f7482d3c18074fc27a61c0e802.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_0c97d1f7482d3c18074fc27a61c0e802.png",
     "win_rate": 46.19,
-    "pick_rate": 0.7,
-    "ban_rate": 0.42,
+    "pick_rate": 0.71,
+    "ban_rate": 0.43,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Aurora guide videos",
@@ -16365,34 +16365,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 48.64,
+          "win_rate": 48.65,
           "pick_rate": 0.67,
-          "ban_rate": 0.4
+          "ban_rate": 0.41
         },
         "9": {
-          "win_rate": 48.62,
-          "pick_rate": 0.5,
+          "win_rate": 48.63,
+          "pick_rate": 0.51,
           "ban_rate": 0.13
         },
         "8": {
           "win_rate": 48.58,
-          "pick_rate": 0.62,
-          "ban_rate": 0.34
+          "pick_rate": 0.63,
+          "ban_rate": 0.35
         },
         "7": {
-          "win_rate": 49.1,
-          "pick_rate": 0.68,
-          "ban_rate": 0.55
+          "win_rate": 49.12,
+          "pick_rate": 0.69,
+          "ban_rate": 0.56
         },
         "6": {
           "win_rate": 48.52,
-          "pick_rate": 0.99,
-          "ban_rate": 0.94
+          "pick_rate": 1.0,
+          "ban_rate": 0.96
         },
         "5": {
-          "win_rate": 48.46,
-          "pick_rate": 1.79,
-          "ban_rate": 1.73
+          "win_rate": 48.48,
+          "pick_rate": 1.8,
+          "ban_rate": 1.75
         }
       }
     },
@@ -16410,8 +16410,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_24165af02711d3154a80b97d22042bef.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_24165af02711d3154a80b97d22042bef.png",
     "win_rate": 45.27,
-    "pick_rate": 1.62,
-    "ban_rate": 1.68,
+    "pick_rate": 1.65,
+    "ban_rate": 1.75,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Xavier guide videos",
@@ -16518,33 +16518,33 @@
       },
       "30d": {
         "101": {
-          "win_rate": 52.55,
-          "pick_rate": 1.44,
-          "ban_rate": 1.32
+          "win_rate": 52.5,
+          "pick_rate": 1.46,
+          "ban_rate": 1.38
         },
         "9": {
-          "win_rate": 53.12,
-          "pick_rate": 1.93,
-          "ban_rate": 1.77
+          "win_rate": 53.07,
+          "pick_rate": 1.97,
+          "ban_rate": 1.86
         },
         "8": {
-          "win_rate": 52.33,
-          "pick_rate": 1.15,
-          "ban_rate": 1.09
+          "win_rate": 52.21,
+          "pick_rate": 1.16,
+          "ban_rate": 1.13
         },
         "7": {
-          "win_rate": 50.83,
-          "pick_rate": 0.93,
-          "ban_rate": 0.87
+          "win_rate": 50.75,
+          "pick_rate": 0.94,
+          "ban_rate": 0.89
         },
         "6": {
-          "win_rate": 49.97,
-          "pick_rate": 0.7,
-          "ban_rate": 0.6
+          "win_rate": 49.89,
+          "pick_rate": 0.71,
+          "ban_rate": 0.61
         },
         "5": {
-          "win_rate": 49.32,
-          "pick_rate": 0.5,
+          "win_rate": 49.33,
+          "pick_rate": 0.51,
           "ban_rate": 0.41
         }
       }
@@ -16564,8 +16564,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_177c32c19a2ad87c028fd9a6fcf08cb1.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_177c32c19a2ad87c028fd9a6fcf08cb1.png",
     "win_rate": 48.25,
-    "pick_rate": 0.54,
-    "ban_rate": 1.03,
+    "pick_rate": 0.55,
+    "ban_rate": 1.05,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Arlott guide videos",
@@ -16672,32 +16672,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 47.52,
+          "win_rate": 47.51,
           "pick_rate": 0.53,
-          "ban_rate": 0.89
+          "ban_rate": 0.9
         },
         "9": {
-          "win_rate": 47.97,
+          "win_rate": 47.96,
           "pick_rate": 0.65,
-          "ban_rate": 0.96
+          "ban_rate": 0.99
         },
         "8": {
-          "win_rate": 47.09,
+          "win_rate": 47.06,
           "pick_rate": 0.51,
-          "ban_rate": 0.99
+          "ban_rate": 1.01
         },
         "7": {
           "win_rate": 46.42,
           "pick_rate": 0.44,
-          "ban_rate": 0.89
+          "ban_rate": 0.9
         },
         "6": {
-          "win_rate": 46.52,
+          "win_rate": 46.51,
           "pick_rate": 0.31,
-          "ban_rate": 0.56
+          "ban_rate": 0.57
         },
         "5": {
-          "win_rate": 46.92,
+          "win_rate": 46.95,
           "pick_rate": 0.22,
           "ban_rate": 0.48
         }
@@ -16718,7 +16718,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_2f346943d85318a466b5eba513682d7c.png",
     "win_rate": 36.77,
     "pick_rate": 2.03,
-    "ban_rate": 8.46,
+    "ban_rate": 8.5,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Tigreal guide videos",
@@ -16827,30 +16827,30 @@
         "101": {
           "win_rate": 45.61,
           "pick_rate": 2.02,
-          "ban_rate": 8.15
+          "ban_rate": 8.2
         },
         "9": {
-          "win_rate": 45.1,
-          "pick_rate": 1.66,
-          "ban_rate": 5.21
+          "win_rate": 45.12,
+          "pick_rate": 1.67,
+          "ban_rate": 5.29
         },
         "8": {
-          "win_rate": 45.55,
-          "pick_rate": 2.44,
-          "ban_rate": 11.98
+          "win_rate": 45.56,
+          "pick_rate": 2.45,
+          "ban_rate": 12.17
         },
         "7": {
           "win_rate": 45.28,
-          "pick_rate": 2.49,
-          "ban_rate": 13.01
+          "pick_rate": 2.5,
+          "ban_rate": 13.05
         },
         "6": {
-          "win_rate": 46.47,
+          "win_rate": 46.46,
           "pick_rate": 2.39,
-          "ban_rate": 10.08
+          "ban_rate": 10.09
         },
         "5": {
-          "win_rate": 48.96,
+          "win_rate": 48.97,
           "pick_rate": 1.98,
           "ban_rate": 6.57
         }
@@ -16870,8 +16870,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_cf1a85704a0636d70f49113b2dd119bd.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_cf1a85704a0636d70f49113b2dd119bd.png",
     "win_rate": 36.76,
-    "pick_rate": 1.79,
-    "ban_rate": 37.18,
+    "pick_rate": 1.78,
+    "ban_rate": 37.46,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Nolan guide videos",
@@ -16978,34 +16978,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 50.0,
-          "pick_rate": 2.04,
-          "ban_rate": 32.13
+          "win_rate": 50.03,
+          "pick_rate": 2.0,
+          "ban_rate": 32.93
         },
         "9": {
-          "win_rate": 50.49,
-          "pick_rate": 2.42,
-          "ban_rate": 40.54
+          "win_rate": 50.5,
+          "pick_rate": 2.38,
+          "ban_rate": 41.43
         },
         "8": {
-          "win_rate": 49.76,
-          "pick_rate": 1.97,
-          "ban_rate": 30.29
+          "win_rate": 49.82,
+          "pick_rate": 1.91,
+          "ban_rate": 31.06
         },
         "7": {
-          "win_rate": 48.88,
-          "pick_rate": 1.75,
-          "ban_rate": 26.2
+          "win_rate": 48.9,
+          "pick_rate": 1.72,
+          "ban_rate": 26.66
         },
         "6": {
-          "win_rate": 48.68,
-          "pick_rate": 1.32,
-          "ban_rate": 15.57
+          "win_rate": 48.7,
+          "pick_rate": 1.3,
+          "ban_rate": 15.9
         },
         "5": {
-          "win_rate": 49.13,
+          "win_rate": 49.16,
           "pick_rate": 0.92,
-          "ban_rate": 8.78
+          "ban_rate": 8.93
         }
       }
     },
@@ -17025,7 +17025,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_53a544034aaaf52b773be2d2450d16d4.png",
     "win_rate": 41.94,
     "pick_rate": 0.72,
-    "ban_rate": 0.6,
+    "ban_rate": 0.59,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Kimmy guide videos",
@@ -17132,32 +17132,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 47.98,
+          "win_rate": 47.95,
           "pick_rate": 0.76,
           "ban_rate": 0.64
         },
         "9": {
-          "win_rate": 48.1,
-          "pick_rate": 0.85,
+          "win_rate": 48.08,
+          "pick_rate": 0.84,
           "ban_rate": 0.52
         },
         "8": {
-          "win_rate": 48.01,
-          "pick_rate": 0.77,
+          "win_rate": 47.96,
+          "pick_rate": 0.76,
           "ban_rate": 0.74
         },
         "7": {
-          "win_rate": 47.2,
+          "win_rate": 47.17,
           "pick_rate": 0.72,
           "ban_rate": 0.88
         },
         "6": {
           "win_rate": 47.91,
-          "pick_rate": 0.59,
+          "pick_rate": 0.58,
           "ban_rate": 0.77
         },
         "5": {
-          "win_rate": 48.96,
+          "win_rate": 48.95,
           "pick_rate": 0.43,
           "ban_rate": 0.58
         }
@@ -17178,7 +17178,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_9e662ec509bca27d4eeaac6c05d670d1.png",
     "win_rate": 47.73,
     "pick_rate": 1.2,
-    "ban_rate": 3.88,
+    "ban_rate": 3.89,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Novaria guide videos",
@@ -17285,32 +17285,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 48.85,
-          "pick_rate": 1.16,
+          "win_rate": 48.82,
+          "pick_rate": 1.17,
           "ban_rate": 3.83
         },
         "9": {
-          "win_rate": 48.34,
-          "pick_rate": 1.14,
-          "ban_rate": 2.03
+          "win_rate": 48.31,
+          "pick_rate": 1.15,
+          "ban_rate": 2.04
         },
         "8": {
-          "win_rate": 49.21,
-          "pick_rate": 1.35,
-          "ban_rate": 5.35
+          "win_rate": 49.2,
+          "pick_rate": 1.36,
+          "ban_rate": 5.43
         },
         "7": {
           "win_rate": 49.22,
           "pick_rate": 1.35,
-          "ban_rate": 7.65
+          "ban_rate": 7.66
         },
         "6": {
-          "win_rate": 49.74,
+          "win_rate": 49.73,
           "pick_rate": 0.98,
-          "ban_rate": 5.45
+          "ban_rate": 5.42
         },
         "5": {
-          "win_rate": 49.94,
+          "win_rate": 49.96,
           "pick_rate": 0.64,
           "ban_rate": 2.56
         }
@@ -17439,7 +17439,7 @@
       "30d": {
         "101": {
           "win_rate": 47.04,
-          "pick_rate": 0.3,
+          "pick_rate": 0.29,
           "ban_rate": 0.18
         },
         "9": {
@@ -17448,22 +17448,22 @@
           "ban_rate": 0.05
         },
         "8": {
-          "win_rate": 46.69,
+          "win_rate": 46.72,
           "pick_rate": 0.29,
           "ban_rate": 0.13
         },
         "7": {
-          "win_rate": 47.03,
+          "win_rate": 47.04,
           "pick_rate": 0.34,
-          "ban_rate": 0.23
+          "ban_rate": 0.24
         },
         "6": {
-          "win_rate": 47.43,
+          "win_rate": 47.45,
           "pick_rate": 0.44,
           "ban_rate": 0.49
         },
         "5": {
-          "win_rate": 48.1,
+          "win_rate": 48.07,
           "pick_rate": 0.53,
           "ban_rate": 0.83
         }
@@ -17484,7 +17484,7 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_d218e81f1b2383e3def3d6a14796d74e.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_d218e81f1b2383e3def3d6a14796d74e.png",
     "win_rate": 47.26,
-    "pick_rate": 0.71,
+    "pick_rate": 0.72,
     "ban_rate": 0.53,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
@@ -17602,24 +17602,24 @@
           "ban_rate": 0.26
         },
         "8": {
-          "win_rate": 45.92,
+          "win_rate": 45.93,
           "pick_rate": 0.66,
           "ban_rate": 0.39
         },
         "7": {
           "win_rate": 47.08,
-          "pick_rate": 0.96,
-          "ban_rate": 0.58
+          "pick_rate": 0.97,
+          "ban_rate": 0.59
         },
         "6": {
           "win_rate": 46.75,
-          "pick_rate": 1.43,
-          "ban_rate": 0.99
+          "pick_rate": 1.44,
+          "ban_rate": 1.01
         },
         "5": {
-          "win_rate": 47.07,
-          "pick_rate": 2.34,
-          "ban_rate": 2.27
+          "win_rate": 47.05,
+          "pick_rate": 2.35,
+          "ban_rate": 2.3
         }
       }
     },
@@ -17638,7 +17638,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_e7ace719171987280795da2c885daf03.png",
     "win_rate": 38.76,
     "pick_rate": 1.23,
-    "ban_rate": 0.73,
+    "ban_rate": 0.74,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Alpha guide videos",
@@ -17745,7 +17745,7 @@
       },
       "30d": {
         "101": {
-          "win_rate": 48.86,
+          "win_rate": 48.85,
           "pick_rate": 1.29,
           "ban_rate": 0.73
         },
@@ -17757,22 +17757,22 @@
         "8": {
           "win_rate": 49.17,
           "pick_rate": 1.38,
-          "ban_rate": 0.69
+          "ban_rate": 0.7
         },
         "7": {
-          "win_rate": 48.75,
-          "pick_rate": 1.59,
-          "ban_rate": 0.9
+          "win_rate": 48.74,
+          "pick_rate": 1.6,
+          "ban_rate": 0.91
         },
         "6": {
           "win_rate": 49.15,
-          "pick_rate": 2.26,
-          "ban_rate": 1.78
+          "pick_rate": 2.27,
+          "ban_rate": 1.8
         },
         "5": {
           "win_rate": 50.1,
           "pick_rate": 3.0,
-          "ban_rate": 3.17
+          "ban_rate": 3.2
         }
       }
     },
@@ -17900,33 +17900,33 @@
       "30d": {
         "101": {
           "win_rate": 45.58,
-          "pick_rate": 0.56,
+          "pick_rate": 0.55,
           "ban_rate": 0.32
         },
         "9": {
           "win_rate": 44.21,
           "pick_rate": 0.32,
-          "ban_rate": 0.11
+          "ban_rate": 0.12
         },
         "8": {
-          "win_rate": 44.42,
+          "win_rate": 44.44,
           "pick_rate": 0.55,
-          "ban_rate": 0.26
+          "ban_rate": 0.27
         },
         "7": {
           "win_rate": 45.29,
-          "pick_rate": 0.74,
+          "pick_rate": 0.75,
           "ban_rate": 0.46
         },
         "6": {
-          "win_rate": 46.49,
-          "pick_rate": 1.04,
-          "ban_rate": 0.72
+          "win_rate": 46.5,
+          "pick_rate": 1.05,
+          "ban_rate": 0.73
         },
         "5": {
-          "win_rate": 49.55,
+          "win_rate": 49.56,
           "pick_rate": 1.33,
-          "ban_rate": 1.24
+          "ban_rate": 1.25
         }
       }
     },
@@ -18052,17 +18052,17 @@
       },
       "30d": {
         "101": {
-          "win_rate": 46.79,
+          "win_rate": 46.81,
           "pick_rate": 0.16,
           "ban_rate": 0.07
         },
         "9": {
-          "win_rate": 46.13,
+          "win_rate": 46.16,
           "pick_rate": 0.15,
           "ban_rate": 0.04
         },
         "8": {
-          "win_rate": 47.05,
+          "win_rate": 47.07,
           "pick_rate": 0.17,
           "ban_rate": 0.08
         },
@@ -18072,12 +18072,12 @@
           "ban_rate": 0.11
         },
         "6": {
-          "win_rate": 47.81,
+          "win_rate": 47.86,
           "pick_rate": 0.17,
           "ban_rate": 0.12
         },
         "5": {
-          "win_rate": 49.13,
+          "win_rate": 49.14,
           "pick_rate": 0.15,
           "ban_rate": 0.14
         }
@@ -18210,17 +18210,17 @@
           "ban_rate": 0.44
         },
         "9": {
-          "win_rate": 47.48,
+          "win_rate": 47.49,
           "pick_rate": 0.46,
           "ban_rate": 0.21
         },
         "8": {
-          "win_rate": 47.52,
+          "win_rate": 47.53,
           "pick_rate": 0.6,
           "ban_rate": 0.5
         },
         "7": {
-          "win_rate": 47.38,
+          "win_rate": 47.36,
           "pick_rate": 0.64,
           "ban_rate": 0.6
         },
@@ -18230,9 +18230,9 @@
           "ban_rate": 0.82
         },
         "5": {
-          "win_rate": 46.77,
+          "win_rate": 46.76,
           "pick_rate": 1.4,
-          "ban_rate": 1.27
+          "ban_rate": 1.28
         }
       }
     },
@@ -18251,7 +18251,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_57d7c6285b0aeb615f8b4e8865e6dc7b.png",
     "win_rate": 46.03,
     "pick_rate": 1.06,
-    "ban_rate": 3.06,
+    "ban_rate": 3.07,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Chou guide videos",
@@ -18358,34 +18358,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 44.9,
+          "win_rate": 44.88,
           "pick_rate": 1.05,
-          "ban_rate": 3.07
+          "ban_rate": 3.08
         },
         "9": {
-          "win_rate": 44.64,
-          "pick_rate": 0.99,
-          "ban_rate": 1.92
+          "win_rate": 44.63,
+          "pick_rate": 1.0,
+          "ban_rate": 1.94
         },
         "8": {
-          "win_rate": 45.08,
-          "pick_rate": 1.06,
-          "ban_rate": 3.8
+          "win_rate": 45.05,
+          "pick_rate": 1.07,
+          "ban_rate": 3.86
         },
         "7": {
-          "win_rate": 44.95,
+          "win_rate": 44.94,
           "pick_rate": 1.18,
-          "ban_rate": 4.79
+          "ban_rate": 4.77
         },
         "6": {
-          "win_rate": 45.27,
+          "win_rate": 45.26,
           "pick_rate": 1.06,
           "ban_rate": 3.84
         },
         "5": {
-          "win_rate": 45.54,
+          "win_rate": 45.53,
           "pick_rate": 1.14,
-          "ban_rate": 5.93
+          "ban_rate": 5.94
         }
       }
     },
@@ -18405,7 +18405,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_fe343ddb9097b53f2d1e27d1c342add7.png",
     "win_rate": 43.79,
     "pick_rate": 2.13,
-    "ban_rate": 10.72,
+    "ban_rate": 10.81,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Lesley guide videos",
@@ -18512,34 +18512,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 48.39,
-          "pick_rate": 2.05,
-          "ban_rate": 9.91
+          "win_rate": 48.4,
+          "pick_rate": 2.06,
+          "ban_rate": 10.02
         },
         "9": {
           "win_rate": 48.66,
-          "pick_rate": 2.04,
-          "ban_rate": 5.87
+          "pick_rate": 2.05,
+          "ban_rate": 6.01
         },
         "8": {
-          "win_rate": 48.3,
-          "pick_rate": 2.19,
-          "ban_rate": 12.37
+          "win_rate": 48.31,
+          "pick_rate": 2.21,
+          "ban_rate": 12.64
         },
         "7": {
-          "win_rate": 48.14,
-          "pick_rate": 2.18,
-          "ban_rate": 16.32
+          "win_rate": 48.13,
+          "pick_rate": 2.19,
+          "ban_rate": 16.5
         },
         "6": {
           "win_rate": 47.92,
           "pick_rate": 1.92,
-          "ban_rate": 16.13
+          "ban_rate": 16.22
         },
         "5": {
-          "win_rate": 47.63,
+          "win_rate": 47.65,
           "pick_rate": 1.61,
-          "ban_rate": 9.69
+          "ban_rate": 9.7
         }
       }
     },
@@ -18558,7 +18558,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_44a9d295baa79bf949fe562ba1b15f2e.png",
     "win_rate": 42.96,
     "pick_rate": 1.02,
-    "ban_rate": 8.66,
+    "ban_rate": 8.84,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Karina guide videos",
@@ -18665,34 +18665,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 49.38,
-          "pick_rate": 0.98,
-          "ban_rate": 7.21
+          "win_rate": 49.4,
+          "pick_rate": 0.99,
+          "ban_rate": 7.39
         },
         "9": {
-          "win_rate": 49.07,
+          "win_rate": 49.1,
           "pick_rate": 0.88,
-          "ban_rate": 5.88
+          "ban_rate": 6.09
         },
         "8": {
-          "win_rate": 49.23,
-          "pick_rate": 1.11,
-          "ban_rate": 8.85
+          "win_rate": 49.25,
+          "pick_rate": 1.12,
+          "ban_rate": 9.14
         },
         "7": {
-          "win_rate": 49.82,
+          "win_rate": 49.83,
           "pick_rate": 1.17,
-          "ban_rate": 9.44
+          "ban_rate": 9.57
         },
         "6": {
-          "win_rate": 49.72,
-          "pick_rate": 1.06,
-          "ban_rate": 7.54
+          "win_rate": 49.74,
+          "pick_rate": 1.07,
+          "ban_rate": 7.65
         },
         "5": {
-          "win_rate": 50.57,
+          "win_rate": 50.58,
           "pick_rate": 0.94,
-          "ban_rate": 8.2
+          "ban_rate": 8.3
         }
       }
     },
@@ -18712,7 +18712,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/gms/image/6bde4242228d5ea98b700c9cfc1e837d.jpg",
     "win_rate": 58.16,
     "pick_rate": 0.65,
-    "ban_rate": 8.91,
+    "ban_rate": 8.96,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Kalea guide videos",
@@ -18819,34 +18819,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 51.17,
+          "win_rate": 51.22,
           "pick_rate": 0.68,
-          "ban_rate": 8.71
+          "ban_rate": 8.73
         },
         "9": {
-          "win_rate": 51.98,
+          "win_rate": 52.03,
           "pick_rate": 0.89,
-          "ban_rate": 14.64
+          "ban_rate": 14.63
         },
         "8": {
           "win_rate": 49.81,
-          "pick_rate": 0.55,
-          "ban_rate": 3.99
+          "pick_rate": 0.54,
+          "ban_rate": 3.85
         },
         "7": {
-          "win_rate": 49.45,
+          "win_rate": 49.47,
           "pick_rate": 0.46,
-          "ban_rate": 2.33
+          "ban_rate": 2.27
         },
         "6": {
-          "win_rate": 48.97,
+          "win_rate": 48.99,
           "pick_rate": 0.38,
-          "ban_rate": 1.1
+          "ban_rate": 1.08
         },
         "5": {
-          "win_rate": 49.38,
+          "win_rate": 49.35,
           "pick_rate": 0.3,
-          "ban_rate": 0.61
+          "ban_rate": 0.6
         }
       }
     },
@@ -18864,8 +18864,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_563f09baf8ad4675dace2f94af6436de.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_563f09baf8ad4675dace2f94af6436de.png",
     "win_rate": 35.96,
-    "pick_rate": 0.72,
-    "ban_rate": 0.7,
+    "pick_rate": 0.73,
+    "ban_rate": 0.71,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Ling guide videos",
@@ -18972,17 +18972,17 @@
       },
       "30d": {
         "101": {
-          "win_rate": 52.24,
-          "pick_rate": 0.69,
+          "win_rate": 52.22,
+          "pick_rate": 0.7,
           "ban_rate": 0.66
         },
         "9": {
-          "win_rate": 51.74,
+          "win_rate": 51.73,
           "pick_rate": 0.92,
           "ban_rate": 0.7
         },
         "8": {
-          "win_rate": 53.04,
+          "win_rate": 53.03,
           "pick_rate": 0.61,
           "ban_rate": 0.67
         },
@@ -18992,14 +18992,14 @@
           "ban_rate": 0.63
         },
         "6": {
-          "win_rate": 54.09,
+          "win_rate": 54.1,
           "pick_rate": 0.31,
-          "ban_rate": 0.53
+          "ban_rate": 0.54
         },
         "5": {
-          "win_rate": 55.14,
+          "win_rate": 55.2,
           "pick_rate": 0.22,
-          "ban_rate": 0.58
+          "ban_rate": 0.59
         }
       }
     },
@@ -19017,8 +19017,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_e6e87e9b82ab7863cbcb678e544200e4.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_e6e87e9b82ab7863cbcb678e544200e4.png",
     "win_rate": 31.24,
-    "pick_rate": 1.04,
-    "ban_rate": 3.24,
+    "pick_rate": 1.05,
+    "ban_rate": 3.31,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Franco guide videos",
@@ -19125,34 +19125,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 42.31,
+          "win_rate": 42.38,
           "pick_rate": 0.99,
-          "ban_rate": 3.12
+          "ban_rate": 3.16
         },
         "9": {
-          "win_rate": 41.32,
-          "pick_rate": 0.71,
-          "ban_rate": 1.91
+          "win_rate": 41.41,
+          "pick_rate": 0.72,
+          "ban_rate": 1.95
         },
         "8": {
-          "win_rate": 42.3,
-          "pick_rate": 1.01,
-          "ban_rate": 3.51
+          "win_rate": 42.39,
+          "pick_rate": 1.03,
+          "ban_rate": 3.59
         },
         "7": {
-          "win_rate": 42.61,
-          "pick_rate": 1.25,
-          "ban_rate": 4.24
+          "win_rate": 42.68,
+          "pick_rate": 1.26,
+          "ban_rate": 4.29
         },
         "6": {
-          "win_rate": 42.89,
-          "pick_rate": 1.48,
-          "ban_rate": 4.82
+          "win_rate": 42.97,
+          "pick_rate": 1.49,
+          "ban_rate": 4.88
         },
         "5": {
-          "win_rate": 44.75,
-          "pick_rate": 1.79,
-          "ban_rate": 7.11
+          "win_rate": 44.82,
+          "pick_rate": 1.8,
+          "ban_rate": 7.18
         }
       }
     },
@@ -19172,7 +19172,7 @@
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_08a84eb0f690c4c4f3865d924c704b25.png",
     "win_rate": 47.83,
     "pick_rate": 0.81,
-    "ban_rate": 2.22,
+    "ban_rate": 2.23,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Esmeralda guide videos",
@@ -19281,32 +19281,32 @@
         "101": {
           "win_rate": 47.2,
           "pick_rate": 0.82,
-          "ban_rate": 2.18
+          "ban_rate": 2.19
         },
         "9": {
           "win_rate": 46.6,
           "pick_rate": 0.89,
-          "ban_rate": 1.39
+          "ban_rate": 1.4
         },
         "8": {
-          "win_rate": 47.65,
-          "pick_rate": 0.88,
-          "ban_rate": 2.85
+          "win_rate": 47.66,
+          "pick_rate": 0.87,
+          "ban_rate": 2.88
         },
         "7": {
-          "win_rate": 48.13,
+          "win_rate": 48.14,
           "pick_rate": 0.78,
-          "ban_rate": 3.49
+          "ban_rate": 3.51
         },
         "6": {
-          "win_rate": 48.39,
-          "pick_rate": 0.62,
-          "ban_rate": 3.12
+          "win_rate": 48.41,
+          "pick_rate": 0.61,
+          "ban_rate": 3.14
         },
         "5": {
           "win_rate": 48.22,
           "pick_rate": 0.38,
-          "ban_rate": 1.97
+          "ban_rate": 1.98
         }
       }
     },
@@ -19325,8 +19325,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_d7c6f7896c10c7938994ba4c5a28c9c1.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_d7c6f7896c10c7938994ba4c5a28c9c1.png",
     "win_rate": 39.48,
-    "pick_rate": 0.17,
-    "ban_rate": 0.39,
+    "pick_rate": 0.18,
+    "ban_rate": 0.44,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Mathilda guide videos",
@@ -19433,34 +19433,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 44.65,
-          "pick_rate": 0.15,
-          "ban_rate": 0.28
+          "win_rate": 44.69,
+          "pick_rate": 0.16,
+          "ban_rate": 0.31
         },
         "9": {
-          "win_rate": 44.28,
+          "win_rate": 44.32,
           "pick_rate": 0.21,
-          "ban_rate": 0.36
+          "ban_rate": 0.4
         },
         "8": {
-          "win_rate": 45.36,
+          "win_rate": 45.41,
           "pick_rate": 0.13,
-          "ban_rate": 0.27
+          "ban_rate": 0.29
         },
         "7": {
-          "win_rate": 45.2,
+          "win_rate": 45.27,
           "pick_rate": 0.1,
-          "ban_rate": 0.22
+          "ban_rate": 0.23
         },
         "6": {
-          "win_rate": 46.04,
+          "win_rate": 46.14,
           "pick_rate": 0.07,
           "ban_rate": 0.14
         },
         "5": {
           "win_rate": 47.43,
           "pick_rate": 0.04,
-          "ban_rate": 0.1
+          "ban_rate": 0.11
         }
       }
     },
@@ -19586,32 +19586,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 42.82,
+          "win_rate": 42.8,
           "pick_rate": 0.47,
           "ban_rate": 0.46
         },
         "9": {
-          "win_rate": 42.18,
+          "win_rate": 42.16,
           "pick_rate": 0.49,
           "ban_rate": 0.16
         },
         "8": {
-          "win_rate": 43.1,
+          "win_rate": 43.07,
           "pick_rate": 0.5,
           "ban_rate": 0.39
         },
         "7": {
-          "win_rate": 42.99,
+          "win_rate": 42.98,
           "pick_rate": 0.49,
           "ban_rate": 0.64
         },
         "6": {
-          "win_rate": 44.38,
+          "win_rate": 44.4,
           "pick_rate": 0.4,
-          "ban_rate": 1.12
+          "ban_rate": 1.13
         },
         "5": {
-          "win_rate": 45.65,
+          "win_rate": 45.64,
           "pick_rate": 0.33,
           "ban_rate": 1.73
         }
@@ -19631,7 +19631,7 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_80be8a6ffd65666746a218bdae1648a0.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_80be8a6ffd65666746a218bdae1648a0.png",
     "win_rate": 41.03,
-    "pick_rate": 0.61,
+    "pick_rate": 0.6,
     "ban_rate": 0.4,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
@@ -19739,34 +19739,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 46.41,
+          "win_rate": 46.43,
           "pick_rate": 0.61,
           "ban_rate": 0.39
         },
         "9": {
-          "win_rate": 45.13,
+          "win_rate": 45.17,
           "pick_rate": 0.33,
           "ban_rate": 0.16
         },
         "8": {
-          "win_rate": 46.14,
-          "pick_rate": 0.61,
+          "win_rate": 46.18,
+          "pick_rate": 0.62,
           "ban_rate": 0.31
         },
         "7": {
-          "win_rate": 47.32,
+          "win_rate": 47.34,
           "pick_rate": 0.81,
           "ban_rate": 0.49
         },
         "6": {
           "win_rate": 47.2,
           "pick_rate": 1.17,
-          "ban_rate": 0.81
+          "ban_rate": 0.82
         },
         "5": {
-          "win_rate": 46.88,
+          "win_rate": 46.9,
           "pick_rate": 1.63,
-          "ban_rate": 1.85
+          "ban_rate": 1.87
         }
       }
     },
@@ -19892,32 +19892,32 @@
       },
       "30d": {
         "101": {
-          "win_rate": 44.16,
+          "win_rate": 44.12,
           "pick_rate": 0.12,
           "ban_rate": 0.1
         },
         "9": {
-          "win_rate": 44.58,
+          "win_rate": 44.52,
           "pick_rate": 0.18,
           "ban_rate": 0.11
         },
         "8": {
-          "win_rate": 43.38,
+          "win_rate": 43.34,
           "pick_rate": 0.09,
           "ban_rate": 0.1
         },
         "7": {
-          "win_rate": 42.01,
+          "win_rate": 41.95,
           "pick_rate": 0.06,
           "ban_rate": 0.1
         },
         "6": {
-          "win_rate": 42.31,
+          "win_rate": 42.3,
           "pick_rate": 0.03,
           "ban_rate": 0.08
         },
         "5": {
-          "win_rate": 42.72,
+          "win_rate": 42.59,
           "pick_rate": 0.02,
           "ban_rate": 0.09
         }
@@ -19937,8 +19937,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_eec0194a974ed18ceb71bf5d86457d4e.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_eec0194a974ed18ceb71bf5d86457d4e.png",
     "win_rate": 34.4,
-    "pick_rate": 0.66,
-    "ban_rate": 2.08,
+    "pick_rate": 0.67,
+    "ban_rate": 2.09,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Fanny guide videos",
@@ -20045,34 +20045,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 42.89,
-          "pick_rate": 0.65,
-          "ban_rate": 2.03
+          "win_rate": 42.88,
+          "pick_rate": 0.66,
+          "ban_rate": 2.04
         },
         "9": {
-          "win_rate": 42.94,
+          "win_rate": 42.92,
           "pick_rate": 0.75,
-          "ban_rate": 1.63
+          "ban_rate": 1.64
         },
         "8": {
-          "win_rate": 42.48,
+          "win_rate": 42.46,
           "pick_rate": 0.63,
-          "ban_rate": 1.84
+          "ban_rate": 1.85
         },
         "7": {
-          "win_rate": 41.93,
+          "win_rate": 41.92,
           "pick_rate": 0.59,
-          "ban_rate": 2.26
+          "ban_rate": 2.28
         },
         "6": {
-          "win_rate": 43.87,
-          "pick_rate": 0.47,
-          "ban_rate": 2.77
+          "win_rate": 43.91,
+          "pick_rate": 0.46,
+          "ban_rate": 2.8
         },
         "5": {
-          "win_rate": 45.51,
+          "win_rate": 45.54,
           "pick_rate": 0.36,
-          "ban_rate": 4.49
+          "ban_rate": 4.52
         }
       }
     },
@@ -20090,8 +20090,8 @@
     "avatar_url": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_f44e2457fb0f3539937c6a181e5dcbc4.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_f44e2457fb0f3539937c6a181e5dcbc4.png",
     "win_rate": 40.33,
-    "pick_rate": 1.36,
-    "ban_rate": 1.9,
+    "pick_rate": 1.37,
+    "ban_rate": 1.92,
     "stats_source": "MLBBHub May 2026 ranked snapshot referencing mobilelegends.com aggregated ranked data",
     "guide_video": {
       "title": "Granger guide videos",
@@ -20198,34 +20198,34 @@
       },
       "30d": {
         "101": {
-          "win_rate": 42.84,
-          "pick_rate": 1.33,
-          "ban_rate": 1.79
+          "win_rate": 42.88,
+          "pick_rate": 1.34,
+          "ban_rate": 1.81
         },
         "9": {
-          "win_rate": 44.03,
+          "win_rate": 44.04,
           "pick_rate": 1.4,
-          "ban_rate": 1.05
+          "ban_rate": 1.07
         },
         "8": {
-          "win_rate": 41.38,
-          "pick_rate": 1.28,
-          "ban_rate": 1.53
+          "win_rate": 41.39,
+          "pick_rate": 1.29,
+          "ban_rate": 1.57
         },
         "7": {
-          "win_rate": 40.82,
+          "win_rate": 40.83,
           "pick_rate": 1.32,
-          "ban_rate": 2.59
+          "ban_rate": 2.63
         },
         "6": {
-          "win_rate": 41.67,
+          "win_rate": 41.7,
           "pick_rate": 1.23,
-          "ban_rate": 3.62
+          "ban_rate": 3.66
         },
         "5": {
-          "win_rate": 43.39,
+          "win_rate": 43.41,
           "pick_rate": 1.12,
-          "ban_rate": 3.67
+          "ban_rate": 3.69
         }
       }
     },
@@ -20237,7 +20237,7 @@
     "lane": "Gold Lane",
     "tier": "A",
     "win_rate": 44.7,
-    "pick_rate": 0.61,
+    "pick_rate": 0.62,
     "ban_rate": 67.17,
     "avatar_url": "https://akmweb.youngjoygame.com/web/mlweb/image/res/miya/skill/cef8ef47912cced083381c9cf86f35cb.png",
     "cover_thumb": "https://akmweb.youngjoygame.com/web/mlweb/image/res/miya/skill/cef8ef47912cced083381c9cf86f35cb.png",
@@ -20311,32 +20311,32 @@
         "101": {
           "win_rate": 50.02,
           "pick_rate": 0.61,
-          "ban_rate": 67.3
+          "ban_rate": 67.22
         },
         "9": {
-          "win_rate": 49.62,
+          "win_rate": 49.63,
           "pick_rate": 0.77,
-          "ban_rate": 84.2
+          "ban_rate": 84.09
         },
         "8": {
-          "win_rate": 51.06,
+          "win_rate": 51.05,
           "pick_rate": 0.57,
-          "ban_rate": 71.06
+          "ban_rate": 70.54
         },
         "7": {
-          "win_rate": 49.9,
+          "win_rate": 49.89,
           "pick_rate": 0.47,
-          "ban_rate": 54.97
+          "ban_rate": 54.51
         },
         "6": {
-          "win_rate": 51.01,
+          "win_rate": 51.07,
           "pick_rate": 0.32,
-          "ban_rate": 27.2
+          "ban_rate": 26.89
         },
         "5": {
-          "win_rate": 51.61,
+          "win_rate": 51.66,
           "pick_rate": 0.23,
-          "ban_rate": 10.85
+          "ban_rate": 10.82
         }
       }
     },
