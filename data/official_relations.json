@@ -1,4 +1,10 @@
 {
+  "134": {
+    "name": "Reserved String",
+    "synergy_desc": "Dori's wide-area CC works particularly well with allies who can reliably lock enemies down, such as Tigreal and Minotaur.",
+    "strong_desc": "Dori's 3rd Skill can stun enemies from a good distance. Mages and Marksmen without mobility skills are especially vulnerable to getting caught by it. Heroes that must stand still to channel their Ultimates, like Gord, Ixia, and Pharsa, are prime targets.",
+    "weak_desc": "Against highly mobile heroes, Dori will have a hard time landing her delayed skills. She's also vulnerable to burst Assassins and heroes with multiple gap closers, such as Kagura and Saber."
+  },
   "133": {
     "name": "Esper Assassin",
     "synergy_desc": "Hirara has high damage output in the early-to-mid game, but the delay in her skills makes landing them less consistent. Hirara works especially well with strong early-game heroes with CC, such as Angela and Minotaur, allowing her to build an early advantage more easily.",
