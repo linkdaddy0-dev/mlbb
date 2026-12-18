@@ -4,24 +4,24 @@
     "counters": [],
     "teammates": [
       {
-        "heroid": 106,
-        "score": 4.51
+        "heroid": 112,
+        "score": 3.82
       },
       {
         "heroid": 47,
-        "score": 4.43
+        "score": 3.71
+      },
+      {
+        "heroid": 106,
+        "score": 3.59
       },
       {
         "heroid": 37,
-        "score": 4.41
+        "score": 3.52
       },
       {
-        "heroid": 112,
-        "score": 3.78
-      },
-      {
-        "heroid": 12,
-        "score": 3.41
+        "heroid": 73,
+        "score": 2.97
       }
     ]
   },
@@ -30,24 +30,24 @@
     "counters": [],
     "teammates": [
       {
-        "heroid": 134,
-        "score": 2.92
-      },
-      {
         "heroid": 55,
-        "score": 2.83
+        "score": 2.81
       },
       {
-        "heroid": 85,
-        "score": 1.25
+        "heroid": 134,
+        "score": 2.45
       },
       {
         "heroid": 114,
-        "score": 1.24
+        "score": 1.28
       },
       {
         "heroid": 112,
         "score": 1.15
+      },
+      {
+        "heroid": 85,
+        "score": 1.14
       }
     ]
   },
@@ -57,23 +57,23 @@
     "teammates": [
       {
         "heroid": 128,
-        "score": 5.49
+        "score": 5.38
       },
       {
         "heroid": 3,
-        "score": 4.07
-      },
-      {
-        "heroid": 92,
-        "score": 2.73
+        "score": 4.0
       },
       {
         "heroid": 24,
-        "score": 2.41
+        "score": 2.48
+      },
+      {
+        "heroid": 92,
+        "score": 2.33
       },
       {
         "heroid": 134,
-        "score": 1.89
+        "score": 1.91
       }
     ]
   },
@@ -83,23 +83,23 @@
     "teammates": [
       {
         "heroid": 11,
-        "score": 2.75
+        "score": 2.71
       },
       {
         "heroid": 112,
-        "score": 2.05
+        "score": 2.08
       },
       {
         "heroid": 4,
-        "score": 1.7
+        "score": 1.68
       },
       {
-        "heroid": 134,
-        "score": 1.66
+        "heroid": 48,
+        "score": 1.64
       },
       {
         "heroid": 108,
-        "score": 1.63
+        "score": 1.64
       }
     ]
   },
@@ -109,23 +109,23 @@
     "teammates": [
       {
         "heroid": 73,
-        "score": 3.4
+        "score": 3.25
       },
       {
         "heroid": 94,
-        "score": 1.31
+        "score": 1.43
       },
       {
         "heroid": 39,
-        "score": 0.93
-      },
-      {
-        "heroid": 17,
-        "score": 0.85
+        "score": 0.84
       },
       {
         "heroid": 38,
-        "score": 0.77
+        "score": 0.81
+      },
+      {
+        "heroid": 17,
+        "score": 0.81
       }
     ]
   },
@@ -139,19 +139,19 @@
       },
       {
         "heroid": 33,
-        "score": 2.03
+        "score": 2.06
       },
       {
         "heroid": 24,
-        "score": 1.72
+        "score": 1.8
       },
       {
         "heroid": 3,
-        "score": 1.15
+        "score": 1.14
       },
       {
-        "heroid": 56,
-        "score": 1.1
+        "heroid": 8,
+        "score": 1.07
       }
     ]
   },
@@ -161,23 +161,23 @@
     "teammates": [
       {
         "heroid": 48,
-        "score": 9.77
+        "score": 9.76
       },
       {
         "heroid": 112,
-        "score": 7.11
+        "score": 7.05
       },
       {
         "heroid": 132,
-        "score": 5.49
-      },
-      {
-        "heroid": 102,
-        "score": 5.12
+        "score": 5.38
       },
       {
         "heroid": 34,
-        "score": 5.01
+        "score": 4.99
+      },
+      {
+        "heroid": 102,
+        "score": 4.88
       }
     ]
   },
@@ -187,23 +187,23 @@
     "teammates": [
       {
         "heroid": 124,
-        "score": 4.02
+        "score": 3.85
       },
       {
         "heroid": 112,
-        "score": 2.06
-      },
-      {
-        "heroid": 134,
-        "score": 1.89
+        "score": 2.11
       },
       {
         "heroid": 106,
-        "score": 1.86
+        "score": 1.84
       },
       {
         "heroid": 80,
-        "score": 1.8
+        "score": 1.79
+      },
+      {
+        "heroid": 134,
+        "score": 1.75
       }
     ]
   },
@@ -213,23 +213,23 @@
     "teammates": [
       {
         "heroid": 134,
-        "score": 2.78
-      },
-      {
-        "heroid": 85,
-        "score": 1.2
-      },
-      {
-        "heroid": 73,
-        "score": 1.18
+        "score": 2.79
       },
       {
         "heroid": 22,
-        "score": 1.17
+        "score": 1.16
+      },
+      {
+        "heroid": 73,
+        "score": 1.14
+      },
+      {
+        "heroid": 85,
+        "score": 1.13
       },
       {
         "heroid": 46,
-        "score": 1.1
+        "score": 1.09
       }
     ]
   },
@@ -239,23 +239,23 @@
     "teammates": [
       {
         "heroid": 48,
-        "score": 4.46
+        "score": 4.16
       },
       {
         "heroid": 134,
-        "score": 3.29
-      },
-      {
-        "heroid": 17,
-        "score": 1.95
+        "score": 2.54
       },
       {
         "heroid": 47,
-        "score": 1.94
+        "score": 2.12
+      },
+      {
+        "heroid": 17,
+        "score": 1.96
       },
       {
         "heroid": 110,
-        "score": 1.65
+        "score": 1.63
       }
     ]
   },
@@ -265,23 +265,23 @@
     "teammates": [
       {
         "heroid": 134,
-        "score": 3.2
+        "score": 2.86
       },
       {
         "heroid": 73,
-        "score": 2.45
-      },
-      {
-        "heroid": 124,
-        "score": 1.76
+        "score": 2.21
       },
       {
         "heroid": 47,
-        "score": 1.48
+        "score": 1.8
       },
       {
-        "heroid": 118,
-        "score": 1.29
+        "heroid": 124,
+        "score": 1.62
+      },
+      {
+        "heroid": 37,
+        "score": 1.4
       }
     ]
   },
@@ -291,19 +291,19 @@
     "teammates": [
       {
         "heroid": 125,
-        "score": 2.01
-      },
-      {
-        "heroid": 112,
-        "score": 1.71
-      },
-      {
-        "heroid": 42,
-        "score": 1.68
+        "score": 1.92
       },
       {
         "heroid": 33,
-        "score": 1.61
+        "score": 1.73
+      },
+      {
+        "heroid": 112,
+        "score": 1.67
+      },
+      {
+        "heroid": 42,
+        "score": 1.66
       },
       {
         "heroid": 14,
@@ -317,22 +317,22 @@
     "teammates": [
       {
         "heroid": 14,
-        "score": 2.26
-      },
-      {
-        "heroid": 27,
-        "score": 1.89
+        "score": 2.31
       },
       {
         "heroid": 34,
-        "score": 1.88
-      },
-      {
-        "heroid": 20,
-        "score": 1.75
+        "score": 2.0
       },
       {
         "heroid": 70,
+        "score": 1.83
+      },
+      {
+        "heroid": 27,
+        "score": 1.81
+      },
+      {
+        "heroid": 20,
         "score": 1.66
       }
     ]
@@ -343,15 +343,15 @@
     "teammates": [
       {
         "heroid": 112,
-        "score": 2.23
+        "score": 2.18
       },
       {
         "heroid": 102,
-        "score": 1.92
+        "score": 1.95
       },
       {
         "heroid": 55,
-        "score": 1.88
+        "score": 1.83
       },
       {
         "heroid": 14,
@@ -359,7 +359,7 @@
       },
       {
         "heroid": 42,
-        "score": 1.09
+        "score": 1.1
       }
     ]
   },
@@ -369,23 +369,23 @@
     "teammates": [
       {
         "heroid": 105,
-        "score": 5.46
-      },
-      {
-        "heroid": 121,
-        "score": 4.57
-      },
-      {
-        "heroid": 13,
-        "score": 4.45
-      },
-      {
-        "heroid": 79,
-        "score": 4.19
+        "score": 5.59
       },
       {
         "heroid": 89,
-        "score": 4.15
+        "score": 4.5
+      },
+      {
+        "heroid": 79,
+        "score": 4.45
+      },
+      {
+        "heroid": 121,
+        "score": 4.43
+      },
+      {
+        "heroid": 13,
+        "score": 4.37
       }
     ]
   },
@@ -395,23 +395,23 @@
     "teammates": [
       {
         "heroid": 4,
-        "score": 1.56
+        "score": 1.47
       },
       {
         "heroid": 88,
-        "score": 0.97
+        "score": 0.98
       },
       {
         "heroid": 11,
-        "score": 0.94
+        "score": 0.97
       },
       {
         "heroid": 80,
-        "score": 0.89
+        "score": 0.91
       },
       {
         "heroid": 27,
-        "score": 0.85
+        "score": 0.83
       }
     ]
   },
@@ -421,7 +421,7 @@
     "teammates": [
       {
         "heroid": 104,
-        "score": 1.2
+        "score": 1.23
       },
       {
         "heroid": 20,
@@ -429,15 +429,15 @@
       },
       {
         "heroid": 9,
-        "score": 1.04
+        "score": 1.07
       },
       {
         "heroid": 70,
-        "score": 1.0
+        "score": 1.01
       },
       {
         "heroid": 44,
-        "score": 0.97
+        "score": 0.98
       }
     ]
   },
@@ -447,23 +447,23 @@
     "teammates": [
       {
         "heroid": 124,
-        "score": 3.91
+        "score": 4.01
       },
       {
         "heroid": 11,
-        "score": 2.77
-      },
-      {
-        "heroid": 134,
-        "score": 2.13
+        "score": 2.81
       },
       {
         "heroid": 108,
-        "score": 2.08
+        "score": 2.12
       },
       {
-        "heroid": 19,
-        "score": 1.92
+        "heroid": 134,
+        "score": 2.11
+      },
+      {
+        "heroid": 4,
+        "score": 1.98
       }
     ]
   },
@@ -473,23 +473,23 @@
     "teammates": [
       {
         "heroid": 125,
-        "score": 3.96
+        "score": 2.98
       },
       {
         "heroid": 33,
-        "score": 1.77
+        "score": 1.83
       },
       {
         "heroid": 42,
-        "score": 1.25
+        "score": 1.26
       },
       {
         "heroid": 39,
-        "score": 1.09
+        "score": 0.97
       },
       {
         "heroid": 132,
-        "score": 1.01
+        "score": 0.97
       }
     ]
   },
@@ -499,23 +499,23 @@
     "teammates": [
       {
         "heroid": 118,
-        "score": 3.58
+        "score": 3.98
       },
       {
         "heroid": 112,
-        "score": 1.31
+        "score": 1.34
       },
       {
         "heroid": 55,
-        "score": 1.15
+        "score": 1.12
       },
       {
         "heroid": 85,
-        "score": 0.99
+        "score": 0.97
       },
       {
         "heroid": 97,
-        "score": 0.89
+        "score": 0.88
       }
     ]
   },
@@ -525,19 +525,19 @@
     "teammates": [
       {
         "heroid": 67,
-        "score": 3.58
+        "score": 3.98
       },
       {
         "heroid": 122,
-        "score": 3.07
+        "score": 3.17
       },
       {
         "heroid": 117,
-        "score": 2.75
+        "score": 3.07
       },
       {
         "heroid": 125,
-        "score": 1.73
+        "score": 1.61
       },
       {
         "heroid": 22,
@@ -551,23 +551,23 @@
     "teammates": [
       {
         "heroid": 4,
-        "score": 2.46
+        "score": 2.53
       },
       {
         "heroid": 124,
-        "score": 2.13
+        "score": 2.18
       },
       {
         "heroid": 104,
-        "score": 1.64
+        "score": 1.69
       },
       {
         "heroid": 83,
-        "score": 1.44
+        "score": 1.38
       },
       {
         "heroid": 77,
-        "score": 1.13
+        "score": 1.15
       }
     ]
   },
@@ -576,23 +576,23 @@
     "counters": [],
     "teammates": [
       {
-        "heroid": 119,
-        "score": 2.46
-      },
-      {
         "heroid": 66,
-        "score": 2.4
+        "score": 2.43
       },
       {
-        "heroid": 25,
-        "score": 2.11
+        "heroid": 119,
+        "score": 2.39
       },
       {
-        "heroid": 50,
+        "heroid": 23,
+        "score": 2.08
+      },
+      {
+        "heroid": 129,
         "score": 2.06
       },
       {
-        "heroid": 5,
+        "heroid": 46,
         "score": 2.05
       }
     ]
@@ -603,23 +603,23 @@
     "teammates": [
       {
         "heroid": 42,
-        "score": 1.52
+        "score": 1.53
       },
       {
         "heroid": 24,
-        "score": 1.47
+        "score": 1.46
       },
       {
         "heroid": 69,
-        "score": 1.42
-      },
-      {
-        "heroid": 64,
-        "score": 1.16
+        "score": 1.43
       },
       {
         "heroid": 87,
-        "score": 1.16
+        "score": 1.26
+      },
+      {
+        "heroid": 64,
+        "score": 1.13
       }
     ]
   },
@@ -629,11 +629,11 @@
     "teammates": [
       {
         "heroid": 55,
-        "score": 3.58
+        "score": 3.63
       },
       {
         "heroid": 112,
-        "score": 2.82
+        "score": 2.84
       },
       {
         "heroid": 24,
@@ -641,11 +641,11 @@
       },
       {
         "heroid": 27,
-        "score": 1.83
+        "score": 1.85
       },
       {
-        "heroid": 51,
-        "score": 1.77
+        "heroid": 28,
+        "score": 1.82
       }
     ]
   },
@@ -655,23 +655,23 @@
     "teammates": [
       {
         "heroid": 112,
-        "score": 3.7
+        "score": 3.64
       },
       {
         "heroid": 24,
-        "score": 3.58
+        "score": 3.61
       },
       {
         "heroid": 51,
-        "score": 2.81
+        "score": 2.83
       },
       {
         "heroid": 3,
-        "score": 2.15
+        "score": 2.22
       },
       {
         "heroid": 55,
-        "score": 1.96
+        "score": 1.95
       }
     ]
   },
@@ -681,23 +681,23 @@
     "teammates": [
       {
         "heroid": 55,
-        "score": 3.6
+        "score": 3.63
       },
       {
         "heroid": 134,
-        "score": 2.13
+        "score": 2.39
       },
       {
         "heroid": 11,
-        "score": 1.96
-      },
-      {
-        "heroid": 28,
-        "score": 1.51
+        "score": 1.92
       },
       {
         "heroid": 51,
-        "score": 1.48
+        "score": 1.5
+      },
+      {
+        "heroid": 28,
+        "score": 1.43
       }
     ]
   },
@@ -707,11 +707,11 @@
     "teammates": [
       {
         "heroid": 39,
-        "score": 2.41
+        "score": 2.36
       },
       {
         "heroid": 94,
-        "score": 1.95
+        "score": 2.07
       },
       {
         "heroid": 14,
@@ -719,11 +719,11 @@
       },
       {
         "heroid": 10,
-        "score": 1.43
+        "score": 1.4
       },
       {
         "heroid": 35,
-        "score": 1.34
+        "score": 1.36
       }
     ]
   },
@@ -733,23 +733,23 @@
     "teammates": [
       {
         "heroid": 118,
-        "score": 1.22
+        "score": 1.26
       },
       {
         "heroid": 111,
-        "score": 1.04
+        "score": 0.93
       },
       {
         "heroid": 78,
-        "score": 0.97
+        "score": 0.89
       },
       {
         "heroid": 85,
-        "score": 0.77
+        "score": 0.78
       },
       {
         "heroid": 70,
-        "score": 0.74
+        "score": 0.75
       }
     ]
   },
@@ -759,23 +759,23 @@
     "teammates": [
       {
         "heroid": 55,
-        "score": 1.98
+        "score": 1.97
       },
       {
         "heroid": 27,
-        "score": 1.28
-      },
-      {
-        "heroid": 62,
-        "score": 1.23
-      },
-      {
-        "heroid": 34,
-        "score": 1.19
+        "score": 1.32
       },
       {
         "heroid": 60,
-        "score": 1.14
+        "score": 1.22
+      },
+      {
+        "heroid": 34,
+        "score": 1.2
+      },
+      {
+        "heroid": 62,
+        "score": 1.16
       }
     ]
   },
@@ -785,23 +785,23 @@
     "teammates": [
       {
         "heroid": 34,
-        "score": 2.97
+        "score": 3.0
       },
       {
         "heroid": 110,
-        "score": 1.5
+        "score": 1.57
       },
       {
         "heroid": 121,
-        "score": 1.44
+        "score": 1.43
       },
       {
         "heroid": 117,
-        "score": 1.24
+        "score": 1.19
       },
       {
-        "heroid": 125,
-        "score": 1.22
+        "heroid": 87,
+        "score": 1.13
       }
     ]
   },
@@ -811,23 +811,23 @@
     "teammates": [
       {
         "heroid": 128,
-        "score": 5.01
+        "score": 4.99
       },
       {
         "heroid": 93,
-        "score": 4.93
+        "score": 4.94
       },
       {
         "heroid": 92,
-        "score": 4.3
+        "score": 4.26
       },
       {
         "heroid": 3,
-        "score": 3.86
+        "score": 3.88
       },
       {
         "heroid": 87,
-        "score": 3.46
+        "score": 3.56
       }
     ]
   },
@@ -837,23 +837,23 @@
     "teammates": [
       {
         "heroid": 20,
-        "score": 2.12
+        "score": 2.08
       },
       {
         "heroid": 84,
-        "score": 1.95
+        "score": 1.92
       },
       {
         "heroid": 27,
-        "score": 1.82
-      },
-      {
-        "heroid": 98,
-        "score": 1.65
+        "score": 1.87
       },
       {
         "heroid": 69,
-        "score": 1.54
+        "score": 1.59
+      },
+      {
+        "heroid": 98,
+        "score": 1.58
       }
     ]
   },
@@ -863,23 +863,23 @@
     "teammates": [
       {
         "heroid": 76,
-        "score": 1.78
-      },
-      {
-        "heroid": 11,
-        "score": 1.63
+        "score": 1.72
       },
       {
         "heroid": 134,
+        "score": 1.67
+      },
+      {
+        "heroid": 11,
         "score": 1.62
       },
       {
         "heroid": 34,
-        "score": 1.45
+        "score": 1.5
       },
       {
         "heroid": 112,
-        "score": 1.3
+        "score": 1.46
       }
     ]
   },
@@ -889,23 +889,23 @@
     "teammates": [
       {
         "heroid": 85,
-        "score": 1.95
+        "score": 1.92
       },
       {
         "heroid": 134,
-        "score": 1.89
+        "score": 1.6
       },
       {
         "heroid": 46,
-        "score": 1.27
+        "score": 1.16
       },
       {
         "heroid": 53,
-        "score": 0.89
+        "score": 0.87
       },
       {
-        "heroid": 54,
-        "score": 0.84
+        "heroid": 118,
+        "score": 0.78
       }
     ]
   },
@@ -915,23 +915,23 @@
     "teammates": [
       {
         "heroid": 18,
-        "score": 2.41
+        "score": 2.36
       },
       {
         "heroid": 121,
-        "score": 2.19
+        "score": 2.08
       },
       {
         "heroid": 53,
-        "score": 2.1
-      },
-      {
-        "heroid": 60,
         "score": 2.04
       },
       {
+        "heroid": 60,
+        "score": 2.03
+      },
+      {
         "heroid": 13,
-        "score": 1.99
+        "score": 1.84
       }
     ]
   },
@@ -941,23 +941,23 @@
     "teammates": [
       {
         "heroid": 48,
-        "score": 7.77
-      },
-      {
-        "heroid": 73,
-        "score": 4.57
+        "score": 7.83
       },
       {
         "heroid": 87,
-        "score": 4.29
+        "score": 4.54
+      },
+      {
+        "heroid": 73,
+        "score": 4.43
       },
       {
         "heroid": 34,
-        "score": 2.83
+        "score": 2.89
       },
       {
         "heroid": 3,
-        "score": 2.19
+        "score": 2.24
       }
     ]
   },
@@ -967,23 +967,23 @@
     "teammates": [
       {
         "heroid": 125,
-        "score": 10.5
+        "score": 9.89
       },
       {
         "heroid": 101,
-        "score": 8.75
+        "score": 8.29
       },
       {
         "heroid": 79,
-        "score": 2.87
+        "score": 2.83
+      },
+      {
+        "heroid": 112,
+        "score": 2.49
       },
       {
         "heroid": 115,
-        "score": 2.72
-      },
-      {
-        "heroid": 68,
-        "score": 2.44
+        "score": 2.46
       }
     ]
   },
@@ -993,23 +993,23 @@
     "teammates": [
       {
         "heroid": 37,
-        "score": 2.73
-      },
-      {
-        "heroid": 95,
-        "score": 2.33
+        "score": 2.45
       },
       {
         "heroid": 97,
-        "score": 2.19
+        "score": 2.3
+      },
+      {
+        "heroid": 95,
+        "score": 2.11
       },
       {
         "heroid": 80,
-        "score": 1.74
+        "score": 1.71
       },
       {
         "heroid": 104,
-        "score": 1.58
+        "score": 1.51
       }
     ]
   },
@@ -1019,7 +1019,7 @@
     "teammates": [
       {
         "heroid": 33,
-        "score": 2.4
+        "score": 2.43
       },
       {
         "heroid": 35,
@@ -1027,15 +1027,15 @@
       },
       {
         "heroid": 98,
-        "score": 1.35
+        "score": 1.33
       },
       {
         "heroid": 16,
         "score": 1.29
       },
       {
-        "heroid": 39,
-        "score": 1.18
+        "heroid": 2,
+        "score": 1.2
       }
     ]
   },
@@ -1044,24 +1044,24 @@
     "counters": [],
     "teammates": [
       {
-        "heroid": 115,
-        "score": 1.99
+        "heroid": 11,
+        "score": 2.01
       },
       {
-        "heroid": 11,
-        "score": 1.99
+        "heroid": 115,
+        "score": 1.91
       },
       {
         "heroid": 3,
-        "score": 1.83
+        "score": 1.89
       },
       {
         "heroid": 83,
-        "score": 1.73
+        "score": 1.66
       },
       {
         "heroid": 73,
-        "score": 1.52
+        "score": 1.41
       }
     ]
   },
@@ -1071,23 +1071,23 @@
     "teammates": [
       {
         "heroid": 101,
-        "score": 3.81
+        "score": 3.79
       },
       {
         "heroid": 125,
-        "score": 3.46
+        "score": 3.34
       },
       {
         "heroid": 73,
-        "score": 2.36
+        "score": 2.37
       },
       {
         "heroid": 124,
-        "score": 2.29
+        "score": 2.35
       },
       {
         "heroid": 48,
-        "score": 2.18
+        "score": 2.19
       }
     ]
   },
@@ -1097,23 +1097,23 @@
     "teammates": [
       {
         "heroid": 124,
-        "score": 9.71
+        "score": 8.65
       },
       {
         "heroid": 93,
-        "score": 7.51
+        "score": 7.38
       },
       {
         "heroid": 128,
-        "score": 7.11
+        "score": 7.05
       },
       {
         "heroid": 92,
-        "score": 6.83
+        "score": 6.77
       },
       {
         "heroid": 87,
-        "score": 6.6
+        "score": 6.63
       }
     ]
   },
@@ -1123,23 +1123,23 @@
     "teammates": [
       {
         "heroid": 112,
-        "score": 6.83
+        "score": 6.77
       },
       {
         "heroid": 48,
-        "score": 5.88
+        "score": 5.7
       },
       {
         "heroid": 128,
-        "score": 4.32
+        "score": 4.26
       },
       {
         "heroid": 34,
-        "score": 4.3
+        "score": 4.26
       },
       {
         "heroid": 124,
-        "score": 3.89
+        "score": 3.54
       }
     ]
   },
@@ -1149,23 +1149,23 @@
     "teammates": [
       {
         "heroid": 134,
-        "score": 2.42
+        "score": 2.07
       },
       {
         "heroid": 4,
-        "score": 1.95
+        "score": 1.96
       },
       {
         "heroid": 11,
-        "score": 1.89
-      },
-      {
-        "heroid": 127,
         "score": 1.8
       },
       {
+        "heroid": 127,
+        "score": 1.79
+      },
+      {
         "heroid": 72,
-        "score": 1.74
+        "score": 1.71
       }
     ]
   },
@@ -1175,23 +1175,23 @@
     "teammates": [
       {
         "heroid": 3,
-        "score": 2.16
-      },
-      {
-        "heroid": 90,
-        "score": 1.8
+        "score": 2.24
       },
       {
         "heroid": 24,
-        "score": 1.61
+        "score": 1.84
+      },
+      {
+        "heroid": 90,
+        "score": 1.74
       },
       {
         "heroid": 16,
-        "score": 1.45
+        "score": 1.4
       },
       {
-        "heroid": 26,
-        "score": 1.43
+        "heroid": 50,
+        "score": 1.38
       }
     ]
   },
@@ -1200,24 +1200,24 @@
     "counters": [],
     "teammates": [
       {
-        "heroid": 73,
-        "score": 2.51
+        "heroid": 53,
+        "score": 2.64
       },
       {
-        "heroid": 53,
-        "score": 2.47
+        "heroid": 73,
+        "score": 2.59
       },
       {
         "heroid": 79,
-        "score": 2.21
+        "score": 2.37
       },
       {
         "heroid": 13,
-        "score": 2.02
+        "score": 2.15
       },
       {
-        "heroid": 100,
-        "score": 1.97
+        "heroid": 18,
+        "score": 2.07
       }
     ]
   },
@@ -1226,24 +1226,24 @@
     "counters": [],
     "teammates": [
       {
-        "heroid": 24,
-        "score": 3.06
-      },
-      {
         "heroid": 3,
         "score": 2.96
       },
       {
-        "heroid": 85,
-        "score": 2.12
+        "heroid": 24,
+        "score": 2.47
       },
       {
         "heroid": 90,
-        "score": 2.07
+        "score": 2.13
       },
       {
-        "heroid": 54,
-        "score": 1.75
+        "heroid": 85,
+        "score": 2.08
+      },
+      {
+        "heroid": 26,
+        "score": 1.73
       }
     ]
   },
@@ -1253,23 +1253,23 @@
     "teammates": [
       {
         "heroid": 62,
-        "score": 3.09
-      },
-      {
-        "heroid": 124,
-        "score": 2.4
+        "score": 3.04
       },
       {
         "heroid": 3,
-        "score": 2.35
+        "score": 2.43
       },
       {
         "heroid": 112,
-        "score": 2.19
+        "score": 2.17
+      },
+      {
+        "heroid": 34,
+        "score": 2.14
       },
       {
         "heroid": 128,
-        "score": 2.11
+        "score": 1.98
       }
     ]
   },
@@ -1279,23 +1279,23 @@
     "teammates": [
       {
         "heroid": 25,
-        "score": 12.0
+        "score": 11.88
       },
       {
         "heroid": 101,
-        "score": 11.53
+        "score": 10.95
       },
       {
         "heroid": 110,
-        "score": 10.5
+        "score": 9.89
       },
       {
         "heroid": 46,
-        "score": 8.97
+        "score": 9.51
       },
       {
-        "heroid": 68,
-        "score": 4.64
+        "heroid": 115,
+        "score": 4.69
       }
     ]
   },
@@ -1305,23 +1305,23 @@
     "teammates": [
       {
         "heroid": 87,
-        "score": 10.95
+        "score": 10.99
       },
       {
         "heroid": 128,
-        "score": 9.77
+        "score": 9.76
       },
       {
         "heroid": 3,
-        "score": 9.13
+        "score": 9.22
       },
       {
         "heroid": 121,
-        "score": 7.77
+        "score": 7.83
       },
       {
         "heroid": 92,
-        "score": 5.88
+        "score": 5.7
       }
     ]
   },
@@ -1331,15 +1331,15 @@
     "teammates": [
       {
         "heroid": 11,
-        "score": 1.71
-      },
-      {
-        "heroid": 122,
-        "score": 1.38
+        "score": 1.76
       },
       {
         "heroid": 51,
-        "score": 1.31
+        "score": 1.37
+      },
+      {
+        "heroid": 122,
+        "score": 1.32
       },
       {
         "heroid": 24,
@@ -1347,7 +1347,7 @@
       },
       {
         "heroid": 116,
-        "score": 1.12
+        "score": 1.18
       }
     ]
   },
@@ -1357,23 +1357,23 @@
     "teammates": [
       {
         "heroid": 33,
-        "score": 1.61
+        "score": 1.62
       },
       {
         "heroid": 42,
-        "score": 1.51
+        "score": 1.55
       },
       {
         "heroid": 32,
-        "score": 1.44
+        "score": 1.46
       },
       {
         "heroid": 64,
-        "score": 1.26
+        "score": 1.27
       },
       {
         "heroid": 27,
-        "score": 1.23
+        "score": 1.27
       }
     ]
   },
@@ -1383,23 +1383,23 @@
     "teammates": [
       {
         "heroid": 3,
-        "score": 1.66
+        "score": 1.68
       },
       {
         "heroid": 24,
-        "score": 1.41
+        "score": 1.46
       },
       {
         "heroid": 90,
-        "score": 1.2
+        "score": 1.19
+      },
+      {
+        "heroid": 45,
+        "score": 1.15
       },
       {
         "heroid": 64,
         "score": 1.15
-      },
-      {
-        "heroid": 45,
-        "score": 1.13
       }
     ]
   },
@@ -1409,11 +1409,11 @@
     "teammates": [
       {
         "heroid": 33,
-        "score": 2.46
+        "score": 2.39
       },
       {
         "heroid": 42,
-        "score": 1.32
+        "score": 1.28
       },
       {
         "heroid": 87,
@@ -1421,11 +1421,11 @@
       },
       {
         "heroid": 78,
-        "score": 1.01
+        "score": 0.99
       },
       {
         "heroid": 54,
-        "score": 0.93
+        "score": 0.92
       }
     ]
   },
@@ -1435,23 +1435,23 @@
     "teammates": [
       {
         "heroid": 27,
-        "score": 2.58
+        "score": 2.53
       },
       {
         "heroid": 64,
-        "score": 2.4
-      },
-      {
-        "heroid": 35,
-        "score": 1.9
+        "score": 2.33
       },
       {
         "heroid": 123,
         "score": 1.9
       },
       {
+        "heroid": 35,
+        "score": 1.85
+      },
+      {
         "heroid": 88,
-        "score": 1.73
+        "score": 1.66
       }
     ]
   },
@@ -1461,23 +1461,23 @@
     "teammates": [
       {
         "heroid": 35,
-        "score": 1.75
+        "score": 1.69
       },
       {
         "heroid": 27,
-        "score": 1.71
+        "score": 1.65
       },
       {
         "heroid": 2,
-        "score": 1.48
+        "score": 1.41
       },
       {
         "heroid": 8,
-        "score": 1.28
+        "score": 1.29
       },
       {
-        "heroid": 20,
-        "score": 1.21
+        "heroid": 34,
+        "score": 1.23
       }
     ]
   },
@@ -1486,24 +1486,24 @@
     "counters": [],
     "teammates": [
       {
-        "heroid": 83,
-        "score": 2.4
+        "heroid": 4,
+        "score": 2.42
       },
       {
-        "heroid": 4,
-        "score": 2.36
+        "heroid": 83,
+        "score": 2.33
       },
       {
         "heroid": 104,
-        "score": 2.09
+        "score": 2.06
       },
       {
         "heroid": 6,
-        "score": 2.0
+        "score": 1.99
       },
       {
         "heroid": 69,
-        "score": 1.57
+        "score": 1.54
       }
     ]
   },
@@ -1513,23 +1513,23 @@
     "teammates": [
       {
         "heroid": 41,
-        "score": 1.76
-      },
-      {
-        "heroid": 98,
-        "score": 1.73
-      },
-      {
-        "heroid": 97,
-        "score": 1.71
+        "score": 1.82
       },
       {
         "heroid": 93,
         "score": 1.7
       },
       {
-        "heroid": 27,
-        "score": 1.62
+        "heroid": 98,
+        "score": 1.7
+      },
+      {
+        "heroid": 35,
+        "score": 1.66
+      },
+      {
+        "heroid": 32,
+        "score": 1.63
       }
     ]
   },
@@ -1539,23 +1539,23 @@
     "teammates": [
       {
         "heroid": 33,
-        "score": 2.05
+        "score": 2.03
       },
       {
         "heroid": 42,
-        "score": 1.56
+        "score": 1.57
       },
       {
         "heroid": 16,
-        "score": 1.5
+        "score": 1.48
       },
       {
         "heroid": 35,
-        "score": 1.39
+        "score": 1.41
       },
       {
         "heroid": 32,
-        "score": 1.33
+        "score": 1.37
       }
     ]
   },
@@ -1565,23 +1565,23 @@
     "teammates": [
       {
         "heroid": 134,
-        "score": 4.43
+        "score": 3.71
       },
       {
         "heroid": 55,
-        "score": 2.82
+        "score": 2.74
       },
       {
         "heroid": 107,
-        "score": 1.94
+        "score": 2.12
       },
       {
         "heroid": 89,
-        "score": 1.65
+        "score": 2.04
       },
       {
         "heroid": 114,
-        "score": 1.48
+        "score": 1.8
       }
     ]
   },
@@ -1591,23 +1591,23 @@
     "teammates": [
       {
         "heroid": 33,
-        "score": 2.03
+        "score": 1.9
       },
       {
         "heroid": 125,
-        "score": 1.8
+        "score": 1.75
       },
       {
         "heroid": 112,
         "score": 1.7
       },
       {
-        "heroid": 50,
-        "score": 1.41
+        "heroid": 42,
+        "score": 1.31
       },
       {
-        "heroid": 42,
-        "score": 1.32
+        "heroid": 50,
+        "score": 1.17
       }
     ]
   },
@@ -1617,23 +1617,23 @@
     "teammates": [
       {
         "heroid": 112,
-        "score": 3.83
+        "score": 3.82
       },
       {
         "heroid": 78,
-        "score": 3.63
+        "score": 3.62
       },
       {
         "heroid": 49,
-        "score": 3.58
+        "score": 3.61
       },
       {
         "heroid": 9,
-        "score": 3.3
+        "score": 3.43
       },
       {
-        "heroid": 20,
-        "score": 3.06
+        "heroid": 70,
+        "score": 2.92
       }
     ]
   },
@@ -1643,23 +1643,23 @@
     "teammates": [
       {
         "heroid": 72,
-        "score": 2.33
+        "score": 2.11
       },
       {
         "heroid": 11,
-        "score": 2.12
-      },
-      {
-        "heroid": 134,
-        "score": 1.73
+        "score": 2.08
       },
       {
         "heroid": 27,
-        "score": 1.69
+        "score": 1.59
+      },
+      {
+        "heroid": 134,
+        "score": 1.56
       },
       {
         "heroid": 4,
-        "score": 1.32
+        "score": 1.33
       }
     ]
   },
@@ -1669,23 +1669,23 @@
     "teammates": [
       {
         "heroid": 120,
-        "score": 2.77
+        "score": 2.81
       },
       {
         "heroid": 131,
-        "score": 2.75
+        "score": 2.71
       },
       {
         "heroid": 95,
-        "score": 2.12
+        "score": 2.08
       },
       {
         "heroid": 62,
-        "score": 2.06
+        "score": 2.07
       },
       {
         "heroid": 88,
-        "score": 1.99
+        "score": 2.01
       }
     ]
   },
@@ -1695,23 +1695,23 @@
     "teammates": [
       {
         "heroid": 125,
-        "score": 8.97
+        "score": 9.51
       },
       {
         "heroid": 124,
-        "score": 5.8
+        "score": 5.71
       },
       {
         "heroid": 102,
-        "score": 2.53
-      },
-      {
-        "heroid": 62,
-        "score": 1.98
+        "score": 2.48
       },
       {
         "heroid": 33,
-        "score": 1.95
+        "score": 2.05
+      },
+      {
+        "heroid": 62,
+        "score": 2.02
       }
     ]
   },
@@ -1721,23 +1721,23 @@
     "teammates": [
       {
         "heroid": 123,
-        "score": 2.63
+        "score": 2.64
       },
       {
         "heroid": 97,
-        "score": 2.49
+        "score": 2.58
       },
       {
         "heroid": 45,
-        "score": 2.46
+        "score": 2.53
       },
       {
         "heroid": 55,
-        "score": 2.43
+        "score": 2.44
       },
       {
         "heroid": 64,
-        "score": 2.36
+        "score": 2.42
       }
     ]
   },
@@ -1746,24 +1746,24 @@
     "counters": [],
     "teammates": [
       {
-        "heroid": 134,
-        "score": 3.41
+        "heroid": 125,
+        "score": 2.85
       },
       {
-        "heroid": 125,
-        "score": 2.94
+        "heroid": 134,
+        "score": 2.77
       },
       {
         "heroid": 128,
-        "score": 2.73
+        "score": 2.7
       },
       {
         "heroid": 73,
-        "score": 2.35
+        "score": 2.27
       },
       {
         "heroid": 101,
-        "score": 2.21
+        "score": 2.23
       }
     ]
   },
@@ -1773,22 +1773,22 @@
     "teammates": [
       {
         "heroid": 134,
-        "score": 2.81
+        "score": 2.57
       },
       {
         "heroid": 112,
         "score": 2.48
       },
       {
-        "heroid": 22,
-        "score": 1.19
-      },
-      {
         "heroid": 124,
         "score": 1.18
       },
       {
-        "heroid": 85,
+        "heroid": 22,
+        "score": 1.17
+      },
+      {
+        "heroid": 46,
         "score": 1.02
       }
     ]
@@ -1799,22 +1799,22 @@
     "teammates": [
       {
         "heroid": 42,
-        "score": 1.96
-      },
-      {
-        "heroid": 54,
-        "score": 1.66
+        "score": 1.99
       },
       {
         "heroid": 32,
-        "score": 1.63
+        "score": 1.66
       },
       {
-        "heroid": 90,
-        "score": 1.49
+        "heroid": 33,
+        "score": 1.53
       },
       {
-        "heroid": 6,
+        "heroid": 54,
+        "score": 1.52
+      },
+      {
+        "heroid": 56,
         "score": 1.47
       }
     ]
@@ -1825,23 +1825,23 @@
     "teammates": [
       {
         "heroid": 90,
-        "score": 2.44
-      },
-      {
-        "heroid": 113,
-        "score": 1.97
-      },
-      {
-        "heroid": 83,
-        "score": 1.9
-      },
-      {
-        "heroid": 16,
-        "score": 1.88
+        "score": 2.43
       },
       {
         "heroid": 51,
+        "score": 1.93
+      },
+      {
+        "heroid": 113,
+        "score": 1.89
+      },
+      {
+        "heroid": 83,
         "score": 1.85
+      },
+      {
+        "heroid": 66,
+        "score": 1.78
       }
     ]
   },
@@ -1851,23 +1851,23 @@
     "teammates": [
       {
         "heroid": 112,
-        "score": 9.71
-      },
-      {
-        "heroid": 46,
-        "score": 5.8
+        "score": 8.65
       },
       {
         "heroid": 68,
-        "score": 5.43
+        "score": 5.73
+      },
+      {
+        "heroid": 46,
+        "score": 5.71
       },
       {
         "heroid": 128,
-        "score": 4.19
+        "score": 4.07
       },
       {
-        "heroid": 127,
-        "score": 4.02
+        "heroid": 120,
+        "score": 4.01
       }
     ]
   },
@@ -1877,23 +1877,23 @@
     "teammates": [
       {
         "heroid": 112,
-        "score": 6.17
+        "score": 6.21
       },
       {
         "heroid": 55,
-        "score": 2.44
+        "score": 2.37
       },
       {
         "heroid": 34,
-        "score": 2.26
+        "score": 2.32
       },
       {
         "heroid": 51,
-        "score": 2.09
+        "score": 2.18
       },
       {
-        "heroid": 64,
-        "score": 2.0
+        "heroid": 7,
+        "score": 1.99
       }
     ]
   },
@@ -1903,7 +1903,7 @@
     "teammates": [
       {
         "heroid": 16,
-        "score": 2.89
+        "score": 2.78
       },
       {
         "heroid": 24,
@@ -1915,11 +1915,11 @@
       },
       {
         "heroid": 3,
-        "score": 2.17
+        "score": 2.21
       },
       {
         "heroid": 64,
-        "score": 2.09
+        "score": 2.06
       }
     ]
   },
@@ -1929,23 +1929,23 @@
     "teammates": [
       {
         "heroid": 125,
-        "score": 3.87
+        "score": 3.8
       },
       {
         "heroid": 42,
-        "score": 2.51
-      },
-      {
-        "heroid": 110,
-        "score": 1.12
-      },
-      {
-        "heroid": 56,
-        "score": 1.1
+        "score": 2.49
       },
       {
         "heroid": 32,
-        "score": 1.08
+        "score": 1.04
+      },
+      {
+        "heroid": 56,
+        "score": 1.02
+      },
+      {
+        "heroid": 10,
+        "score": 1.02
       }
     ]
   },
@@ -1955,7 +1955,7 @@
     "teammates": [
       {
         "heroid": 9,
-        "score": 2.91
+        "score": 2.93
       },
       {
         "heroid": 70,
@@ -1963,7 +1963,7 @@
       },
       {
         "heroid": 49,
-        "score": 2.81
+        "score": 2.83
       },
       {
         "heroid": 104,
@@ -1971,7 +1971,7 @@
       },
       {
         "heroid": 78,
-        "score": 2.52
+        "score": 2.5
       }
     ]
   },
@@ -1981,23 +1981,23 @@
     "teammates": [
       {
         "heroid": 4,
-        "score": 2.49
+        "score": 2.58
       },
       {
         "heroid": 72,
-        "score": 2.19
+        "score": 2.3
       },
       {
         "heroid": 116,
-        "score": 1.83
+        "score": 1.9
+      },
+      {
+        "heroid": 11,
+        "score": 1.71
       },
       {
         "heroid": 27,
-        "score": 1.75
-      },
-      {
-        "heroid": 28,
-        "score": 1.71
+        "score": 1.66
       }
     ]
   },
@@ -2007,23 +2007,23 @@
     "teammates": [
       {
         "heroid": 73,
-        "score": 2.77
+        "score": 2.98
       },
       {
         "heroid": 94,
-        "score": 2.47
+        "score": 2.64
       },
       {
         "heroid": 39,
-        "score": 2.1
-      },
-      {
-        "heroid": 111,
-        "score": 1.19
+        "score": 2.04
       },
       {
         "heroid": 11,
-        "score": 1.15
+        "score": 1.14
+      },
+      {
+        "heroid": 111,
+        "score": 1.13
       }
     ]
   },
@@ -2033,23 +2033,23 @@
     "teammates": [
       {
         "heroid": 55,
-        "score": 2.42
+        "score": 2.44
       },
       {
         "heroid": 27,
-        "score": 2.35
-      },
-      {
-        "heroid": 24,
-        "score": 1.61
+        "score": 2.23
       },
       {
         "heroid": 112,
-        "score": 1.51
+        "score": 1.55
+      },
+      {
+        "heroid": 24,
+        "score": 1.44
       },
       {
         "heroid": 51,
-        "score": 1.48
+        "score": 1.4
       }
     ]
   },
@@ -2059,23 +2059,23 @@
     "teammates": [
       {
         "heroid": 60,
-        "score": 2.09
+        "score": 2.02
       },
       {
         "heroid": 90,
-        "score": 1.8
+        "score": 1.79
       },
       {
         "heroid": 24,
-        "score": 1.48
+        "score": 1.57
       },
       {
         "heroid": 61,
-        "score": 1.47
+        "score": 1.44
       },
       {
         "heroid": 18,
-        "score": 1.43
+        "score": 1.4
       }
     ]
   },
@@ -2085,23 +2085,23 @@
     "teammates": [
       {
         "heroid": 73,
-        "score": 5.46
+        "score": 5.59
       },
       {
         "heroid": 48,
-        "score": 5.44
-      },
-      {
-        "heroid": 3,
-        "score": 2.3
+        "score": 5.4
       },
       {
         "heroid": 87,
-        "score": 2.03
+        "score": 2.32
+      },
+      {
+        "heroid": 3,
+        "score": 2.27
       },
       {
         "heroid": 117,
-        "score": 1.83
+        "score": 1.77
       }
     ]
   },
@@ -2110,23 +2110,23 @@
     "counters": [],
     "teammates": [
       {
+        "heroid": 34,
+        "score": 1.33
+      },
+      {
         "heroid": 93,
-        "score": 1.36
+        "score": 1.32
       },
       {
         "heroid": 42,
         "score": 1.27
       },
       {
-        "heroid": 34,
-        "score": 1.23
+        "heroid": 72,
+        "score": 1.06
       },
       {
         "heroid": 94,
-        "score": 1.13
-      },
-      {
-        "heroid": 72,
         "score": 1.04
       }
     ]
@@ -2137,23 +2137,23 @@
     "teammates": [
       {
         "heroid": 24,
-        "score": 3.63
+        "score": 3.62
       },
       {
         "heroid": 3,
-        "score": 2.88
+        "score": 2.91
       },
       {
         "heroid": 128,
-        "score": 2.71
+        "score": 2.68
       },
       {
         "heroid": 51,
-        "score": 2.52
+        "score": 2.5
       },
       {
         "heroid": 134,
-        "score": 2.01
+        "score": 1.71
       }
     ]
   },
@@ -2162,24 +2162,24 @@
     "counters": [],
     "teammates": [
       {
+        "heroid": 24,
+        "score": 2.92
+      },
+      {
         "heroid": 51,
         "score": 2.88
       },
       {
-        "heroid": 24,
-        "score": 2.78
-      },
-      {
         "heroid": 3,
-        "score": 2.73
+        "score": 2.74
       },
       {
         "heroid": 16,
-        "score": 2.44
+        "score": 2.34
       },
       {
         "heroid": 112,
-        "score": 2.24
+        "score": 2.15
       }
     ]
   },
@@ -2189,23 +2189,23 @@
     "teammates": [
       {
         "heroid": 90,
-        "score": 1.75
-      },
-      {
-        "heroid": 61,
-        "score": 1.63
+        "score": 1.73
       },
       {
         "heroid": 116,
-        "score": 1.62
+        "score": 1.67
+      },
+      {
+        "heroid": 61,
+        "score": 1.66
       },
       {
         "heroid": 28,
-        "score": 1.58
+        "score": 1.63
       },
       {
         "heroid": 50,
-        "score": 1.57
+        "score": 1.58
       }
     ]
   },
@@ -2215,23 +2215,23 @@
     "teammates": [
       {
         "heroid": 128,
-        "score": 3.36
+        "score": 3.29
       },
       {
         "heroid": 3,
-        "score": 3.1
+        "score": 3.17
       },
       {
-        "heroid": 134,
-        "score": 2.14
-      },
-      {
-        "heroid": 120,
-        "score": 1.92
+        "heroid": 24,
+        "score": 1.99
       },
       {
         "heroid": 26,
-        "score": 1.86
+        "score": 1.93
+      },
+      {
+        "heroid": 134,
+        "score": 1.83
       }
     ]
   },
@@ -2241,23 +2241,23 @@
     "teammates": [
       {
         "heroid": 55,
-        "score": 3.55
+        "score": 3.58
       },
       {
         "heroid": 24,
-        "score": 3.3
+        "score": 3.43
       },
       {
         "heroid": 51,
-        "score": 2.91
+        "score": 2.93
       },
       {
         "heroid": 14,
-        "score": 2.63
+        "score": 2.66
       },
       {
         "heroid": 34,
-        "score": 1.98
+        "score": 2.2
       }
     ]
   },
@@ -2271,19 +2271,19 @@
       },
       {
         "heroid": 27,
-        "score": 1.66
+        "score": 1.68
       },
       {
         "heroid": 24,
-        "score": 1.63
+        "score": 1.64
+      },
+      {
+        "heroid": 134,
+        "score": 1.4
       },
       {
         "heroid": 51,
-        "score": 1.46
-      },
-      {
-        "heroid": 3,
-        "score": 1.35
+        "score": 1.38
       }
     ]
   },
@@ -2293,23 +2293,23 @@
     "teammates": [
       {
         "heroid": 104,
-        "score": 2.89
+        "score": 2.78
       },
       {
         "heroid": 70,
-        "score": 2.44
+        "score": 2.34
       },
       {
-        "heroid": 87,
-        "score": 1.97
-      },
-      {
-        "heroid": 35,
-        "score": 1.88
+        "heroid": 93,
+        "score": 1.85
       },
       {
         "heroid": 9,
-        "score": 1.83
+        "score": 1.79
+      },
+      {
+        "heroid": 35,
+        "score": 1.74
       }
     ]
   },
@@ -2319,23 +2319,23 @@
     "teammates": [
       {
         "heroid": 83,
-        "score": 2.58
+        "score": 2.53
       },
       {
         "heroid": 2,
-        "score": 2.35
-      },
-      {
-        "heroid": 82,
-        "score": 2.35
+        "score": 2.36
       },
       {
         "heroid": 123,
-        "score": 2.26
+        "score": 2.25
       },
       {
-        "heroid": 37,
-        "score": 2.0
+        "heroid": 82,
+        "score": 2.23
+      },
+      {
+        "heroid": 85,
+        "score": 1.87
       }
     ]
   },
@@ -2344,23 +2344,23 @@
     "counters": [],
     "teammates": [
       {
-        "heroid": 55,
-        "score": 3.11
-      },
-      {
         "heroid": 48,
-        "score": 3.04
+        "score": 3.24
       },
       {
-        "heroid": 79,
-        "score": 2.98
+        "heroid": 55,
+        "score": 3.08
       },
       {
         "heroid": 118,
-        "score": 2.75
+        "score": 3.07
       },
       {
-        "heroid": 105,
+        "heroid": 79,
+        "score": 3.03
+      },
+      {
+        "heroid": 121,
         "score": 1.83
       }
     ]
@@ -2371,19 +2371,19 @@
     "teammates": [
       {
         "heroid": 33,
-        "score": 1.97
+        "score": 2.08
       },
       {
         "heroid": 35,
-        "score": 1.31
+        "score": 1.34
       },
       {
         "heroid": 42,
-        "score": 1.29
+        "score": 1.31
       },
       {
         "heroid": 64,
-        "score": 1.17
+        "score": 1.13
       },
       {
         "heroid": 49,
@@ -2397,23 +2397,23 @@
     "teammates": [
       {
         "heroid": 128,
-        "score": 5.12
-      },
-      {
-        "heroid": 124,
-        "score": 2.63
-      },
-      {
-        "heroid": 46,
-        "score": 2.53
+        "score": 4.88
       },
       {
         "heroid": 134,
-        "score": 2.37
+        "score": 2.51
       },
       {
-        "heroid": 92,
-        "score": 2.2
+        "heroid": 46,
+        "score": 2.48
+      },
+      {
+        "heroid": 124,
+        "score": 2.07
+      },
+      {
+        "heroid": 3,
+        "score": 2.03
       }
     ]
   },
@@ -2423,23 +2423,23 @@
     "teammates": [
       {
         "heroid": 124,
-        "score": 5.43
+        "score": 5.73
       },
       {
         "heroid": 125,
-        "score": 4.64
+        "score": 4.46
       },
       {
         "heroid": 110,
-        "score": 2.44
+        "score": 2.33
       },
       {
         "heroid": 134,
-        "score": 2.42
+        "score": 2.29
       },
       {
         "heroid": 128,
-        "score": 2.19
+        "score": 2.2
       }
     ]
   },
@@ -2449,23 +2449,23 @@
     "teammates": [
       {
         "heroid": 35,
-        "score": 2.44
-      },
-      {
-        "heroid": 98,
-        "score": 2.13
+        "score": 2.43
       },
       {
         "heroid": 20,
-        "score": 2.07
+        "score": 2.13
       },
       {
-        "heroid": 70,
+        "heroid": 98,
         "score": 2.06
       },
       {
+        "heroid": 70,
+        "score": 2.02
+      },
+      {
         "heroid": 49,
-        "score": 1.93
+        "score": 1.92
       }
     ]
   },
@@ -2475,23 +2475,23 @@
     "teammates": [
       {
         "heroid": 48,
-        "score": 10.95
+        "score": 10.99
       },
       {
         "heroid": 79,
-        "score": 7.58
+        "score": 7.73
       },
       {
         "heroid": 112,
-        "score": 6.6
+        "score": 6.63
       },
       {
         "heroid": 121,
-        "score": 4.29
+        "score": 4.54
       },
       {
         "heroid": 34,
-        "score": 3.46
+        "score": 3.56
       }
     ]
   },
@@ -2501,23 +2501,23 @@
     "teammates": [
       {
         "heroid": 134,
-        "score": 2.37
+        "score": 2.23
       },
       {
         "heroid": 12,
-        "score": 2.09
+        "score": 2.15
       },
       {
         "heroid": 107,
-        "score": 1.95
+        "score": 1.96
       },
       {
         "heroid": 78,
-        "score": 1.65
+        "score": 1.66
       },
       {
-        "heroid": 101,
-        "score": 1.58
+        "heroid": 22,
+        "score": 1.56
       }
     ]
   },
@@ -2527,23 +2527,23 @@
     "teammates": [
       {
         "heroid": 128,
-        "score": 3.78
+        "score": 3.65
       },
       {
         "heroid": 93,
-        "score": 3.49
+        "score": 3.29
       },
       {
         "heroid": 92,
-        "score": 3.1
+        "score": 2.99
       },
       {
         "heroid": 3,
-        "score": 2.65
+        "score": 2.68
       },
       {
         "heroid": 9,
-        "score": 2.63
+        "score": 2.66
       }
     ]
   },
@@ -2553,23 +2553,23 @@
     "teammates": [
       {
         "heroid": 42,
-        "score": 2.63
+        "score": 2.61
       },
       {
         "heroid": 33,
-        "score": 2.06
+        "score": 1.99
       },
       {
         "heroid": 24,
-        "score": 2.0
+        "score": 1.92
       },
       {
         "heroid": 51,
-        "score": 1.6
+        "score": 1.62
       },
       {
         "heroid": 32,
-        "score": 1.57
+        "score": 1.58
       }
     ]
   },
@@ -2579,23 +2579,23 @@
     "teammates": [
       {
         "heroid": 4,
-        "score": 2.63
+        "score": 2.64
       },
       {
         "heroid": 27,
-        "score": 2.26
+        "score": 2.25
       },
       {
         "heroid": 83,
         "score": 1.9
       },
       {
-        "heroid": 116,
+        "heroid": 11,
         "score": 1.55
       },
       {
-        "heroid": 11,
-        "score": 1.51
+        "heroid": 116,
+        "score": 1.54
       }
     ]
   },
@@ -2605,23 +2605,23 @@
     "teammates": [
       {
         "heroid": 73,
-        "score": 3.14
+        "score": 3.12
       },
       {
         "heroid": 94,
-        "score": 1.97
-      },
-      {
-        "heroid": 112,
-        "score": 1.34
+        "score": 1.98
       },
       {
         "heroid": 34,
-        "score": 1.33
+        "score": 1.32
       },
       {
-        "heroid": 39,
-        "score": 1.22
+        "heroid": 112,
+        "score": 1.32
+      },
+      {
+        "heroid": 71,
+        "score": 1.11
       }
     ]
   },
@@ -2631,19 +2631,19 @@
     "teammates": [
       {
         "heroid": 73,
-        "score": 4.45
+        "score": 4.37
       },
       {
         "heroid": 94,
-        "score": 2.02
+        "score": 2.15
       },
       {
         "heroid": 39,
-        "score": 1.99
+        "score": 1.84
       },
       {
         "heroid": 134,
-        "score": 1.87
+        "score": 1.74
       },
       {
         "heroid": 101,
@@ -2657,23 +2657,23 @@
     "teammates": [
       {
         "heroid": 73,
-        "score": 2.25
-      },
-      {
-        "heroid": 39,
-        "score": 1.16
+        "score": 2.09
       },
       {
         "heroid": 8,
-        "score": 1.05
+        "score": 1.09
+      },
+      {
+        "heroid": 39,
+        "score": 1.04
       },
       {
         "heroid": 85,
-        "score": 1.03
+        "score": 0.99
       },
       {
         "heroid": 55,
-        "score": 0.98
+        "score": 0.94
       }
     ]
   },
@@ -2683,23 +2683,23 @@
     "teammates": [
       {
         "heroid": 61,
-        "score": 1.46
+        "score": 1.47
+      },
+      {
+        "heroid": 33,
+        "score": 1.26
       },
       {
         "heroid": 50,
         "score": 1.26
       },
       {
-        "heroid": 33,
-        "score": 1.22
-      },
-      {
         "heroid": 19,
-        "score": 1.11
+        "score": 1.14
       },
       {
-        "heroid": 86,
-        "score": 1.1
+        "heroid": 78,
+        "score": 1.07
       }
     ]
   },
@@ -2709,23 +2709,23 @@
     "teammates": [
       {
         "heroid": 118,
-        "score": 3.07
-      },
-      {
-        "heroid": 125,
-        "score": 1.59
+        "score": 3.17
       },
       {
         "heroid": 101,
-        "score": 1.58
+        "score": 1.54
       },
       {
         "heroid": 22,
-        "score": 1.48
+        "score": 1.49
+      },
+      {
+        "heroid": 125,
+        "score": 1.46
       },
       {
         "heroid": 81,
-        "score": 1.38
+        "score": 1.32
       }
     ]
   },
@@ -2735,23 +2735,23 @@
     "teammates": [
       {
         "heroid": 62,
-        "score": 2.6
+        "score": 2.63
       },
       {
         "heroid": 33,
-        "score": 1.68
+        "score": 1.7
       },
       {
         "heroid": 42,
-        "score": 1.45
+        "score": 1.43
       },
       {
         "heroid": 39,
-        "score": 0.88
+        "score": 0.94
       },
       {
         "heroid": 27,
-        "score": 0.84
+        "score": 0.85
       }
     ]
   },
@@ -2761,23 +2761,23 @@
     "teammates": [
       {
         "heroid": 76,
-        "score": 1.87
+        "score": 1.75
       },
       {
         "heroid": 88,
-        "score": 1.33
-      },
-      {
-        "heroid": 73,
-        "score": 1.21
+        "score": 1.34
       },
       {
         "heroid": 106,
-        "score": 1.19
+        "score": 1.16
+      },
+      {
+        "heroid": 78,
+        "score": 1.11
       },
       {
         "heroid": 134,
-        "score": 1.09
+        "score": 1.06
       }
     ]
   },
@@ -2787,23 +2787,23 @@
     "teammates": [
       {
         "heroid": 73,
-        "score": 2.83
+        "score": 2.22
       },
       {
         "heroid": 55,
-        "score": 1.23
-      },
-      {
-        "heroid": 6,
-        "score": 0.89
-      },
-      {
-        "heroid": 124,
-        "score": 0.88
+        "score": 1.2
       },
       {
         "heroid": 39,
-        "score": 0.88
+        "score": 0.9
+      },
+      {
+        "heroid": 6,
+        "score": 0.86
+      },
+      {
+        "heroid": 124,
+        "score": 0.8
       }
     ]
   },
@@ -2813,23 +2813,23 @@
     "teammates": [
       {
         "heroid": 73,
-        "score": 4.15
-      },
-      {
-        "heroid": 55,
-        "score": 2.07
-      },
-      {
-        "heroid": 134,
-        "score": 1.95
+        "score": 4.5
       },
       {
         "heroid": 47,
-        "score": 1.65
+        "score": 2.04
+      },
+      {
+        "heroid": 55,
+        "score": 1.96
       },
       {
         "heroid": 112,
-        "score": 1.63
+        "score": 1.82
+      },
+      {
+        "heroid": 37,
+        "score": 1.7
       }
     ]
   },
@@ -2839,23 +2839,23 @@
     "teammates": [
       {
         "heroid": 35,
-        "score": 1.97
+        "score": 1.89
       },
       {
         "heroid": 27,
-        "score": 1.84
+        "score": 1.81
       },
       {
         "heroid": 104,
-        "score": 1.57
+        "score": 1.58
       },
       {
         "heroid": 61,
-        "score": 1.35
+        "score": 1.3
       },
       {
         "heroid": 32,
-        "score": 1.26
+        "score": 1.25
       }
     ]
   },
@@ -2865,23 +2865,23 @@
     "teammates": [
       {
         "heroid": 125,
-        "score": 4.53
+        "score": 4.69
       },
       {
         "heroid": 110,
-        "score": 2.72
+        "score": 2.46
       },
       {
         "heroid": 88,
-        "score": 1.99
+        "score": 1.91
       },
       {
         "heroid": 128,
-        "score": 1.88
+        "score": 1.87
       },
       {
-        "heroid": 3,
-        "score": 1.71
+        "heroid": 87,
+        "score": 1.72
       }
     ]
   },
@@ -2891,23 +2891,23 @@
     "teammates": [
       {
         "heroid": 87,
-        "score": 7.58
+        "score": 7.73
       },
       {
         "heroid": 112,
-        "score": 6.24
+        "score": 6.19
       },
       {
         "heroid": 73,
-        "score": 4.19
+        "score": 4.45
       },
       {
-        "heroid": 125,
-        "score": 3.11
+        "heroid": 117,
+        "score": 3.03
       },
       {
         "heroid": 101,
-        "score": 3.07
+        "score": 3.0
       }
     ]
   },
@@ -2917,23 +2917,23 @@
     "teammates": [
       {
         "heroid": 19,
-        "score": 1.86
+        "score": 1.93
       },
       {
         "heroid": 20,
-        "score": 1.63
-      },
-      {
-        "heroid": 34,
-        "score": 1.62
+        "score": 1.73
       },
       {
         "heroid": 11,
-        "score": 1.6
+        "score": 1.67
       },
       {
-        "heroid": 44,
-        "score": 1.43
+        "heroid": 34,
+        "score": 1.52
+      },
+      {
+        "heroid": 78,
+        "score": 1.42
       }
     ]
   },
@@ -2943,23 +2943,23 @@
     "teammates": [
       {
         "heroid": 59,
-        "score": 3.6
-      },
-      {
-        "heroid": 92,
-        "score": 3.59
+        "score": 3.63
       },
       {
         "heroid": 41,
-        "score": 3.58
+        "score": 3.63
       },
       {
         "heroid": 9,
-        "score": 3.55
+        "score": 3.58
       },
       {
-        "heroid": 117,
-        "score": 3.11
+        "heroid": 92,
+        "score": 3.47
+      },
+      {
+        "heroid": 62,
+        "score": 3.15
       }
     ]
   },
@@ -2969,23 +2969,23 @@
     "teammates": [
       {
         "heroid": 27,
-        "score": 2.35
+        "score": 2.36
       },
       {
         "heroid": 55,
-        "score": 2.22
+        "score": 2.25
       },
       {
         "heroid": 60,
-        "score": 1.65
+        "score": 1.73
       },
       {
         "heroid": 32,
-        "score": 1.49
+        "score": 1.51
       },
       {
         "heroid": 74,
-        "score": 1.48
+        "score": 1.41
       }
     ]
   },
@@ -2995,23 +2995,23 @@
     "teammates": [
       {
         "heroid": 97,
-        "score": 1.83
+        "score": 1.9
       },
       {
         "heroid": 6,
-        "score": 1.64
-      },
-      {
-        "heroid": 98,
-        "score": 1.63
+        "score": 1.68
       },
       {
         "heroid": 32,
-        "score": 1.62
+        "score": 1.67
       },
       {
-        "heroid": 131,
-        "score": 1.58
+        "heroid": 98,
+        "score": 1.55
+      },
+      {
+        "heroid": 123,
+        "score": 1.54
       }
     ]
   },
@@ -3021,23 +3021,23 @@
     "teammates": [
       {
         "heroid": 124,
-        "score": 1.71
+        "score": 1.86
       },
       {
         "heroid": 97,
-        "score": 1.36
+        "score": 1.32
       },
       {
         "heroid": 74,
-        "score": 1.28
+        "score": 1.29
       },
       {
-        "heroid": 118,
-        "score": 1.19
+        "heroid": 65,
+        "score": 1.09
       },
       {
         "heroid": 129,
-        "score": 1.06
+        "score": 1.07
       }
     ]
   },
@@ -3047,23 +3047,23 @@
     "teammates": [
       {
         "heroid": 120,
-        "score": 2.08
+        "score": 2.12
       },
       {
         "heroid": 22,
-        "score": 1.82
+        "score": 1.83
       },
       {
         "heroid": 131,
-        "score": 1.63
+        "score": 1.64
       },
       {
         "heroid": 80,
-        "score": 1.51
+        "score": 1.39
       },
       {
-        "heroid": 97,
-        "score": 1.37
+        "heroid": 110,
+        "score": 1.24
       }
     ]
   },
@@ -3073,23 +3073,23 @@
     "teammates": [
       {
         "heroid": 112,
-        "score": 7.51
+        "score": 7.38
       },
       {
         "heroid": 34,
-        "score": 4.93
+        "score": 4.94
       },
       {
         "heroid": 14,
-        "score": 3.49
+        "score": 3.29
       },
       {
         "heroid": 55,
-        "score": 3.08
+        "score": 3.04
       },
       {
         "heroid": 128,
-        "score": 2.84
+        "score": 2.75
       }
     ]
   },
@@ -3099,23 +3099,23 @@
     "teammates": [
       {
         "heroid": 34,
-        "score": 2.22
+        "score": 2.28
       },
       {
         "heroid": 112,
-        "score": 2.2
+        "score": 2.11
       },
       {
         "heroid": 55,
-        "score": 1.51
+        "score": 1.48
       },
       {
         "heroid": 14,
-        "score": 1.32
+        "score": 1.31
       },
       {
         "heroid": 27,
-        "score": 1.27
+        "score": 1.26
       }
     ]
   },
@@ -3125,23 +3125,23 @@
     "teammates": [
       {
         "heroid": 134,
-        "score": 4.41
+        "score": 3.52
       },
       {
         "heroid": 72,
-        "score": 2.73
+        "score": 2.45
       },
       {
         "heroid": 27,
-        "score": 2.0
+        "score": 1.76
       },
       {
         "heroid": 89,
-        "score": 1.51
+        "score": 1.7
       },
       {
-        "heroid": 11,
-        "score": 1.23
+        "heroid": 114,
+        "score": 1.4
       }
     ]
   },
@@ -3151,23 +3151,23 @@
     "teammates": [
       {
         "heroid": 128,
-        "score": 4.51
-      },
-      {
-        "heroid": 76,
-        "score": 3.09
+        "score": 4.42
       },
       {
         "heroid": 55,
-        "score": 2.97
+        "score": 3.15
       },
       {
-        "heroid": 112,
-        "score": 2.86
+        "heroid": 76,
+        "score": 3.04
       },
       {
         "heroid": 3,
-        "score": 2.69
+        "score": 2.7
+      },
+      {
+        "heroid": 36,
+        "score": 2.63
       }
     ]
   },
@@ -3177,23 +3177,23 @@
     "teammates": [
       {
         "heroid": 48,
-        "score": 9.13
+        "score": 9.22
       },
       {
         "heroid": 132,
-        "score": 4.07
+        "score": 4.0
       },
       {
         "heroid": 34,
-        "score": 3.86
+        "score": 3.88
       },
       {
         "heroid": 112,
-        "score": 3.78
+        "score": 3.77
       },
       {
         "heroid": 19,
-        "score": 3.1
+        "score": 3.17
       }
     ]
   },
@@ -3203,23 +3203,23 @@
     "teammates": [
       {
         "heroid": 104,
-        "score": 2.03
+        "score": 2.0
       },
       {
         "heroid": 39,
-        "score": 1.66
+        "score": 1.6
       },
       {
         "heroid": 93,
-        "score": 1.56
-      },
-      {
-        "heroid": 70,
-        "score": 1.28
+        "score": 1.55
       },
       {
         "heroid": 32,
-        "score": 1.25
+        "score": 1.28
+      },
+      {
+        "heroid": 70,
+        "score": 1.27
       }
     ]
   },
@@ -3229,23 +3229,23 @@
     "teammates": [
       {
         "heroid": 125,
-        "score": 11.53
+        "score": 10.95
       },
       {
         "heroid": 110,
-        "score": 8.75
+        "score": 8.29
       },
       {
         "heroid": 22,
-        "score": 3.81
+        "score": 3.79
       },
       {
         "heroid": 128,
-        "score": 3.68
+        "score": 3.76
       },
       {
         "heroid": 79,
-        "score": 3.07
+        "score": 3.0
       }
     ]
   },
@@ -3254,24 +3254,24 @@
     "counters": [],
     "teammates": [
       {
-        "heroid": 10,
-        "score": 2.09
+        "heroid": 39,
+        "score": 2.03
       },
       {
-        "heroid": 39,
-        "score": 2.04
+        "heroid": 10,
+        "score": 2.02
       },
       {
         "heroid": 2,
-        "score": 1.65
+        "score": 1.73
       },
       {
         "heroid": 35,
-        "score": 1.55
+        "score": 1.57
       },
       {
-        "heroid": 32,
-        "score": 1.47
+        "heroid": 41,
+        "score": 1.49
       }
     ]
   },
@@ -3281,23 +3281,23 @@
     "teammates": [
       {
         "heroid": 134,
-        "score": 4.51
+        "score": 3.59
       },
       {
         "heroid": 127,
-        "score": 1.86
-      },
-      {
-        "heroid": 11,
         "score": 1.84
       },
       {
-        "heroid": 27,
-        "score": 1.54
+        "heroid": 11,
+        "score": 1.75
       },
       {
         "heroid": 112,
-        "score": 1.53
+        "score": 1.55
+      },
+      {
+        "heroid": 102,
+        "score": 1.37
       }
     ]
   },
@@ -3307,23 +3307,23 @@
     "teammates": [
       {
         "heroid": 73,
-        "score": 2.94
+        "score": 3.06
       },
       {
         "heroid": 83,
-        "score": 1.49
+        "score": 1.52
       },
       {
         "heroid": 69,
-        "score": 1.42
+        "score": 1.47
       },
       {
         "heroid": 4,
-        "score": 1.09
+        "score": 1.04
       },
       {
-        "heroid": 62,
-        "score": 0.85
+        "heroid": 9,
+        "score": 0.78
       }
     ]
   },
@@ -3333,11 +3333,11 @@
     "teammates": [
       {
         "heroid": 125,
-        "score": 12.0
+        "score": 11.88
       },
       {
         "heroid": 33,
-        "score": 2.11
+        "score": 2.02
       },
       {
         "heroid": 79,
@@ -3345,11 +3345,11 @@
       },
       {
         "heroid": 42,
-        "score": 1.79
+        "score": 1.81
       },
       {
         "heroid": 46,
-        "score": 1.52
+        "score": 1.62
       }
     ]
   },
@@ -3359,19 +3359,19 @@
     "teammates": [
       {
         "heroid": 6,
-        "score": 1.96
+        "score": 1.99
       },
       {
         "heroid": 112,
-        "score": 1.43
-      },
-      {
-        "heroid": 124,
-        "score": 1.41
+        "score": 1.4
       },
       {
         "heroid": 97,
-        "score": 1.22
+        "score": 1.38
+      },
+      {
+        "heroid": 131,
+        "score": 1.3
       },
       {
         "heroid": 62,
@@ -3385,23 +3385,23 @@
     "teammates": [
       {
         "heroid": 90,
-        "score": 2.13
+        "score": 2.06
       },
       {
         "heroid": 3,
-        "score": 1.84
+        "score": 1.86
       },
       {
         "heroid": 28,
-        "score": 1.73
+        "score": 1.7
       },
       {
         "heroid": 85,
-        "score": 1.65
+        "score": 1.58
       },
       {
         "heroid": 116,
-        "score": 1.63
+        "score": 1.55
       }
     ]
   },
@@ -3410,24 +3410,24 @@
     "counters": [],
     "teammates": [
       {
-        "heroid": 125,
+        "heroid": 42,
         "score": 1.74
       },
       {
-        "heroid": 42,
-        "score": 1.69
+        "heroid": 125,
+        "score": 1.21
       },
       {
         "heroid": 73,
-        "score": 1.15
+        "score": 1.08
       },
       {
         "heroid": 56,
-        "score": 1.05
+        "score": 1.02
       },
       {
         "heroid": 132,
-        "score": 1.03
+        "score": 1.02
       }
     ]
   },
@@ -3437,23 +3437,23 @@
     "teammates": [
       {
         "heroid": 55,
-        "score": 2.35
-      },
-      {
-        "heroid": 64,
-        "score": 1.57
+        "score": 2.3
       },
       {
         "heroid": 35,
-        "score": 1.55
+        "score": 1.62
       },
       {
         "heroid": 85,
+        "score": 1.59
+      },
+      {
+        "heroid": 64,
         "score": 1.54
       },
       {
-        "heroid": 57,
-        "score": 1.42
+        "heroid": 40,
+        "score": 1.47
       }
     ]
   },
@@ -3463,15 +3463,11 @@
     "teammates": [
       {
         "heroid": 50,
-        "score": 2.63
+        "score": 2.61
       },
       {
         "heroid": 86,
-        "score": 2.51
-      },
-      {
-        "heroid": 110,
-        "score": 2.22
+        "score": 2.49
       },
       {
         "heroid": 101,
@@ -3480,6 +3476,10 @@
       {
         "heroid": 129,
         "score": 2.17
+      },
+      {
+        "heroid": 110,
+        "score": 2.1
       }
     ]
   }
