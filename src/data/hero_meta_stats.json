@@ -56,34 +56,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 54.99,
-          "pick_rate": 0.25,
-          "ban_rate": 8.92
+          "win_rate": 55.0,
+          "pick_rate": 0.22,
+          "ban_rate": 8.13
         },
         "9": {
-          "win_rate": 65.22,
-          "pick_rate": 2.84,
-          "ban_rate": 26.09
+          "win_rate": 57.3,
+          "pick_rate": 0.82,
+          "ban_rate": 17.6
         },
         "8": {
-          "win_rate": 50.65,
-          "pick_rate": 0.66,
-          "ban_rate": 30.32
+          "win_rate": 50.14,
+          "pick_rate": 0.47,
+          "ban_rate": 24.8
         },
         "7": {
-          "win_rate": 51.1,
-          "pick_rate": 0.52,
-          "ban_rate": 34.1
+          "win_rate": 50.46,
+          "pick_rate": 0.45,
+          "ban_rate": 28.19
         },
         "6": {
-          "win_rate": 53.88,
-          "pick_rate": 0.42,
-          "ban_rate": 20.71
+          "win_rate": 54.88,
+          "pick_rate": 0.34,
+          "ban_rate": 15.34
         },
         "5": {
-          "win_rate": 56.07,
-          "pick_rate": 0.18,
-          "ban_rate": 4.19
+          "win_rate": 55.56,
+          "pick_rate": 0.14,
+          "ban_rate": 2.89
         }
       },
       "7d": {
@@ -209,34 +209,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 51.57,
+          "win_rate": 51.82,
           "pick_rate": 0.49,
-          "ban_rate": 0.35
+          "ban_rate": 0.34
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
+          "win_rate": 25.0,
+          "pick_rate": 0.02,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 36.59,
-          "pick_rate": 0.1,
-          "ban_rate": 0.04
+          "win_rate": 51.59,
+          "pick_rate": 0.23,
+          "ban_rate": 0.03
         },
         "7": {
-          "win_rate": 50.96,
-          "pick_rate": 0.26,
+          "win_rate": 51.74,
+          "pick_rate": 0.29,
           "ban_rate": 0.03
         },
         "6": {
-          "win_rate": 51.56,
-          "pick_rate": 0.35,
-          "ban_rate": 0.09
+          "win_rate": 51.71,
+          "pick_rate": 0.37,
+          "ban_rate": 0.11
         },
         "5": {
-          "win_rate": 51.58,
-          "pick_rate": 0.55,
-          "ban_rate": 0.45
+          "win_rate": 51.86,
+          "pick_rate": 0.58,
+          "ban_rate": 0.49
         }
       },
       "7d": {
@@ -362,34 +362,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 51.98,
-          "pick_rate": 0.6,
-          "ban_rate": 19.1
+          "win_rate": 51.9,
+          "pick_rate": 0.59,
+          "ban_rate": 19.67
         },
         "9": {
-          "win_rate": 33.33,
-          "pick_rate": 0.74,
-          "ban_rate": 2.17
+          "win_rate": 57.29,
+          "pick_rate": 0.88,
+          "ban_rate": 2.22
         },
         "8": {
-          "win_rate": 57.38,
-          "pick_rate": 0.74,
-          "ban_rate": 3.64
+          "win_rate": 51.39,
+          "pick_rate": 0.6,
+          "ban_rate": 4.41
         },
         "7": {
-          "win_rate": 49.21,
-          "pick_rate": 0.61,
-          "ban_rate": 5.5
+          "win_rate": 49.22,
+          "pick_rate": 0.59,
+          "ban_rate": 7.76
         },
         "6": {
-          "win_rate": 49.42,
+          "win_rate": 49.83,
           "pick_rate": 0.63,
-          "ban_rate": 17.65
+          "ban_rate": 19.81
         },
         "5": {
-          "win_rate": 53.06,
-          "pick_rate": 0.59,
-          "ban_rate": 19.74
+          "win_rate": 53.48,
+          "pick_rate": 0.57,
+          "ban_rate": 19.89
         }
       },
       "7d": {
@@ -515,34 +515,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 59.41,
+          "win_rate": 59.28,
           "pick_rate": 0.32,
-          "ban_rate": 32.23
+          "ban_rate": 34.6
         },
         "9": {
-          "win_rate": 50.0,
-          "pick_rate": 0.49,
-          "ban_rate": 89.13
+          "win_rate": 44.64,
+          "pick_rate": 0.75,
+          "ban_rate": 83.57
         },
         "8": {
-          "win_rate": 64.49,
-          "pick_rate": 0.53,
-          "ban_rate": 87.49
+          "win_rate": 52.97,
+          "pick_rate": 0.41,
+          "ban_rate": 84.41
         },
         "7": {
-          "win_rate": 56.28,
-          "pick_rate": 0.4,
-          "ban_rate": 87.63
+          "win_rate": 57.02,
+          "pick_rate": 0.37,
+          "ban_rate": 87.67
         },
         "6": {
-          "win_rate": 59.54,
-          "pick_rate": 0.44,
-          "ban_rate": 66.44
+          "win_rate": 59.82,
+          "pick_rate": 0.43,
+          "ban_rate": 61.88
         },
         "5": {
-          "win_rate": 59.35,
-          "pick_rate": 0.27,
-          "ban_rate": 18.6
+          "win_rate": 58.76,
+          "pick_rate": 0.24,
+          "ban_rate": 15.3
         }
       },
       "7d": {
@@ -669,9 +669,9 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 55.11,
+          "win_rate": 55.73,
           "pick_rate": 0.07,
-          "ban_rate": 0.13
+          "ban_rate": 0.14
         },
         "9": {
           "win_rate": 0.0,
@@ -679,24 +679,24 @@
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 70.0,
-          "pick_rate": 0.01,
-          "ban_rate": 0.24
+          "win_rate": 62.04,
+          "pick_rate": 0.05,
+          "ban_rate": 0.17
         },
         "7": {
-          "win_rate": 50.73,
-          "pick_rate": 0.06,
+          "win_rate": 54.35,
+          "pick_rate": 0.07,
           "ban_rate": 0.17
         },
         "6": {
-          "win_rate": 54.68,
+          "win_rate": 54.84,
           "pick_rate": 0.07,
           "ban_rate": 0.12
         },
         "5": {
-          "win_rate": 55.32,
-          "pick_rate": 0.06,
-          "ban_rate": 0.14
+          "win_rate": 56.39,
+          "pick_rate": 0.07,
+          "ban_rate": 0.15
         }
       },
       "7d": {
@@ -822,34 +822,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 51.08,
+          "win_rate": 51.27,
           "pick_rate": 2.32,
-          "ban_rate": 2.6
+          "ban_rate": 2.61
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "win_rate": 68.75,
+          "pick_rate": 0.07,
+          "ban_rate": 0.13
         },
         "8": {
-          "win_rate": 48.31,
-          "pick_rate": 0.11,
-          "ban_rate": 0.0
+          "win_rate": 44.02,
+          "pick_rate": 0.3,
+          "ban_rate": 0.15
         },
         "7": {
-          "win_rate": 42.4,
-          "pick_rate": 0.31,
-          "ban_rate": 0.17
+          "win_rate": 43.64,
+          "pick_rate": 0.39,
+          "ban_rate": 0.23
         },
         "6": {
-          "win_rate": 47.17,
-          "pick_rate": 1.19,
-          "ban_rate": 0.95
+          "win_rate": 48.26,
+          "pick_rate": 1.42,
+          "ban_rate": 1.21
         },
         "5": {
-          "win_rate": 51.74,
-          "pick_rate": 2.78,
-          "ban_rate": 3.26
+          "win_rate": 52.24,
+          "pick_rate": 2.96,
+          "ban_rate": 3.59
         }
       },
       "7d": {
@@ -975,34 +975,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 57.22,
+          "win_rate": 56.55,
           "pick_rate": 0.2,
-          "ban_rate": 3.48
+          "ban_rate": 3.8
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "win_rate": 45.45,
+          "pick_rate": 0.15,
+          "ban_rate": 15.25
         },
         "8": {
-          "win_rate": 38.48,
-          "pick_rate": 0.41,
-          "ban_rate": 23.08
+          "win_rate": 53.29,
+          "pick_rate": 0.44,
+          "ban_rate": 45.72
         },
         "7": {
-          "win_rate": 53.79,
-          "pick_rate": 0.59,
-          "ban_rate": 39.01
+          "win_rate": 57.24,
+          "pick_rate": 0.62,
+          "ban_rate": 39.48
         },
         "6": {
-          "win_rate": 60.75,
-          "pick_rate": 0.33,
-          "ban_rate": 7.95
+          "win_rate": 59.17,
+          "pick_rate": 0.27,
+          "ban_rate": 6.1
         },
         "5": {
-          "win_rate": 54.04,
-          "pick_rate": 0.14,
-          "ban_rate": 1.55
+          "win_rate": 53.01,
+          "pick_rate": 0.13,
+          "ban_rate": 1.38
         }
       },
       "7d": {
@@ -1128,34 +1128,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 51.82,
-          "pick_rate": 1.7,
-          "ban_rate": 37.2
+          "win_rate": 51.92,
+          "pick_rate": 1.67,
+          "ban_rate": 38.81
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "win_rate": 62.5,
+          "pick_rate": 0.11,
+          "ban_rate": 2.35
         },
         "8": {
-          "win_rate": 25.0,
-          "pick_rate": 0.16,
-          "ban_rate": 9.92
+          "win_rate": 36.05,
+          "pick_rate": 0.57,
+          "ban_rate": 16.77
         },
         "7": {
-          "win_rate": 44.12,
-          "pick_rate": 0.57,
-          "ban_rate": 19.33
+          "win_rate": 43.75,
+          "pick_rate": 0.72,
+          "ban_rate": 27.46
         },
         "6": {
-          "win_rate": 47.88,
-          "pick_rate": 1.31,
-          "ban_rate": 43.58
+          "win_rate": 48.89,
+          "pick_rate": 1.39,
+          "ban_rate": 45.37
         },
         "5": {
-          "win_rate": 52.93,
-          "pick_rate": 1.85,
-          "ban_rate": 34.81
+          "win_rate": 53.48,
+          "pick_rate": 1.88,
+          "ban_rate": 34.8
         }
       },
       "7d": {
@@ -1282,34 +1282,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 50.71,
-          "pick_rate": 0.58,
-          "ban_rate": 8.09
+          "win_rate": 50.7,
+          "pick_rate": 0.59,
+          "ban_rate": 8.78
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "win_rate": 48.89,
+          "pick_rate": 0.2,
+          "ban_rate": 6.52
         },
         "8": {
-          "win_rate": 29.13,
-          "pick_rate": 0.38,
-          "ban_rate": 14.9
+          "win_rate": 39.12,
+          "pick_rate": 0.65,
+          "ban_rate": 17.86
         },
         "7": {
-          "win_rate": 45.12,
-          "pick_rate": 0.73,
-          "ban_rate": 21.15
+          "win_rate": 47.19,
+          "pick_rate": 0.88,
+          "ban_rate": 24.42
         },
         "6": {
-          "win_rate": 50.19,
-          "pick_rate": 0.87,
-          "ban_rate": 16.49
+          "win_rate": 50.78,
+          "pick_rate": 0.83,
+          "ban_rate": 15.47
         },
         "5": {
-          "win_rate": 51.14,
-          "pick_rate": 0.47,
-          "ban_rate": 4.75
+          "win_rate": 50.81,
+          "pick_rate": 0.42,
+          "ban_rate": 4.0
         }
       },
       "7d": {
@@ -1435,34 +1435,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 56.81,
-          "pick_rate": 0.44,
-          "ban_rate": 2.43
+          "win_rate": 56.4,
+          "pick_rate": 0.46,
+          "ban_rate": 2.71
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.37,
-          "ban_rate": 0.0
+          "win_rate": 54.02,
+          "pick_rate": 0.77,
+          "ban_rate": 6.26
         },
         "8": {
-          "win_rate": 51.11,
-          "pick_rate": 1.23,
-          "ban_rate": 6.68
+          "win_rate": 53.92,
+          "pick_rate": 1.3,
+          "ban_rate": 16.18
         },
         "7": {
-          "win_rate": 54.15,
-          "pick_rate": 1.24,
-          "ban_rate": 12.21
+          "win_rate": 55.25,
+          "pick_rate": 1.21,
+          "ban_rate": 12.12
         },
         "6": {
-          "win_rate": 56.82,
-          "pick_rate": 0.79,
-          "ban_rate": 5.45
+          "win_rate": 57.03,
+          "pick_rate": 0.72,
+          "ban_rate": 4.84
         },
         "5": {
-          "win_rate": 56.87,
-          "pick_rate": 0.3,
-          "ban_rate": 1.2
+          "win_rate": 55.46,
+          "pick_rate": 0.28,
+          "ban_rate": 1.07
         }
       },
       "7d": {
@@ -1588,34 +1588,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 56.99,
-          "pick_rate": 1.04,
-          "ban_rate": 10.95
+          "win_rate": 56.73,
+          "pick_rate": 1.03,
+          "ban_rate": 11.72
         },
         "9": {
-          "win_rate": 100.0,
-          "pick_rate": 1.23,
-          "ban_rate": 15.22
+          "win_rate": 46.88,
+          "pick_rate": 0.71,
+          "ban_rate": 19.43
         },
         "8": {
-          "win_rate": 37.73,
-          "pick_rate": 1.34,
-          "ban_rate": 30.36
+          "win_rate": 49.79,
+          "pick_rate": 1.76,
+          "ban_rate": 43.26
         },
         "7": {
-          "win_rate": 50.21,
-          "pick_rate": 2.06,
-          "ban_rate": 37.68
+          "win_rate": 53.33,
+          "pick_rate": 2.03,
+          "ban_rate": 40.88
         },
         "6": {
-          "win_rate": 57.5,
-          "pick_rate": 1.54,
-          "ban_rate": 17.46
+          "win_rate": 57.12,
+          "pick_rate": 1.38,
+          "ban_rate": 16.13
         },
         "5": {
-          "win_rate": 56.72,
-          "pick_rate": 0.83,
-          "ban_rate": 8.28
+          "win_rate": 56.53,
+          "pick_rate": 0.78,
+          "ban_rate": 8.07
         }
       },
       "7d": {
@@ -1741,34 +1741,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 50.61,
-          "pick_rate": 0.2,
-          "ban_rate": 0.4
+          "win_rate": 50.67,
+          "pick_rate": 0.21,
+          "ban_rate": 0.39
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
+          "win_rate": 41.67,
+          "pick_rate": 0.05,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 51.72,
-          "pick_rate": 0.25,
-          "ban_rate": 0.0
+          "win_rate": 42.96,
+          "pick_rate": 0.27,
+          "ban_rate": 0.09
         },
         "7": {
-          "win_rate": 45.4,
-          "pick_rate": 0.31,
-          "ban_rate": 0.1
+          "win_rate": 48.41,
+          "pick_rate": 0.36,
+          "ban_rate": 0.13
         },
         "6": {
-          "win_rate": 50.78,
-          "pick_rate": 0.27,
-          "ban_rate": 0.18
+          "win_rate": 50.76,
+          "pick_rate": 0.26,
+          "ban_rate": 0.2
         },
         "5": {
-          "win_rate": 50.56,
+          "win_rate": 50.72,
           "pick_rate": 0.17,
-          "ban_rate": 0.49
+          "ban_rate": 0.52
         }
       },
       "7d": {
@@ -1894,34 +1894,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 53.37,
-          "pick_rate": 1.17,
-          "ban_rate": 3.88
+          "win_rate": 53.41,
+          "pick_rate": 1.18,
+          "ban_rate": 4.13
         },
         "9": {
-          "win_rate": 36.36,
-          "pick_rate": 2.71,
-          "ban_rate": 8.7
+          "win_rate": 51.95,
+          "pick_rate": 1.03,
+          "ban_rate": 11.6
         },
         "8": {
-          "win_rate": 54.57,
-          "pick_rate": 0.88,
-          "ban_rate": 11.98
+          "win_rate": 48.56,
+          "pick_rate": 0.96,
+          "ban_rate": 5.95
         },
         "7": {
-          "win_rate": 50.6,
-          "pick_rate": 1.02,
-          "ban_rate": 6.05
+          "win_rate": 51.32,
+          "pick_rate": 1.05,
+          "ban_rate": 5.97
         },
         "6": {
-          "win_rate": 52.73,
-          "pick_rate": 1.14,
-          "ban_rate": 4.5
+          "win_rate": 53.03,
+          "pick_rate": 1.16,
+          "ban_rate": 4.68
         },
         "5": {
-          "win_rate": 53.62,
-          "pick_rate": 1.19,
-          "ban_rate": 3.63
+          "win_rate": 53.71,
+          "pick_rate": 1.2,
+          "ban_rate": 3.73
         }
       },
       "7d": {
@@ -2047,9 +2047,9 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 51.62,
-          "pick_rate": 0.85,
-          "ban_rate": 1.31
+          "win_rate": 51.84,
+          "pick_rate": 0.84,
+          "ban_rate": 1.29
         },
         "9": {
           "win_rate": 0.0,
@@ -2057,24 +2057,24 @@
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 36.36,
-          "pick_rate": 0.01,
-          "ban_rate": 0.08
+          "win_rate": 40.81,
+          "pick_rate": 0.07,
+          "ban_rate": 0.05
         },
         "7": {
-          "win_rate": 42.62,
-          "pick_rate": 0.12,
-          "ban_rate": 0.08
+          "win_rate": 45.97,
+          "pick_rate": 0.19,
+          "ban_rate": 0.12
         },
         "6": {
-          "win_rate": 49.16,
-          "pick_rate": 0.49,
-          "ban_rate": 0.51
+          "win_rate": 49.98,
+          "pick_rate": 0.57,
+          "ban_rate": 0.63
         },
         "5": {
-          "win_rate": 52.11,
-          "pick_rate": 0.99,
-          "ban_rate": 1.62
+          "win_rate": 52.54,
+          "pick_rate": 1.04,
+          "ban_rate": 1.75
         }
       },
       "7d": {
@@ -2200,34 +2200,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 52.77,
-          "pick_rate": 0.39,
-          "ban_rate": 0.45
+          "win_rate": 53.09,
+          "pick_rate": 0.38,
+          "ban_rate": 0.42
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
+          "win_rate": 68.42,
+          "pick_rate": 0.08,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 56.64,
-          "pick_rate": 0.14,
-          "ban_rate": 0.0
+          "win_rate": 58.27,
+          "pick_rate": 0.28,
+          "ban_rate": 0.12
         },
         "7": {
-          "win_rate": 55.12,
-          "pick_rate": 0.23,
+          "win_rate": 53.05,
+          "pick_rate": 0.24,
           "ban_rate": 0.17
         },
         "6": {
-          "win_rate": 51.29,
-          "pick_rate": 0.31,
-          "ban_rate": 0.38
+          "win_rate": 51.99,
+          "pick_rate": 0.32,
+          "ban_rate": 0.37
         },
         "5": {
-          "win_rate": 53.18,
-          "pick_rate": 0.43,
-          "ban_rate": 0.48
+          "win_rate": 53.63,
+          "pick_rate": 0.42,
+          "ban_rate": 0.46
         }
       },
       "7d": {
@@ -2354,33 +2354,33 @@
       "1d": {
         "101": {
           "win_rate": 52.13,
-          "pick_rate": 1.76,
-          "ban_rate": 39.59
+          "pick_rate": 1.74,
+          "ban_rate": 41.51
         },
         "9": {
-          "win_rate": 17.39,
-          "pick_rate": 2.84,
-          "ban_rate": 10.87
+          "win_rate": 35.88,
+          "pick_rate": 2.5,
+          "ban_rate": 15.25
         },
         "8": {
-          "win_rate": 40.14,
-          "pick_rate": 2.4,
-          "ban_rate": 28.22
+          "win_rate": 41.88,
+          "pick_rate": 1.7,
+          "ban_rate": 30.64
         },
         "7": {
-          "win_rate": 47.32,
-          "pick_rate": 1.69,
-          "ban_rate": 34.49
+          "win_rate": 48.13,
+          "pick_rate": 1.61,
+          "ban_rate": 39.94
         },
         "6": {
-          "win_rate": 49.08,
-          "pick_rate": 1.62,
-          "ban_rate": 45.1
+          "win_rate": 49.8,
+          "pick_rate": 1.63,
+          "ban_rate": 47.39
         },
         "5": {
-          "win_rate": 53.22,
+          "win_rate": 53.62,
           "pick_rate": 1.81,
-          "ban_rate": 37.48
+          "ban_rate": 37.7
         }
       },
       "7d": {
@@ -2506,7 +2506,7 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 51.41,
+          "win_rate": 50.91,
           "pick_rate": 0.11,
           "ban_rate": 0.1
         },
@@ -2516,24 +2516,24 @@
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 52.38,
-          "pick_rate": 0.03,
-          "ban_rate": 0.08
+          "win_rate": 44.64,
+          "pick_rate": 0.06,
+          "ban_rate": 0.02
         },
         "7": {
-          "win_rate": 50.48,
-          "pick_rate": 0.09,
-          "ban_rate": 0.04
+          "win_rate": 46.73,
+          "pick_rate": 0.11,
+          "ban_rate": 0.05
         },
         "6": {
-          "win_rate": 49.94,
+          "win_rate": 49.92,
           "pick_rate": 0.12,
-          "ban_rate": 0.07
+          "ban_rate": 0.08
         },
         "5": {
-          "win_rate": 52.1,
+          "win_rate": 51.84,
           "pick_rate": 0.1,
-          "ban_rate": 0.1
+          "ban_rate": 0.11
         }
       },
       "7d": {
@@ -2660,34 +2660,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 55.58,
-          "pick_rate": 0.83,
-          "ban_rate": 5.27
+          "win_rate": 55.59,
+          "pick_rate": 0.85,
+          "ban_rate": 5.65
         },
         "9": {
-          "win_rate": 70.0,
-          "pick_rate": 1.23,
-          "ban_rate": 21.74
+          "win_rate": 57.14,
+          "pick_rate": 1.24,
+          "ban_rate": 25.55
         },
         "8": {
-          "win_rate": 41.28,
-          "pick_rate": 1.47,
-          "ban_rate": 23.64
+          "win_rate": 51.73,
+          "pick_rate": 1.72,
+          "ban_rate": 26.46
         },
         "7": {
-          "win_rate": 52.51,
-          "pick_rate": 1.81,
-          "ban_rate": 22.73
+          "win_rate": 53.87,
+          "pick_rate": 1.66,
+          "ban_rate": 19.46
         },
         "6": {
-          "win_rate": 55.08,
-          "pick_rate": 1.2,
-          "ban_rate": 8.19
+          "win_rate": 55.27,
+          "pick_rate": 1.13,
+          "ban_rate": 7.56
         },
         "5": {
-          "win_rate": 55.98,
-          "pick_rate": 0.68,
-          "ban_rate": 4.04
+          "win_rate": 56.09,
+          "pick_rate": 0.64,
+          "ban_rate": 4.03
         }
       },
       "7d": {
@@ -2814,34 +2814,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 49.19,
+          "win_rate": 49.34,
           "pick_rate": 0.57,
-          "ban_rate": 10.22
+          "ban_rate": 10.04
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "win_rate": 71.43,
+          "pick_rate": 0.03,
+          "ban_rate": 0.13
         },
         "8": {
-          "win_rate": 57.89,
-          "pick_rate": 0.02,
-          "ban_rate": 0.24
+          "win_rate": 45.35,
+          "pick_rate": 0.05,
+          "ban_rate": 0.13
         },
         "7": {
-          "win_rate": 40.36,
-          "pick_rate": 0.07,
-          "ban_rate": 0.26
+          "win_rate": 41.76,
+          "pick_rate": 0.11,
+          "ban_rate": 0.39
         },
         "6": {
-          "win_rate": 44.49,
-          "pick_rate": 0.32,
-          "ban_rate": 2.95
+          "win_rate": 45.62,
+          "pick_rate": 0.37,
+          "ban_rate": 3.88
         },
         "5": {
-          "win_rate": 50.06,
-          "pick_rate": 0.67,
-          "ban_rate": 13.1
+          "win_rate": 50.66,
+          "pick_rate": 0.7,
+          "ban_rate": 14.35
         }
       },
       "7d": {
@@ -2969,33 +2969,33 @@
       "1d": {
         "101": {
           "win_rate": 51.49,
-          "pick_rate": 0.35,
-          "ban_rate": 0.19
+          "pick_rate": 0.36,
+          "ban_rate": 0.2
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
+          "win_rate": 43.48,
+          "pick_rate": 0.1,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 41.51,
-          "pick_rate": 0.13,
-          "ban_rate": 0.08
+          "win_rate": 50.46,
+          "pick_rate": 0.18,
+          "ban_rate": 0.03
         },
         "7": {
-          "win_rate": 45.45,
-          "pick_rate": 0.25,
-          "ban_rate": 0.06
+          "win_rate": 46.67,
+          "pick_rate": 0.28,
+          "ban_rate": 0.05
         },
         "6": {
-          "win_rate": 50.1,
-          "pick_rate": 0.36,
-          "ban_rate": 0.13
+          "win_rate": 50.49,
+          "pick_rate": 0.38,
+          "ban_rate": 0.14
         },
         "5": {
-          "win_rate": 52.08,
-          "pick_rate": 0.35,
-          "ban_rate": 0.22
+          "win_rate": 52.26,
+          "pick_rate": 0.36,
+          "ban_rate": 0.24
         }
       },
       "7d": {
@@ -3121,34 +3121,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 56.94,
-          "pick_rate": 0.67,
-          "ban_rate": 1.85
+          "win_rate": 57.05,
+          "pick_rate": 0.65,
+          "ban_rate": 1.97
         },
         "9": {
-          "win_rate": 50.0,
-          "pick_rate": 0.49,
-          "ban_rate": 56.52
+          "win_rate": 47.78,
+          "pick_rate": 0.4,
+          "ban_rate": 34.55
         },
         "8": {
-          "win_rate": 60.91,
-          "pick_rate": 0.52,
-          "ban_rate": 15.34
+          "win_rate": 55.63,
+          "pick_rate": 0.83,
+          "ban_rate": 7.71
         },
         "7": {
-          "win_rate": 55.06,
-          "pick_rate": 0.73,
-          "ban_rate": 5.26
+          "win_rate": 55.44,
+          "pick_rate": 0.79,
+          "ban_rate": 4.96
         },
         "6": {
-          "win_rate": 56.86,
-          "pick_rate": 0.7,
-          "ban_rate": 2.43
+          "win_rate": 57.25,
+          "pick_rate": 0.68,
+          "ban_rate": 2.37
         },
         "5": {
-          "win_rate": 56.99,
-          "pick_rate": 0.65,
-          "ban_rate": 1.6
+          "win_rate": 56.96,
+          "pick_rate": 0.63,
+          "ban_rate": 1.63
         }
       },
       "7d": {
@@ -3274,34 +3274,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 51.43,
-          "pick_rate": 0.63,
-          "ban_rate": 37.13
+          "win_rate": 51.56,
+          "pick_rate": 0.62,
+          "ban_rate": 38.21
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.37,
-          "ban_rate": 8.7
+          "win_rate": 32.0,
+          "pick_rate": 0.11,
+          "ban_rate": 13.56
         },
         "8": {
-          "win_rate": 47.06,
-          "pick_rate": 0.44,
-          "ban_rate": 24.66
+          "win_rate": 46.97,
+          "pick_rate": 0.71,
+          "ban_rate": 37.93
         },
         "7": {
-          "win_rate": 50.55,
-          "pick_rate": 0.81,
-          "ban_rate": 31.21
+          "win_rate": 51.21,
+          "pick_rate": 0.74,
+          "ban_rate": 32.61
         },
         "6": {
-          "win_rate": 51.07,
-          "pick_rate": 0.58,
-          "ban_rate": 27.67
+          "win_rate": 50.8,
+          "pick_rate": 0.56,
+          "ban_rate": 30.6
         },
         "5": {
-          "win_rate": 51.56,
-          "pick_rate": 0.64,
-          "ban_rate": 40.84
+          "win_rate": 52.01,
+          "pick_rate": 0.65,
+          "ban_rate": 43.36
         }
       },
       "7d": {
@@ -3428,34 +3428,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 52.73,
-          "pick_rate": 0.5,
-          "ban_rate": 0.43
+          "win_rate": 52.57,
+          "pick_rate": 0.49,
+          "ban_rate": 0.42
         },
         "9": {
-          "win_rate": 100.0,
-          "pick_rate": 0.12,
-          "ban_rate": 0.0
+          "win_rate": 68.69,
+          "pick_rate": 0.95,
+          "ban_rate": 1.04
         },
         "8": {
-          "win_rate": 52.41,
-          "pick_rate": 0.82,
-          "ban_rate": 0.69
+          "win_rate": 51.69,
+          "pick_rate": 0.83,
+          "ban_rate": 0.73
         },
         "7": {
-          "win_rate": 52.81,
-          "pick_rate": 0.84,
-          "ban_rate": 1.03
+          "win_rate": 51.34,
+          "pick_rate": 0.73,
+          "ban_rate": 0.67
         },
         "6": {
-          "win_rate": 51.68,
-          "pick_rate": 0.65,
+          "win_rate": 51.82,
+          "pick_rate": 0.61,
           "ban_rate": 0.46
         },
         "5": {
-          "win_rate": 53.34,
-          "pick_rate": 0.44,
-          "ban_rate": 0.41
+          "win_rate": 53.38,
+          "pick_rate": 0.41,
+          "ban_rate": 0.4
         }
       },
       "7d": {
@@ -3581,34 +3581,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 53.44,
-          "pick_rate": 0.59,
-          "ban_rate": 2.42
+          "win_rate": 53.59,
+          "pick_rate": 0.61,
+          "ban_rate": 2.62
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "win_rate": 42.86,
+          "pick_rate": 0.09,
+          "ban_rate": 0.26
         },
         "8": {
-          "win_rate": 23.01,
-          "pick_rate": 0.14,
-          "ban_rate": 0.61
+          "win_rate": 43.52,
+          "pick_rate": 0.33,
+          "ban_rate": 1.17
         },
         "7": {
-          "win_rate": 44.86,
-          "pick_rate": 0.41,
-          "ban_rate": 1.36
+          "win_rate": 49.27,
+          "pick_rate": 0.5,
+          "ban_rate": 1.91
         },
         "6": {
-          "win_rate": 52.17,
-          "pick_rate": 0.61,
-          "ban_rate": 2.85
+          "win_rate": 52.85,
+          "pick_rate": 0.63,
+          "ban_rate": 3.11
         },
         "5": {
-          "win_rate": 53.99,
-          "pick_rate": 0.59,
-          "ban_rate": 2.25
+          "win_rate": 54.21,
+          "pick_rate": 0.6,
+          "ban_rate": 2.32
         }
       },
       "7d": {
@@ -3734,34 +3734,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 48.15,
-          "pick_rate": 2.06,
-          "ban_rate": 2.26
+          "win_rate": 48.19,
+          "pick_rate": 2.05,
+          "ban_rate": 2.25
         },
         "9": {
-          "win_rate": 100.0,
-          "pick_rate": 0.12,
+          "win_rate": 50.0,
+          "pick_rate": 0.06,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 24.53,
-          "pick_rate": 0.13,
-          "ban_rate": 0.24
+          "win_rate": 45.0,
+          "pick_rate": 0.44,
+          "ban_rate": 0.19
         },
         "7": {
-          "win_rate": 46.28,
-          "pick_rate": 0.5,
-          "ban_rate": 0.25
+          "win_rate": 47.59,
+          "pick_rate": 0.54,
+          "ban_rate": 0.27
         },
         "6": {
-          "win_rate": 47.76,
-          "pick_rate": 1.11,
-          "ban_rate": 0.9
+          "win_rate": 48.08,
+          "pick_rate": 1.26,
+          "ban_rate": 1.11
         },
         "5": {
           "win_rate": 48.22,
-          "pick_rate": 2.44,
-          "ban_rate": 2.8
+          "pick_rate": 2.62,
+          "ban_rate": 3.05
         }
       },
       "7d": {
@@ -3887,34 +3887,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 51.79,
-          "pick_rate": 0.32,
-          "ban_rate": 0.39
+          "win_rate": 51.68,
+          "pick_rate": 0.33,
+          "ban_rate": 0.41
         },
         "9": {
-          "win_rate": 28.12,
-          "pick_rate": 3.95,
-          "ban_rate": 10.87
+          "win_rate": 60.99,
+          "pick_rate": 3.23,
+          "ban_rate": 6.39
         },
         "8": {
-          "win_rate": 70.21,
-          "pick_rate": 1.32,
-          "ban_rate": 2.43
+          "win_rate": 57.42,
+          "pick_rate": 0.63,
+          "ban_rate": 1.45
         },
         "7": {
-          "win_rate": 54.7,
-          "pick_rate": 0.55,
-          "ban_rate": 1.13
+          "win_rate": 51.62,
+          "pick_rate": 0.46,
+          "ban_rate": 0.5
         },
         "6": {
-          "win_rate": 50.91,
-          "pick_rate": 0.36,
-          "ban_rate": 0.32
+          "win_rate": 50.98,
+          "pick_rate": 0.37,
+          "ban_rate": 0.34
         },
         "5": {
-          "win_rate": 52.16,
-          "pick_rate": 0.3,
-          "ban_rate": 0.41
+          "win_rate": 52.21,
+          "pick_rate": 0.31,
+          "ban_rate": 0.46
         }
       },
       "7d": {
@@ -4040,34 +4040,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 51.84,
+          "win_rate": 51.88,
           "pick_rate": 0.29,
           "ban_rate": 0.27
         },
         "9": {
-          "win_rate": 0.0,
+          "win_rate": 100.0,
           "pick_rate": 0.0,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 20.0,
-          "pick_rate": 0.02,
-          "ban_rate": 0.0
-        },
-        "7": {
-          "win_rate": 51.58,
+          "win_rate": 52.96,
           "pick_rate": 0.1,
           "ban_rate": 0.03
         },
+        "7": {
+          "win_rate": 48.08,
+          "pick_rate": 0.12,
+          "ban_rate": 0.04
+        },
         "6": {
-          "win_rate": 50.23,
-          "pick_rate": 0.2,
-          "ban_rate": 0.09
+          "win_rate": 50.79,
+          "pick_rate": 0.21,
+          "ban_rate": 0.11
         },
         "5": {
-          "win_rate": 52.22,
-          "pick_rate": 0.33,
-          "ban_rate": 0.34
+          "win_rate": 52.36,
+          "pick_rate": 0.35,
+          "ban_rate": 0.37
         }
       },
       "7d": {
@@ -4193,34 +4193,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 49.74,
-          "pick_rate": 1.03,
-          "ban_rate": 10.1
+          "win_rate": 49.59,
+          "pick_rate": 1.0,
+          "ban_rate": 10.34
         },
         "9": {
-          "win_rate": 33.33,
-          "pick_rate": 0.74,
-          "ban_rate": 78.26
+          "win_rate": 55.13,
+          "pick_rate": 1.86,
+          "ban_rate": 74.19
         },
         "8": {
-          "win_rate": 66.74,
-          "pick_rate": 2.19,
-          "ban_rate": 61.26
+          "win_rate": 61.44,
+          "pick_rate": 1.79,
+          "ban_rate": 57.13
         },
         "7": {
-          "win_rate": 57.27,
-          "pick_rate": 1.84,
-          "ban_rate": 52.77
+          "win_rate": 56.07,
+          "pick_rate": 1.63,
+          "ban_rate": 47.91
         },
         "6": {
-          "win_rate": 53.56,
-          "pick_rate": 1.21,
-          "ban_rate": 18.46
+          "win_rate": 52.19,
+          "pick_rate": 1.08,
+          "ban_rate": 15.01
         },
         "5": {
-          "win_rate": 47.77,
-          "pick_rate": 0.95,
-          "ban_rate": 6.61
+          "win_rate": 47.28,
+          "pick_rate": 0.93,
+          "ban_rate": 6.29
         }
       },
       "7d": {
@@ -4348,31 +4348,31 @@
         "101": {
           "win_rate": 53.93,
           "pick_rate": 0.6,
-          "ban_rate": 0.95
+          "ban_rate": 0.92
         },
         "9": {
-          "win_rate": 67.57,
-          "pick_rate": 4.56,
-          "ban_rate": 0.0
+          "win_rate": 59.96,
+          "pick_rate": 2.3,
+          "ban_rate": 2.48
         },
         "8": {
-          "win_rate": 62.99,
-          "pick_rate": 1.19,
-          "ban_rate": 0.93
+          "win_rate": 54.58,
+          "pick_rate": 0.83,
+          "ban_rate": 0.91
         },
         "7": {
           "win_rate": 55.65,
-          "pick_rate": 0.76,
-          "ban_rate": 1.11
-        },
-        "6": {
-          "win_rate": 54.49,
-          "pick_rate": 0.61,
+          "pick_rate": 0.67,
           "ban_rate": 0.83
         },
-        "5": {
-          "win_rate": 53.69,
+        "6": {
+          "win_rate": 54.47,
           "pick_rate": 0.6,
+          "ban_rate": 0.81
+        },
+        "5": {
+          "win_rate": 53.52,
+          "pick_rate": 0.59,
           "ban_rate": 1.0
         }
       },
@@ -4499,34 +4499,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 52.67,
-          "pick_rate": 0.4,
+          "win_rate": 52.78,
+          "pick_rate": 0.41,
           "ban_rate": 0.2
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.12,
-          "ban_rate": 0.0
+          "win_rate": 50.0,
+          "pick_rate": 0.04,
+          "ban_rate": 0.13
         },
         "8": {
-          "win_rate": 37.8,
-          "pick_rate": 0.1,
-          "ban_rate": 0.0
+          "win_rate": 45.29,
+          "pick_rate": 0.22,
+          "ban_rate": 0.05
         },
         "7": {
-          "win_rate": 48.12,
-          "pick_rate": 0.29,
-          "ban_rate": 0.03
+          "win_rate": 49.68,
+          "pick_rate": 0.38,
+          "ban_rate": 0.04
         },
         "6": {
-          "win_rate": 52.26,
-          "pick_rate": 0.44,
-          "ban_rate": 0.1
+          "win_rate": 52.81,
+          "pick_rate": 0.45,
+          "ban_rate": 0.11
         },
         "5": {
-          "win_rate": 52.88,
-          "pick_rate": 0.39,
-          "ban_rate": 0.24
+          "win_rate": 52.84,
+          "pick_rate": 0.38,
+          "ban_rate": 0.27
         }
       },
       "7d": {
@@ -4652,34 +4652,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 51.59,
-          "pick_rate": 1.39,
+          "win_rate": 51.36,
+          "pick_rate": 1.4,
           "ban_rate": 2.34
         },
         "9": {
-          "win_rate": 50.0,
-          "pick_rate": 0.25,
-          "ban_rate": 0.0
+          "win_rate": 34.62,
+          "pick_rate": 0.12,
+          "ban_rate": 0.13
         },
         "8": {
-          "win_rate": 26.5,
-          "pick_rate": 0.56,
-          "ban_rate": 0.28
+          "win_rate": 37.48,
+          "pick_rate": 0.8,
+          "ban_rate": 0.3
         },
         "7": {
-          "win_rate": 40.09,
-          "pick_rate": 0.98,
-          "ban_rate": 0.41
+          "win_rate": 44.32,
+          "pick_rate": 1.22,
+          "ban_rate": 0.57
         },
         "6": {
-          "win_rate": 49.31,
-          "pick_rate": 1.59,
-          "ban_rate": 1.59
+          "win_rate": 49.76,
+          "pick_rate": 1.62,
+          "ban_rate": 1.83
         },
         "5": {
-          "win_rate": 52.72,
-          "pick_rate": 1.31,
-          "ban_rate": 2.65
+          "win_rate": 52.88,
+          "pick_rate": 1.27,
+          "ban_rate": 2.72
         }
       },
       "7d": {
@@ -4805,32 +4805,32 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 55.09,
-          "pick_rate": 0.61,
-          "ban_rate": 3.8
+          "win_rate": 55.28,
+          "pick_rate": 0.62,
+          "ban_rate": 3.89
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.12,
-          "ban_rate": 0.0
+          "win_rate": 54.02,
+          "pick_rate": 0.39,
+          "ban_rate": 6.26
         },
         "8": {
-          "win_rate": 56.19,
-          "pick_rate": 0.87,
-          "ban_rate": 6.8
+          "win_rate": 53.26,
+          "pick_rate": 1.34,
+          "ban_rate": 7.77
         },
         "7": {
-          "win_rate": 51.28,
-          "pick_rate": 1.18,
-          "ban_rate": 6.04
+          "win_rate": 52.4,
+          "pick_rate": 1.07,
+          "ban_rate": 5.71
         },
         "6": {
-          "win_rate": 53.25,
-          "pick_rate": 0.63,
-          "ban_rate": 3.92
+          "win_rate": 54.09,
+          "pick_rate": 0.62,
+          "ban_rate": 4.05
         },
         "5": {
-          "win_rate": 55.88,
+          "win_rate": 56.22,
           "pick_rate": 0.6,
           "ban_rate": 3.74
         }
@@ -4959,34 +4959,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 50.48,
-          "pick_rate": 0.93,
-          "ban_rate": 4.19
+          "win_rate": 50.54,
+          "pick_rate": 0.97,
+          "ban_rate": 4.31
         },
         "9": {
-          "win_rate": 57.14,
-          "pick_rate": 2.59,
-          "ban_rate": 4.35
+          "win_rate": 59.59,
+          "pick_rate": 1.71,
+          "ban_rate": 2.61
         },
         "8": {
-          "win_rate": 54.57,
-          "pick_rate": 1.18,
-          "ban_rate": 3.85
+          "win_rate": 48.46,
+          "pick_rate": 1.12,
+          "ban_rate": 2.64
         },
         "7": {
-          "win_rate": 48.6,
-          "pick_rate": 1.06,
-          "ban_rate": 5.45
+          "win_rate": 50.86,
+          "pick_rate": 1.16,
+          "ban_rate": 3.95
         },
         "6": {
-          "win_rate": 50.73,
-          "pick_rate": 1.07,
-          "ban_rate": 4.19
+          "win_rate": 51.03,
+          "pick_rate": 1.1,
+          "ban_rate": 4.47
         },
         "5": {
-          "win_rate": 50.38,
-          "pick_rate": 0.88,
-          "ban_rate": 4.19
+          "win_rate": 50.12,
+          "pick_rate": 0.87,
+          "ban_rate": 4.21
         }
       },
       "7d": {
@@ -5112,32 +5112,32 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 52.96,
+          "win_rate": 52.54,
           "pick_rate": 0.04,
           "ban_rate": 0.03
         },
         "9": {
-          "win_rate": 50.0,
-          "pick_rate": 0.49,
+          "win_rate": 54.31,
+          "pick_rate": 0.52,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 60.13,
-          "pick_rate": 0.2,
-          "ban_rate": 0.08
+          "win_rate": 54.21,
+          "pick_rate": 0.21,
+          "ban_rate": 0.01
         },
         "7": {
-          "win_rate": 56.2,
-          "pick_rate": 0.19,
-          "ban_rate": 0.04
+          "win_rate": 51.95,
+          "pick_rate": 0.16,
+          "ban_rate": 0.02
         },
         "6": {
-          "win_rate": 53.99,
-          "pick_rate": 0.08,
+          "win_rate": 52.94,
+          "pick_rate": 0.07,
           "ban_rate": 0.02
         },
         "5": {
-          "win_rate": 51.75,
+          "win_rate": 51.94,
           "pick_rate": 0.03,
           "ban_rate": 0.04
         }
@@ -5266,9 +5266,9 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 52.77,
+          "win_rate": 52.84,
           "pick_rate": 0.35,
-          "ban_rate": 0.27
+          "ban_rate": 0.26
         },
         "9": {
           "win_rate": 0.0,
@@ -5276,24 +5276,24 @@
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 45.95,
-          "pick_rate": 0.05,
-          "ban_rate": 0.04
+          "win_rate": 46.26,
+          "pick_rate": 0.15,
+          "ban_rate": 0.03
         },
         "7": {
-          "win_rate": 49.36,
-          "pick_rate": 0.21,
-          "ban_rate": 0.11
+          "win_rate": 50.86,
+          "pick_rate": 0.27,
+          "ban_rate": 0.08
         },
         "6": {
-          "win_rate": 52.73,
+          "win_rate": 53.13,
           "pick_rate": 0.37,
           "ban_rate": 0.14
         },
         "5": {
-          "win_rate": 52.8,
-          "pick_rate": 0.35,
-          "ban_rate": 0.32
+          "win_rate": 52.69,
+          "pick_rate": 0.34,
+          "ban_rate": 0.34
         }
       },
       "7d": {
@@ -5419,34 +5419,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 51.38,
+          "win_rate": 51.15,
           "pick_rate": 0.63,
-          "ban_rate": 2.99
+          "ban_rate": 3.07
         },
         "9": {
-          "win_rate": 84.21,
-          "pick_rate": 2.34,
-          "ban_rate": 41.3
+          "win_rate": 59.21,
+          "pick_rate": 2.8,
+          "ban_rate": 26.99
         },
         "8": {
-          "win_rate": 63.33,
-          "pick_rate": 1.78,
-          "ban_rate": 20.12
+          "win_rate": 58.44,
+          "pick_rate": 1.05,
+          "ban_rate": 11.15
         },
         "7": {
-          "win_rate": 51.74,
-          "pick_rate": 0.99,
-          "ban_rate": 9.84
+          "win_rate": 50.8,
+          "pick_rate": 0.88,
+          "ban_rate": 6.33
         },
         "6": {
-          "win_rate": 48.76,
+          "win_rate": 49.07,
           "pick_rate": 0.77,
-          "ban_rate": 3.59
+          "ban_rate": 3.56
         },
         "5": {
-          "win_rate": 52.74,
-          "pick_rate": 0.57,
-          "ban_rate": 2.72
+          "win_rate": 53.07,
+          "pick_rate": 0.54,
+          "ban_rate": 2.65
         }
       },
       "7d": {
@@ -5573,34 +5573,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 53.53,
+          "win_rate": 53.37,
           "pick_rate": 1.29,
-          "ban_rate": 12.96
+          "ban_rate": 14.54
         },
         "9": {
-          "win_rate": 53.33,
-          "pick_rate": 1.85,
-          "ban_rate": 39.13
+          "win_rate": 34.51,
+          "pick_rate": 2.39,
+          "ban_rate": 30.77
         },
         "8": {
-          "win_rate": 40.88,
-          "pick_rate": 2.18,
-          "ban_rate": 42.87
+          "win_rate": 46.97,
+          "pick_rate": 1.77,
+          "ban_rate": 41.15
         },
         "7": {
-          "win_rate": 49.77,
+          "win_rate": 49.67,
           "pick_rate": 1.78,
-          "ban_rate": 41.85
+          "ban_rate": 43.24
         },
         "6": {
-          "win_rate": 51.55,
-          "pick_rate": 1.72,
-          "ban_rate": 26.72
+          "win_rate": 52.16,
+          "pick_rate": 1.67,
+          "ban_rate": 25.68
         },
         "5": {
-          "win_rate": 54.75,
-          "pick_rate": 1.12,
-          "ban_rate": 7.44
+          "win_rate": 54.85,
+          "pick_rate": 1.03,
+          "ban_rate": 6.49
         }
       },
       "7d": {
@@ -5726,34 +5726,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 51.67,
-          "pick_rate": 0.64,
-          "ban_rate": 0.33
+          "win_rate": 51.46,
+          "pick_rate": 0.63,
+          "ban_rate": 0.32
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "win_rate": 50.0,
+          "pick_rate": 0.01,
+          "ban_rate": 0.13
         },
         "8": {
-          "win_rate": 24.14,
-          "pick_rate": 0.04,
-          "ban_rate": 0.0
+          "win_rate": 35.74,
+          "pick_rate": 0.16,
+          "ban_rate": 0.09
         },
         "7": {
-          "win_rate": 46.37,
-          "pick_rate": 0.22,
+          "win_rate": 46.04,
+          "pick_rate": 0.28,
           "ban_rate": 0.06
         },
         "6": {
-          "win_rate": 49.98,
-          "pick_rate": 0.53,
-          "ban_rate": 0.18
+          "win_rate": 50.46,
+          "pick_rate": 0.55,
+          "ban_rate": 0.2
         },
         "5": {
-          "win_rate": 52.19,
-          "pick_rate": 0.68,
-          "ban_rate": 0.38
+          "win_rate": 52.05,
+          "pick_rate": 0.69,
+          "ban_rate": 0.4
         }
       },
       "7d": {
@@ -5880,34 +5880,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 52.3,
-          "pick_rate": 0.49,
-          "ban_rate": 1.3
+          "win_rate": 52.06,
+          "pick_rate": 0.5,
+          "ban_rate": 1.36
         },
         "9": {
-          "win_rate": 100.0,
-          "pick_rate": 3.7,
-          "ban_rate": 2.17
+          "win_rate": 64.13,
+          "pick_rate": 1.4,
+          "ban_rate": 3.91
         },
         "8": {
-          "win_rate": 53.0,
-          "pick_rate": 1.11,
-          "ban_rate": 2.71
+          "win_rate": 52.27,
+          "pick_rate": 1.16,
+          "ban_rate": 3.96
         },
         "7": {
-          "win_rate": 52.2,
-          "pick_rate": 1.19,
-          "ban_rate": 3.5
+          "win_rate": 53.01,
+          "pick_rate": 1.14,
+          "ban_rate": 3.28
         },
         "6": {
-          "win_rate": 53.87,
-          "pick_rate": 0.7,
-          "ban_rate": 1.49
+          "win_rate": 53.17,
+          "pick_rate": 0.65,
+          "ban_rate": 1.41
         },
         "5": {
-          "win_rate": 51.25,
-          "pick_rate": 0.4,
-          "ban_rate": 1.21
+          "win_rate": 50.77,
+          "pick_rate": 0.39,
+          "ban_rate": 1.27
         }
       },
       "7d": {
@@ -6034,34 +6034,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 51.68,
+          "win_rate": 51.45,
           "pick_rate": 0.73,
-          "ban_rate": 1.3
+          "ban_rate": 1.32
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.12,
-          "ban_rate": 0.0
+          "win_rate": 45.83,
+          "pick_rate": 0.85,
+          "ban_rate": 1.43
         },
         "8": {
-          "win_rate": 46.81,
-          "pick_rate": 0.99,
-          "ban_rate": 1.17
+          "win_rate": 53.35,
+          "pick_rate": 1.23,
+          "ban_rate": 1.81
         },
         "7": {
-          "win_rate": 53.38,
-          "pick_rate": 1.18,
-          "ban_rate": 1.46
+          "win_rate": 52.68,
+          "pick_rate": 1.04,
+          "ban_rate": 1.24
         },
         "6": {
-          "win_rate": 52.15,
-          "pick_rate": 0.88,
-          "ban_rate": 1.05
+          "win_rate": 51.83,
+          "pick_rate": 0.85,
+          "ban_rate": 1.12
         },
         "5": {
-          "win_rate": 51.43,
-          "pick_rate": 0.67,
-          "ban_rate": 1.4
+          "win_rate": 51.07,
+          "pick_rate": 0.65,
+          "ban_rate": 1.46
         }
       },
       "7d": {
@@ -6188,34 +6188,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 51.74,
+          "win_rate": 51.69,
           "pick_rate": 1.52,
-          "ban_rate": 2.66
+          "ban_rate": 2.86
         },
         "9": {
-          "win_rate": 22.22,
-          "pick_rate": 1.11,
-          "ban_rate": 0.0
+          "win_rate": 48.25,
+          "pick_rate": 2.66,
+          "ban_rate": 2.09
         },
         "8": {
-          "win_rate": 48.63,
-          "pick_rate": 2.8,
-          "ban_rate": 1.74
+          "win_rate": 49.83,
+          "pick_rate": 2.36,
+          "ban_rate": 3.27
         },
         "7": {
-          "win_rate": 49.93,
-          "pick_rate": 2.42,
-          "ban_rate": 2.98
+          "win_rate": 50.54,
+          "pick_rate": 2.33,
+          "ban_rate": 3.55
         },
         "6": {
-          "win_rate": 51.22,
-          "pick_rate": 2.05,
-          "ban_rate": 3.63
+          "win_rate": 51.37,
+          "pick_rate": 1.94,
+          "ban_rate": 3.83
         },
         "5": {
-          "win_rate": 52.07,
-          "pick_rate": 1.3,
-          "ban_rate": 2.29
+          "win_rate": 52.08,
+          "pick_rate": 1.21,
+          "ban_rate": 2.21
         }
       },
       "7d": {
@@ -6342,34 +6342,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 53.93,
+          "win_rate": 54.03,
           "pick_rate": 0.27,
           "ban_rate": 0.18
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
+          "win_rate": 52.94,
+          "pick_rate": 0.15,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 54.21,
-          "pick_rate": 0.13,
-          "ban_rate": 0.24
+          "win_rate": 47.42,
+          "pick_rate": 0.15,
+          "ban_rate": 0.12
         },
         "7": {
-          "win_rate": 48.42,
-          "pick_rate": 0.21,
-          "ban_rate": 0.15
+          "win_rate": 52.94,
+          "pick_rate": 0.25,
+          "ban_rate": 0.18
         },
         "6": {
-          "win_rate": 52.9,
+          "win_rate": 53.25,
           "pick_rate": 0.29,
-          "ban_rate": 0.24
+          "ban_rate": 0.22
         },
         "5": {
-          "win_rate": 54.4,
-          "pick_rate": 0.26,
-          "ban_rate": 0.16
+          "win_rate": 54.66,
+          "pick_rate": 0.25,
+          "ban_rate": 0.15
         }
       },
       "7d": {
@@ -6495,34 +6495,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 47.95,
-          "pick_rate": 0.72,
-          "ban_rate": 2.01
+          "win_rate": 48.16,
+          "pick_rate": 0.7,
+          "ban_rate": 2.0
         },
         "9": {
           "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "pick_rate": 0.04,
+          "ban_rate": 0.26
         },
         "8": {
-          "win_rate": 35.36,
-          "pick_rate": 0.22,
-          "ban_rate": 0.53
+          "win_rate": 55.3,
+          "pick_rate": 0.52,
+          "ban_rate": 0.61
         },
         "7": {
-          "win_rate": 51.36,
-          "pick_rate": 0.53,
-          "ban_rate": 0.76
+          "win_rate": 51.22,
+          "pick_rate": 0.48,
+          "ban_rate": 0.56
         },
         "6": {
-          "win_rate": 47.93,
-          "pick_rate": 0.51,
-          "ban_rate": 0.79
+          "win_rate": 47.84,
+          "pick_rate": 0.54,
+          "ban_rate": 0.96
         },
         "5": {
-          "win_rate": 47.95,
-          "pick_rate": 0.8,
-          "ban_rate": 2.48
+          "win_rate": 48.25,
+          "pick_rate": 0.82,
+          "ban_rate": 2.72
         }
       },
       "7d": {
@@ -6648,32 +6648,32 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 46.75,
+          "win_rate": 46.12,
           "pick_rate": 0.04,
           "ban_rate": 0.08
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
+          "win_rate": 44.44,
+          "pick_rate": 0.08,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 68.97,
-          "pick_rate": 0.11,
-          "ban_rate": 0.16
+          "win_rate": 48.5,
+          "pick_rate": 0.1,
+          "ban_rate": 0.05
         },
         "7": {
-          "win_rate": 46.68,
-          "pick_rate": 0.13,
-          "ban_rate": 0.16
+          "win_rate": 48.6,
+          "pick_rate": 0.11,
+          "ban_rate": 0.11
         },
         "6": {
-          "win_rate": 49.78,
+          "win_rate": 47.34,
           "pick_rate": 0.05,
           "ban_rate": 0.08
         },
         "5": {
-          "win_rate": 45.11,
+          "win_rate": 45.0,
           "pick_rate": 0.04,
           "ban_rate": 0.08
         }
@@ -6801,34 +6801,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 51.12,
-          "pick_rate": 0.33,
-          "ban_rate": 1.14
+          "win_rate": 50.88,
+          "pick_rate": 0.34,
+          "ban_rate": 1.13
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.37,
-          "ban_rate": 0.0
+          "win_rate": 41.14,
+          "pick_rate": 0.78,
+          "ban_rate": 7.3
         },
         "8": {
-          "win_rate": 47.16,
-          "pick_rate": 0.83,
-          "ban_rate": 4.29
+          "win_rate": 51.57,
+          "pick_rate": 0.56,
+          "ban_rate": 2.15
         },
         "7": {
-          "win_rate": 48.61,
-          "pick_rate": 0.59,
-          "ban_rate": 2.02
+          "win_rate": 50.48,
+          "pick_rate": 0.52,
+          "ban_rate": 1.31
         },
         "6": {
-          "win_rate": 51.1,
-          "pick_rate": 0.42,
-          "ban_rate": 0.97
+          "win_rate": 50.65,
+          "pick_rate": 0.4,
+          "ban_rate": 0.93
         },
         "5": {
-          "win_rate": 51.16,
-          "pick_rate": 0.3,
-          "ban_rate": 1.2
+          "win_rate": 51.11,
+          "pick_rate": 0.29,
+          "ban_rate": 1.25
         }
       },
       "7d": {
@@ -6954,34 +6954,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 53.25,
+          "win_rate": 53.35,
           "pick_rate": 0.35,
-          "ban_rate": 1.95
+          "ban_rate": 1.97
         },
         "9": {
-          "win_rate": 31.25,
-          "pick_rate": 3.95,
-          "ban_rate": 0.0
+          "win_rate": 47.2,
+          "pick_rate": 2.22,
+          "ban_rate": 3.26
         },
         "8": {
-          "win_rate": 58.07,
-          "pick_rate": 1.39,
-          "ban_rate": 7.98
+          "win_rate": 52.38,
+          "pick_rate": 0.94,
+          "ban_rate": 6.01
         },
         "7": {
-          "win_rate": 54.86,
-          "pick_rate": 0.92,
-          "ban_rate": 7.85
+          "win_rate": 54.28,
+          "pick_rate": 0.76,
+          "ban_rate": 5.29
         },
         "6": {
-          "win_rate": 53.64,
-          "pick_rate": 0.48,
-          "ban_rate": 2.98
+          "win_rate": 54.03,
+          "pick_rate": 0.45,
+          "ban_rate": 2.71
         },
         "5": {
-          "win_rate": 52.97,
-          "pick_rate": 0.29,
-          "ban_rate": 1.51
+          "win_rate": 52.58,
+          "pick_rate": 0.28,
+          "ban_rate": 1.39
         }
       },
       "7d": {
@@ -7107,34 +7107,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 48.43,
+          "win_rate": 48.57,
           "pick_rate": 0.51,
           "ban_rate": 0.18
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.12,
-          "ban_rate": 4.35
+          "win_rate": 66.67,
+          "pick_rate": 0.65,
+          "ban_rate": 2.35
         },
         "8": {
-          "win_rate": 51.28,
-          "pick_rate": 0.48,
-          "ban_rate": 0.97
+          "win_rate": 55.59,
+          "pick_rate": 0.62,
+          "ban_rate": 0.53
         },
         "7": {
-          "win_rate": 55.76,
-          "pick_rate": 0.54,
-          "ban_rate": 0.46
+          "win_rate": 53.52,
+          "pick_rate": 0.44,
+          "ban_rate": 0.16
         },
         "6": {
-          "win_rate": 49.81,
-          "pick_rate": 0.39,
-          "ban_rate": 0.07
+          "win_rate": 49.39,
+          "pick_rate": 0.4,
+          "ban_rate": 0.08
         },
         "5": {
-          "win_rate": 48.01,
-          "pick_rate": 0.55,
-          "ban_rate": 0.22
+          "win_rate": 48.09,
+          "pick_rate": 0.58,
+          "ban_rate": 0.24
         }
       },
       "7d": {
@@ -7260,33 +7260,33 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 51.74,
+          "win_rate": 51.11,
           "pick_rate": 0.16,
-          "ban_rate": 0.22
+          "ban_rate": 0.23
         },
         "9": {
-          "win_rate": 33.33,
-          "pick_rate": 0.74,
-          "ban_rate": 10.87
+          "win_rate": 45.34,
+          "pick_rate": 1.81,
+          "ban_rate": 20.21
         },
         "8": {
-          "win_rate": 50.77,
-          "pick_rate": 1.69,
-          "ban_rate": 14.05
+          "win_rate": 57.27,
+          "pick_rate": 1.11,
+          "ban_rate": 3.33
         },
         "7": {
-          "win_rate": 54.09,
-          "pick_rate": 1.05,
-          "ban_rate": 2.91
+          "win_rate": 52.38,
+          "pick_rate": 0.79,
+          "ban_rate": 1.58
         },
         "6": {
-          "win_rate": 52.39,
-          "pick_rate": 0.3,
-          "ban_rate": 0.32
+          "win_rate": 51.66,
+          "pick_rate": 0.24,
+          "ban_rate": 0.26
         },
         "5": {
-          "win_rate": 50.86,
-          "pick_rate": 0.1,
+          "win_rate": 49.64,
+          "pick_rate": 0.09,
           "ban_rate": 0.16
         }
       },
@@ -7413,34 +7413,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 49.08,
+          "win_rate": 49.43,
           "pick_rate": 0.31,
-          "ban_rate": 2.32
+          "ban_rate": 2.39
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "win_rate": 67.86,
+          "pick_rate": 0.12,
+          "ban_rate": 0.13
         },
         "8": {
-          "win_rate": 61.19,
-          "pick_rate": 0.08,
-          "ban_rate": 0.24
+          "win_rate": 43.09,
+          "pick_rate": 0.19,
+          "ban_rate": 0.29
         },
         "7": {
-          "win_rate": 44.14,
-          "pick_rate": 0.2,
-          "ban_rate": 0.47
+          "win_rate": 44.76,
+          "pick_rate": 0.25,
+          "ban_rate": 0.73
         },
         "6": {
-          "win_rate": 47.97,
-          "pick_rate": 0.3,
-          "ban_rate": 1.7
+          "win_rate": 48.79,
+          "pick_rate": 0.31,
+          "ban_rate": 2.01
         },
         "5": {
-          "win_rate": 49.51,
+          "win_rate": 49.94,
           "pick_rate": 0.32,
-          "ban_rate": 2.57
+          "ban_rate": 2.68
         }
       },
       "7d": {
@@ -7566,34 +7566,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 51.31,
-          "pick_rate": 0.44,
-          "ban_rate": 0.54
+          "win_rate": 51.03,
+          "pick_rate": 0.46,
+          "ban_rate": 0.55
         },
         "9": {
-          "win_rate": 100.0,
-          "pick_rate": 0.12,
-          "ban_rate": 0.0
+          "win_rate": 33.8,
+          "pick_rate": 0.32,
+          "ban_rate": 0.13
         },
         "8": {
-          "win_rate": 44.34,
-          "pick_rate": 0.52,
-          "ban_rate": 0.36
+          "win_rate": 48.8,
+          "pick_rate": 0.69,
+          "ban_rate": 0.29
         },
         "7": {
-          "win_rate": 47.56,
+          "win_rate": 48.83,
           "pick_rate": 0.72,
-          "ban_rate": 0.45
+          "ban_rate": 0.38
         },
         "6": {
-          "win_rate": 51.5,
-          "pick_rate": 0.6,
+          "win_rate": 51.17,
+          "pick_rate": 0.59,
           "ban_rate": 0.5
         },
         "5": {
-          "win_rate": 51.23,
-          "pick_rate": 0.38,
-          "ban_rate": 0.55
+          "win_rate": 51.0,
+          "pick_rate": 0.37,
+          "ban_rate": 0.58
         }
       },
       "7d": {
@@ -7719,9 +7719,9 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 48.66,
-          "pick_rate": 1.2,
-          "ban_rate": 0.62
+          "win_rate": 48.59,
+          "pick_rate": 1.19,
+          "ban_rate": 0.61
         },
         "9": {
           "win_rate": 0.0,
@@ -7729,24 +7729,24 @@
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 20.0,
-          "pick_rate": 0.06,
-          "ban_rate": 0.0
+          "win_rate": 38.13,
+          "pick_rate": 0.18,
+          "ban_rate": 0.03
         },
         "7": {
-          "win_rate": 38.69,
-          "pick_rate": 0.24,
-          "ban_rate": 0.05
+          "win_rate": 43.31,
+          "pick_rate": 0.32,
+          "ban_rate": 0.06
         },
         "6": {
-          "win_rate": 46.61,
-          "pick_rate": 0.74,
-          "ban_rate": 0.21
+          "win_rate": 47.1,
+          "pick_rate": 0.82,
+          "ban_rate": 0.26
         },
         "5": {
-          "win_rate": 49.09,
-          "pick_rate": 1.39,
-          "ban_rate": 0.78
+          "win_rate": 49.17,
+          "pick_rate": 1.47,
+          "ban_rate": 0.86
         }
       },
       "7d": {
@@ -7872,34 +7872,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 50.58,
-          "pick_rate": 0.62,
-          "ban_rate": 0.41
+          "win_rate": 50.62,
+          "pick_rate": 0.64,
+          "ban_rate": 0.43
         },
         "9": {
-          "win_rate": 64.29,
-          "pick_rate": 1.73,
-          "ban_rate": 0.0
+          "win_rate": 40.44,
+          "pick_rate": 2.42,
+          "ban_rate": 0.26
         },
         "8": {
-          "win_rate": 51.98,
-          "pick_rate": 1.81,
-          "ban_rate": 0.28
+          "win_rate": 52.67,
+          "pick_rate": 1.39,
+          "ban_rate": 0.43
         },
         "7": {
-          "win_rate": 50.02,
-          "pick_rate": 1.19,
-          "ban_rate": 0.38
+          "win_rate": 50.0,
+          "pick_rate": 1.04,
+          "ban_rate": 0.31
         },
         "6": {
-          "win_rate": 51.25,
-          "pick_rate": 0.77,
-          "ban_rate": 0.28
+          "win_rate": 51.34,
+          "pick_rate": 0.76,
+          "ban_rate": 0.31
         },
         "5": {
-          "win_rate": 50.23,
-          "pick_rate": 0.56,
-          "ban_rate": 0.47
+          "win_rate": 49.99,
+          "pick_rate": 0.55,
+          "ban_rate": 0.5
         }
       },
       "7d": {
@@ -8026,33 +8026,33 @@
       "1d": {
         "101": {
           "win_rate": 53.8,
-          "pick_rate": 1.24,
-          "ban_rate": 2.82
+          "pick_rate": 1.27,
+          "ban_rate": 3.24
         },
         "9": {
-          "win_rate": 100.0,
-          "pick_rate": 0.12,
-          "ban_rate": 0.0
+          "win_rate": 50.41,
+          "pick_rate": 0.54,
+          "ban_rate": 1.69
         },
         "8": {
-          "win_rate": 40.1,
-          "pick_rate": 1.2,
-          "ban_rate": 2.19
+          "win_rate": 47.56,
+          "pick_rate": 1.78,
+          "ban_rate": 5.3
         },
         "7": {
-          "win_rate": 50.2,
-          "pick_rate": 1.79,
-          "ban_rate": 3.88
+          "win_rate": 51.77,
+          "pick_rate": 2.01,
+          "ban_rate": 5.84
         },
         "6": {
-          "win_rate": 53.7,
-          "pick_rate": 1.74,
-          "ban_rate": 4.15
+          "win_rate": 53.8,
+          "pick_rate": 1.7,
+          "ban_rate": 4.5
         },
         "5": {
-          "win_rate": 53.89,
-          "pick_rate": 1.04,
-          "ban_rate": 2.3
+          "win_rate": 53.93,
+          "pick_rate": 0.97,
+          "ban_rate": 2.34
         }
       },
       "7d": {
@@ -8178,34 +8178,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 54.62,
+          "win_rate": 54.12,
           "pick_rate": 0.7,
-          "ban_rate": 0.59
+          "ban_rate": 0.6
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "win_rate": 64.29,
+          "pick_rate": 0.06,
+          "ban_rate": 0.26
         },
         "8": {
-          "win_rate": 32.98,
-          "pick_rate": 0.35,
-          "ban_rate": 0.53
+          "win_rate": 42.84,
+          "pick_rate": 0.74,
+          "ban_rate": 0.46
         },
         "7": {
-          "win_rate": 44.86,
-          "pick_rate": 0.88,
-          "ban_rate": 0.66
+          "win_rate": 48.4,
+          "pick_rate": 1.02,
+          "ban_rate": 0.77
         },
         "6": {
-          "win_rate": 53.24,
-          "pick_rate": 1.0,
-          "ban_rate": 0.88
+          "win_rate": 53.47,
+          "pick_rate": 0.92,
+          "ban_rate": 0.8
         },
         "5": {
-          "win_rate": 55.61,
-          "pick_rate": 0.59,
-          "ban_rate": 0.48
+          "win_rate": 55.13,
+          "pick_rate": 0.54,
+          "ban_rate": 0.46
         }
       },
       "7d": {
@@ -8331,34 +8331,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 51.02,
-          "pick_rate": 0.67,
-          "ban_rate": 0.69
+          "win_rate": 50.82,
+          "pick_rate": 0.68,
+          "ban_rate": 0.72
         },
         "9": {
-          "win_rate": 100.0,
-          "pick_rate": 0.12,
+          "win_rate": 46.9,
+          "pick_rate": 0.64,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 49.55,
-          "pick_rate": 0.82,
-          "ban_rate": 0.12
+          "win_rate": 48.58,
+          "pick_rate": 0.84,
+          "ban_rate": 0.3
         },
         "7": {
-          "win_rate": 49.83,
+          "win_rate": 49.05,
           "pick_rate": 0.86,
-          "ban_rate": 0.33
+          "ban_rate": 0.36
         },
         "6": {
-          "win_rate": 50.28,
-          "pick_rate": 0.87,
-          "ban_rate": 0.57
+          "win_rate": 50.7,
+          "pick_rate": 0.86,
+          "ban_rate": 0.67
         },
         "5": {
-          "win_rate": 51.46,
-          "pick_rate": 0.59,
-          "ban_rate": 0.73
+          "win_rate": 51.03,
+          "pick_rate": 0.56,
+          "ban_rate": 0.76
         }
       },
       "7d": {
@@ -8484,34 +8484,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 49.36,
+          "win_rate": 49.26,
           "pick_rate": 0.43,
           "ban_rate": 0.13
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
+          "win_rate": 50.0,
+          "pick_rate": 0.02,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 70.97,
-          "pick_rate": 0.15,
-          "ban_rate": 0.04
+          "win_rate": 46.87,
+          "pick_rate": 0.09,
+          "ban_rate": 0.0
         },
         "7": {
-          "win_rate": 46.82,
-          "pick_rate": 0.09,
+          "win_rate": 46.03,
+          "pick_rate": 0.12,
           "ban_rate": 0.01
         },
         "6": {
-          "win_rate": 47.6,
-          "pick_rate": 0.24,
-          "ban_rate": 0.04
+          "win_rate": 47.78,
+          "pick_rate": 0.27,
+          "ban_rate": 0.05
         },
         "5": {
-          "win_rate": 49.68,
-          "pick_rate": 0.51,
-          "ban_rate": 0.16
+          "win_rate": 49.78,
+          "pick_rate": 0.54,
+          "ban_rate": 0.18
         }
       },
       "7d": {
@@ -8638,34 +8638,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 48.53,
-          "pick_rate": 0.74,
-          "ban_rate": 1.4
+          "win_rate": 48.64,
+          "pick_rate": 0.75,
+          "ban_rate": 1.43
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "win_rate": 49.14,
+          "pick_rate": 0.52,
+          "ban_rate": 33.64
         },
         "8": {
-          "win_rate": 71.8,
-          "pick_rate": 0.38,
-          "ban_rate": 20.36
+          "win_rate": 61.41,
+          "pick_rate": 0.44,
+          "ban_rate": 5.62
         },
         "7": {
-          "win_rate": 55.8,
-          "pick_rate": 0.38,
-          "ban_rate": 3.65
+          "win_rate": 50.62,
+          "pick_rate": 0.31,
+          "ban_rate": 1.21
         },
         "6": {
-          "win_rate": 45.3,
-          "pick_rate": 0.47,
-          "ban_rate": 0.65
+          "win_rate": 45.9,
+          "pick_rate": 0.54,
+          "ban_rate": 0.75
         },
         "5": {
-          "win_rate": 49.21,
-          "pick_rate": 0.85,
-          "ban_rate": 1.67
+          "win_rate": 49.69,
+          "pick_rate": 0.9,
+          "ban_rate": 1.86
         }
       },
       "7d": {
@@ -8791,34 +8791,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 49.88,
-          "pick_rate": 1.22,
-          "ban_rate": 2.44
+          "win_rate": 50.05,
+          "pick_rate": 1.24,
+          "ban_rate": 2.7
         },
         "9": {
-          "win_rate": 50.0,
-          "pick_rate": 0.49,
-          "ban_rate": 0.0
+          "win_rate": 41.56,
+          "pick_rate": 0.34,
+          "ban_rate": 0.52
         },
         "8": {
-          "win_rate": 37.22,
-          "pick_rate": 0.45,
-          "ban_rate": 2.31
+          "win_rate": 41.55,
+          "pick_rate": 0.9,
+          "ban_rate": 5.27
         },
         "7": {
-          "win_rate": 45.49,
-          "pick_rate": 0.94,
-          "ban_rate": 4.59
+          "win_rate": 47.07,
+          "pick_rate": 1.12,
+          "ban_rate": 5.75
         },
         "6": {
-          "win_rate": 49.47,
-          "pick_rate": 1.28,
-          "ban_rate": 4.3
+          "win_rate": 49.84,
+          "pick_rate": 1.31,
+          "ban_rate": 4.22
         },
         "5": {
-          "win_rate": 50.07,
+          "win_rate": 50.28,
           "pick_rate": 1.2,
-          "ban_rate": 1.71
+          "ban_rate": 1.63
         }
       },
       "7d": {
@@ -8944,34 +8944,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 49.88,
-          "pick_rate": 0.26,
-          "ban_rate": 0.54
+          "win_rate": 49.95,
+          "pick_rate": 0.27,
+          "ban_rate": 0.57
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.12,
-          "ban_rate": 0.0
+          "win_rate": 57.14,
+          "pick_rate": 0.06,
+          "ban_rate": 0.13
         },
         "8": {
-          "win_rate": 41.67,
-          "pick_rate": 0.04,
-          "ban_rate": 0.16
+          "win_rate": 49.58,
+          "pick_rate": 0.14,
+          "ban_rate": 0.12
         },
         "7": {
-          "win_rate": 48.25,
-          "pick_rate": 0.15,
-          "ban_rate": 0.14
+          "win_rate": 48.57,
+          "pick_rate": 0.18,
+          "ban_rate": 0.2
         },
         "6": {
-          "win_rate": 49.1,
-          "pick_rate": 0.23,
-          "ban_rate": 0.42
+          "win_rate": 49.53,
+          "pick_rate": 0.25,
+          "ban_rate": 0.5
         },
         "5": {
-          "win_rate": 50.15,
-          "pick_rate": 0.27,
-          "ban_rate": 0.59
+          "win_rate": 50.23,
+          "pick_rate": 0.28,
+          "ban_rate": 0.62
         }
       },
       "7d": {
@@ -9097,34 +9097,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 49.6,
-          "pick_rate": 0.31,
-          "ban_rate": 1.51
+          "win_rate": 50.13,
+          "pick_rate": 0.32,
+          "ban_rate": 1.62
         },
         "9": {
-          "win_rate": 100.0,
-          "pick_rate": 0.12,
-          "ban_rate": 0.0
+          "win_rate": 0.0,
+          "pick_rate": 0.03,
+          "ban_rate": 0.13
         },
         "8": {
-          "win_rate": 83.81,
-          "pick_rate": 0.13,
-          "ban_rate": 0.89
+          "win_rate": 61.48,
+          "pick_rate": 0.2,
+          "ban_rate": 0.87
         },
         "7": {
-          "win_rate": 59.59,
-          "pick_rate": 0.18,
-          "ban_rate": 0.84
+          "win_rate": 54.42,
+          "pick_rate": 0.16,
+          "ban_rate": 0.86
         },
         "6": {
-          "win_rate": 49.73,
-          "pick_rate": 0.19,
-          "ban_rate": 0.96
+          "win_rate": 49.78,
+          "pick_rate": 0.23,
+          "ban_rate": 1.23
         },
         "5": {
-          "win_rate": 49.55,
-          "pick_rate": 0.36,
-          "ban_rate": 1.73
+          "win_rate": 50.21,
+          "pick_rate": 0.38,
+          "ban_rate": 1.89
         }
       },
       "7d": {
@@ -9250,34 +9250,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 51.15,
+          "win_rate": 50.87,
           "pick_rate": 0.63,
-          "ban_rate": 0.37
+          "ban_rate": 0.39
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.12,
-          "ban_rate": 0.0
+          "win_rate": 57.48,
+          "pick_rate": 0.56,
+          "ban_rate": 1.04
         },
         "8": {
-          "win_rate": 52.23,
-          "pick_rate": 0.92,
-          "ban_rate": 4.33
+          "win_rate": 51.74,
+          "pick_rate": 1.4,
+          "ban_rate": 7.49
         },
         "7": {
-          "win_rate": 50.98,
-          "pick_rate": 1.49,
-          "ban_rate": 5.62
+          "win_rate": 51.91,
+          "pick_rate": 1.37,
+          "ban_rate": 4.09
         },
         "6": {
-          "win_rate": 51.86,
-          "pick_rate": 0.9,
-          "ban_rate": 0.5
+          "win_rate": 51.1,
+          "pick_rate": 0.83,
+          "ban_rate": 0.36
         },
         "5": {
-          "win_rate": 50.67,
-          "pick_rate": 0.52,
-          "ban_rate": 0.29
+          "win_rate": 50.53,
+          "pick_rate": 0.48,
+          "ban_rate": 0.31
         }
       },
       "7d": {
@@ -9403,34 +9403,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 52.96,
-          "pick_rate": 0.89,
-          "ban_rate": 13.62
+          "win_rate": 52.75,
+          "pick_rate": 0.87,
+          "ban_rate": 14.14
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.12,
-          "ban_rate": 6.52
+          "win_rate": 52.16,
+          "pick_rate": 1.13,
+          "ban_rate": 11.08
         },
         "8": {
-          "win_rate": 48.64,
+          "win_rate": 47.71,
           "pick_rate": 1.5,
-          "ban_rate": 24.82
+          "ban_rate": 27.43
         },
         "7": {
-          "win_rate": 50.11,
-          "pick_rate": 1.45,
-          "ban_rate": 31.39
+          "win_rate": 50.84,
+          "pick_rate": 1.47,
+          "ban_rate": 31.42
         },
         "6": {
           "win_rate": 52.91,
-          "pick_rate": 1.17,
-          "ban_rate": 23.53
+          "pick_rate": 1.09,
+          "ban_rate": 21.9
         },
         "5": {
-          "win_rate": 53.02,
-          "pick_rate": 0.78,
-          "ban_rate": 9.66
+          "win_rate": 52.71,
+          "pick_rate": 0.72,
+          "ban_rate": 8.61
         }
       },
       "7d": {
@@ -9556,34 +9556,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 52.13,
-          "pick_rate": 0.68,
+          "win_rate": 52.04,
+          "pick_rate": 0.67,
           "ban_rate": 0.73
         },
         "9": {
-          "win_rate": 33.33,
-          "pick_rate": 0.74,
-          "ban_rate": 6.52
+          "win_rate": 48.56,
+          "pick_rate": 1.39,
+          "ban_rate": 7.3
         },
         "8": {
-          "win_rate": 47.79,
-          "pick_rate": 1.85,
-          "ban_rate": 3.68
+          "win_rate": 53.5,
+          "pick_rate": 1.88,
+          "ban_rate": 2.4
         },
         "7": {
-          "win_rate": 51.72,
-          "pick_rate": 1.71,
-          "ban_rate": 2.25
+          "win_rate": 51.7,
+          "pick_rate": 1.39,
+          "ban_rate": 1.46
         },
         "6": {
-          "win_rate": 52.0,
-          "pick_rate": 0.95,
-          "ban_rate": 0.77
+          "win_rate": 51.81,
+          "pick_rate": 0.86,
+          "ban_rate": 0.75
         },
         "5": {
-          "win_rate": 52.23,
-          "pick_rate": 0.57,
-          "ban_rate": 0.71
+          "win_rate": 52.3,
+          "pick_rate": 0.53,
+          "ban_rate": 0.7
         }
       },
       "7d": {
@@ -9709,34 +9709,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 52.58,
-          "pick_rate": 0.59,
+          "win_rate": 52.53,
+          "pick_rate": 0.58,
           "ban_rate": 0.84
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "win_rate": 43.18,
+          "pick_rate": 0.2,
+          "ban_rate": 0.26
         },
         "8": {
-          "win_rate": 50.75,
-          "pick_rate": 0.17,
-          "ban_rate": 0.24
+          "win_rate": 52.09,
+          "pick_rate": 0.42,
+          "ban_rate": 0.39
         },
         "7": {
-          "win_rate": 51.73,
-          "pick_rate": 0.36,
-          "ban_rate": 0.55
+          "win_rate": 53.5,
+          "pick_rate": 0.35,
+          "ban_rate": 0.33
         },
         "6": {
-          "win_rate": 51.52,
-          "pick_rate": 0.45,
-          "ban_rate": 0.55
+          "win_rate": 51.67,
+          "pick_rate": 0.48,
+          "ban_rate": 0.61
         },
         "5": {
-          "win_rate": 52.87,
-          "pick_rate": 0.65,
-          "ban_rate": 0.95
+          "win_rate": 52.93,
+          "pick_rate": 0.66,
+          "ban_rate": 1.01
         }
       },
       "7d": {
@@ -9862,34 +9862,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 49.16,
-          "pick_rate": 0.83,
+          "win_rate": 49.23,
+          "pick_rate": 0.82,
           "ban_rate": 0.61
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.12,
-          "ban_rate": 0.0
+          "win_rate": 33.33,
+          "pick_rate": 0.07,
+          "ban_rate": 0.65
         },
         "8": {
-          "win_rate": 36.35,
-          "pick_rate": 0.68,
-          "ban_rate": 0.89
+          "win_rate": 46.4,
+          "pick_rate": 0.85,
+          "ban_rate": 2.14
         },
         "7": {
-          "win_rate": 50.0,
+          "win_rate": 51.75,
           "pick_rate": 0.92,
-          "ban_rate": 1.94
+          "ban_rate": 1.49
         },
         "6": {
-          "win_rate": 50.68,
-          "pick_rate": 0.81,
-          "ban_rate": 0.46
+          "win_rate": 49.9,
+          "pick_rate": 0.78,
+          "ban_rate": 0.43
         },
         "5": {
-          "win_rate": 48.59,
+          "win_rate": 48.77,
           "pick_rate": 0.84,
-          "ban_rate": 0.66
+          "ban_rate": 0.7
         }
       },
       "7d": {
@@ -10016,34 +10016,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 51.3,
-          "pick_rate": 1.03,
-          "ban_rate": 1.47
+          "win_rate": 50.93,
+          "pick_rate": 1.11,
+          "ban_rate": 1.64
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.37,
-          "ban_rate": 0.0
+          "win_rate": 43.64,
+          "pick_rate": 0.98,
+          "ban_rate": 0.52
         },
         "8": {
-          "win_rate": 50.27,
-          "pick_rate": 1.62,
-          "ban_rate": 3.85
+          "win_rate": 53.99,
+          "pick_rate": 1.93,
+          "ban_rate": 2.74
         },
         "7": {
-          "win_rate": 51.72,
-          "pick_rate": 1.76,
-          "ban_rate": 2.4
+          "win_rate": 49.92,
+          "pick_rate": 1.73,
+          "ban_rate": 2.05
         },
         "6": {
-          "win_rate": 51.09,
-          "pick_rate": 1.4,
-          "ban_rate": 1.4
+          "win_rate": 50.64,
+          "pick_rate": 1.43,
+          "ban_rate": 1.61
         },
         "5": {
-          "win_rate": 51.43,
+          "win_rate": 51.26,
           "pick_rate": 0.89,
-          "ban_rate": 1.49
+          "ban_rate": 1.64
         }
       },
       "7d": {
@@ -10170,34 +10170,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 46.57,
+          "win_rate": 46.75,
           "pick_rate": 0.74,
-          "ban_rate": 1.69
+          "ban_rate": 1.67
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.12,
-          "ban_rate": 0.0
+          "win_rate": 56.52,
+          "pick_rate": 0.2,
+          "ban_rate": 0.13
         },
         "8": {
-          "win_rate": 49.57,
-          "pick_rate": 0.14,
-          "ban_rate": 0.04
+          "win_rate": 49.58,
+          "pick_rate": 0.22,
+          "ban_rate": 0.1
         },
         "7": {
-          "win_rate": 46.11,
-          "pick_rate": 0.21,
-          "ban_rate": 0.19
+          "win_rate": 47.96,
+          "pick_rate": 0.27,
+          "ban_rate": 0.16
         },
         "6": {
-          "win_rate": 46.73,
-          "pick_rate": 0.48,
-          "ban_rate": 0.53
+          "win_rate": 46.52,
+          "pick_rate": 0.54,
+          "ban_rate": 0.67
         },
         "5": {
-          "win_rate": 46.53,
-          "pick_rate": 0.84,
-          "ban_rate": 2.14
+          "win_rate": 46.84,
+          "pick_rate": 0.89,
+          "ban_rate": 2.37
         }
       },
       "7d": {
@@ -10323,34 +10323,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 48.12,
-          "pick_rate": 1.0,
-          "ban_rate": 1.92
+          "win_rate": 48.02,
+          "pick_rate": 0.96,
+          "ban_rate": 1.85
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "win_rate": 75.0,
+          "pick_rate": 0.12,
+          "ban_rate": 0.13
         },
         "8": {
-          "win_rate": 35.48,
-          "pick_rate": 0.12,
-          "ban_rate": 0.2
+          "win_rate": 47.73,
+          "pick_rate": 0.32,
+          "ban_rate": 0.28
         },
         "7": {
-          "win_rate": 45.23,
-          "pick_rate": 0.39,
-          "ban_rate": 0.42
+          "win_rate": 44.89,
+          "pick_rate": 0.42,
+          "ban_rate": 0.4
         },
         "6": {
-          "win_rate": 47.25,
-          "pick_rate": 0.65,
-          "ban_rate": 0.9
+          "win_rate": 47.5,
+          "pick_rate": 0.67,
+          "ban_rate": 0.97
         },
         "5": {
-          "win_rate": 48.31,
-          "pick_rate": 1.13,
-          "ban_rate": 2.33
+          "win_rate": 48.25,
+          "pick_rate": 1.17,
+          "ban_rate": 2.46
         }
       },
       "7d": {
@@ -10476,34 +10476,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 48.89,
-          "pick_rate": 0.55,
-          "ban_rate": 0.71
+          "win_rate": 49.15,
+          "pick_rate": 0.56,
+          "ban_rate": 0.74
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
+          "win_rate": 33.33,
+          "pick_rate": 0.03,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 26.09,
-          "pick_rate": 0.14,
-          "ban_rate": 0.12
-        },
-        "7": {
-          "win_rate": 41.71,
-          "pick_rate": 0.32,
+          "win_rate": 38.26,
+          "pick_rate": 0.26,
           "ban_rate": 0.37
         },
+        "7": {
+          "win_rate": 44.86,
+          "pick_rate": 0.4,
+          "ban_rate": 0.61
+        },
         "6": {
-          "win_rate": 48.37,
-          "pick_rate": 0.55,
-          "ban_rate": 0.7
+          "win_rate": 49.14,
+          "pick_rate": 0.58,
+          "ban_rate": 0.75
         },
         "5": {
-          "win_rate": 49.12,
-          "pick_rate": 0.54,
-          "ban_rate": 0.72
+          "win_rate": 49.25,
+          "pick_rate": 0.55,
+          "ban_rate": 0.73
         }
       },
       "7d": {
@@ -10629,34 +10629,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 51.4,
-          "pick_rate": 2.12,
-          "ban_rate": 37.71
+          "win_rate": 51.35,
+          "pick_rate": 2.06,
+          "ban_rate": 38.42
         },
         "9": {
-          "win_rate": 66.67,
-          "pick_rate": 0.74,
-          "ban_rate": 2.17
+          "win_rate": 26.45,
+          "pick_rate": 0.69,
+          "ban_rate": 3.26
         },
         "8": {
-          "win_rate": 33.18,
-          "pick_rate": 1.35,
-          "ban_rate": 12.51
+          "win_rate": 37.77,
+          "pick_rate": 1.59,
+          "ban_rate": 17.62
         },
         "7": {
-          "win_rate": 42.61,
-          "pick_rate": 1.59,
-          "ban_rate": 23.22
+          "win_rate": 44.6,
+          "pick_rate": 1.8,
+          "ban_rate": 27.85
         },
         "6": {
-          "win_rate": 48.27,
-          "pick_rate": 2.38,
-          "ban_rate": 43.74
+          "win_rate": 49.34,
+          "pick_rate": 2.34,
+          "ban_rate": 44.87
         },
         "5": {
-          "win_rate": 52.88,
-          "pick_rate": 2.02,
-          "ban_rate": 35.44
+          "win_rate": 53.17,
+          "pick_rate": 1.89,
+          "ban_rate": 34.46
         }
       },
       "7d": {
@@ -10782,34 +10782,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 50.69,
-          "pick_rate": 0.77,
-          "ban_rate": 0.19
+          "win_rate": 50.64,
+          "pick_rate": 0.79,
+          "ban_rate": 0.2
         },
         "9": {
-          "win_rate": 33.33,
-          "pick_rate": 0.74,
-          "ban_rate": 0.0
+          "win_rate": 48.31,
+          "pick_rate": 1.05,
+          "ban_rate": 0.13
         },
         "8": {
-          "win_rate": 46.23,
-          "pick_rate": 0.75,
-          "ban_rate": 0.0
+          "win_rate": 47.3,
+          "pick_rate": 0.96,
+          "ban_rate": 0.12
         },
         "7": {
-          "win_rate": 49.19,
-          "pick_rate": 0.82,
+          "win_rate": 50.76,
+          "pick_rate": 0.95,
           "ban_rate": 0.11
         },
         "6": {
-          "win_rate": 52.08,
-          "pick_rate": 0.92,
-          "ban_rate": 0.11
+          "win_rate": 52.16,
+          "pick_rate": 0.91,
+          "ban_rate": 0.12
         },
         "5": {
-          "win_rate": 50.0,
-          "pick_rate": 0.71,
-          "ban_rate": 0.23
+          "win_rate": 49.36,
+          "pick_rate": 0.7,
+          "ban_rate": 0.25
         }
       },
       "7d": {
@@ -10936,34 +10936,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 48.77,
+          "win_rate": 48.67,
           "pick_rate": 0.59,
-          "ban_rate": 0.5
+          "ban_rate": 0.51
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "win_rate": 45.0,
+          "pick_rate": 0.09,
+          "ban_rate": 0.13
         },
         "8": {
-          "win_rate": 36.59,
-          "pick_rate": 0.05,
-          "ban_rate": 0.08
+          "win_rate": 47.34,
+          "pick_rate": 0.26,
+          "ban_rate": 0.06
         },
         "7": {
-          "win_rate": 44.38,
-          "pick_rate": 0.27,
-          "ban_rate": 0.09
+          "win_rate": 45.44,
+          "pick_rate": 0.3,
+          "ban_rate": 0.1
         },
         "6": {
-          "win_rate": 47.81,
-          "pick_rate": 0.46,
-          "ban_rate": 0.2
+          "win_rate": 47.97,
+          "pick_rate": 0.48,
+          "ban_rate": 0.24
         },
         "5": {
-          "win_rate": 49.05,
-          "pick_rate": 0.64,
-          "ban_rate": 0.62
+          "win_rate": 49.03,
+          "pick_rate": 0.67,
+          "ban_rate": 0.71
         }
       },
       "7d": {
@@ -11090,34 +11090,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 49.76,
+          "win_rate": 49.72,
           "pick_rate": 0.41,
           "ban_rate": 0.22
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
+          "win_rate": 75.0,
+          "pick_rate": 0.02,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 54.14,
-          "pick_rate": 0.16,
-          "ban_rate": 0.49
+          "win_rate": 46.89,
+          "pick_rate": 0.34,
+          "ban_rate": 0.15
         },
         "7": {
-          "win_rate": 47.75,
+          "win_rate": 50.06,
           "pick_rate": 0.36,
-          "ban_rate": 0.17
+          "ban_rate": 0.09
         },
         "6": {
-          "win_rate": 50.05,
-          "pick_rate": 0.34,
-          "ban_rate": 0.12
+          "win_rate": 49.79,
+          "pick_rate": 0.36,
+          "ban_rate": 0.13
         },
         "5": {
-          "win_rate": 49.67,
-          "pick_rate": 0.43,
-          "ban_rate": 0.25
+          "win_rate": 49.68,
+          "pick_rate": 0.45,
+          "ban_rate": 0.28
         }
       },
       "7d": {
@@ -11244,34 +11244,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 50.81,
-          "pick_rate": 0.82,
-          "ban_rate": 11.62
+          "win_rate": 50.73,
+          "pick_rate": 0.81,
+          "ban_rate": 11.89
         },
         "9": {
-          "win_rate": 66.67,
-          "pick_rate": 1.11,
-          "ban_rate": 17.39
+          "win_rate": 58.1,
+          "pick_rate": 1.78,
+          "ban_rate": 14.21
         },
         "8": {
-          "win_rate": 52.62,
-          "pick_rate": 1.49,
-          "ban_rate": 9.8
+          "win_rate": 49.73,
+          "pick_rate": 1.17,
+          "ban_rate": 4.56
         },
         "7": {
-          "win_rate": 49.75,
-          "pick_rate": 1.25,
-          "ban_rate": 4.82
+          "win_rate": 49.69,
+          "pick_rate": 1.23,
+          "ban_rate": 5.55
         },
         "6": {
-          "win_rate": 50.7,
-          "pick_rate": 0.99,
-          "ban_rate": 8.92
+          "win_rate": 50.57,
+          "pick_rate": 0.93,
+          "ban_rate": 10.01
         },
         "5": {
-          "win_rate": 50.87,
-          "pick_rate": 0.76,
-          "ban_rate": 12.7
+          "win_rate": 50.9,
+          "pick_rate": 0.71,
+          "ban_rate": 13.29
         }
       },
       "7d": {
@@ -11397,34 +11397,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 46.31,
+          "win_rate": 46.5,
           "pick_rate": 0.65,
-          "ban_rate": 3.07
+          "ban_rate": 3.17
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "win_rate": 33.33,
+          "pick_rate": 0.04,
+          "ban_rate": 1.3
         },
         "8": {
-          "win_rate": 58.97,
-          "pick_rate": 0.05,
-          "ban_rate": 0.24
+          "win_rate": 53.39,
+          "pick_rate": 0.19,
+          "ban_rate": 0.53
         },
         "7": {
-          "win_rate": 49.55,
+          "win_rate": 50.12,
           "pick_rate": 0.2,
-          "ban_rate": 0.51
+          "ban_rate": 0.52
         },
         "6": {
-          "win_rate": 45.07,
-          "pick_rate": 0.38,
-          "ban_rate": 1.64
+          "win_rate": 45.31,
+          "pick_rate": 0.43,
+          "ban_rate": 2.03
         },
         "5": {
-          "win_rate": 46.55,
-          "pick_rate": 0.76,
-          "ban_rate": 3.65
+          "win_rate": 46.89,
+          "pick_rate": 0.81,
+          "ban_rate": 3.98
         }
       },
       "7d": {
@@ -11550,34 +11550,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 49.25,
-          "pick_rate": 1.19,
-          "ban_rate": 24.01
+          "win_rate": 49.55,
+          "pick_rate": 1.18,
+          "ban_rate": 25.04
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "win_rate": 50.79,
+          "pick_rate": 0.28,
+          "ban_rate": 6.39
         },
         "8": {
-          "win_rate": 45.93,
-          "pick_rate": 0.61,
-          "ban_rate": 5.67
+          "win_rate": 50.98,
+          "pick_rate": 0.8,
+          "ban_rate": 9.62
         },
         "7": {
-          "win_rate": 54.04,
-          "pick_rate": 0.8,
-          "ban_rate": 9.05
+          "win_rate": 56.98,
+          "pick_rate": 0.81,
+          "ban_rate": 10.72
         },
         "6": {
-          "win_rate": 52.42,
-          "pick_rate": 0.77,
-          "ban_rate": 16.91
+          "win_rate": 51.61,
+          "pick_rate": 0.83,
+          "ban_rate": 20.05
         },
         "5": {
-          "win_rate": 48.53,
-          "pick_rate": 1.35,
-          "ban_rate": 26.86
+          "win_rate": 48.67,
+          "pick_rate": 1.43,
+          "ban_rate": 28.7
         }
       },
       "7d": {
@@ -11704,34 +11704,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 50.45,
+          "win_rate": 50.42,
           "pick_rate": 0.32,
-          "ban_rate": 0.64
+          "ban_rate": 0.62
         },
         "9": {
-          "win_rate": 50.0,
-          "pick_rate": 0.49,
-          "ban_rate": 0.0
+          "win_rate": 55.95,
+          "pick_rate": 0.37,
+          "ban_rate": 0.39
         },
         "8": {
-          "win_rate": 50.26,
-          "pick_rate": 0.47,
-          "ban_rate": 0.4
+          "win_rate": 47.48,
+          "pick_rate": 0.5,
+          "ban_rate": 0.74
         },
         "7": {
-          "win_rate": 49.16,
-          "pick_rate": 0.55,
-          "ban_rate": 0.71
+          "win_rate": 47.44,
+          "pick_rate": 0.51,
+          "ban_rate": 0.74
         },
         "6": {
-          "win_rate": 50.35,
-          "pick_rate": 0.37,
-          "ban_rate": 0.76
+          "win_rate": 50.59,
+          "pick_rate": 0.35,
+          "ban_rate": 0.73
         },
         "5": {
-          "win_rate": 50.51,
-          "pick_rate": 0.3,
-          "ban_rate": 0.59
+          "win_rate": 50.42,
+          "pick_rate": 0.29,
+          "ban_rate": 0.54
         }
       },
       "7d": {
@@ -11858,34 +11858,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 50.39,
+          "win_rate": 50.24,
           "pick_rate": 0.07,
-          "ban_rate": 0.21
+          "ban_rate": 0.22
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
+          "win_rate": 71.43,
+          "pick_rate": 0.03,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 50.0,
-          "pick_rate": 0.01,
-          "ban_rate": 0.04
+          "win_rate": 47.49,
+          "pick_rate": 0.06,
+          "ban_rate": 0.09
         },
         "7": {
-          "win_rate": 45.69,
-          "pick_rate": 0.09,
-          "ban_rate": 0.15
+          "win_rate": 47.05,
+          "pick_rate": 0.12,
+          "ban_rate": 0.17
         },
         "6": {
-          "win_rate": 51.49,
-          "pick_rate": 0.1,
-          "ban_rate": 0.25
+          "win_rate": 51.28,
+          "pick_rate": 0.09,
+          "ban_rate": 0.26
         },
         "5": {
-          "win_rate": 49.72,
-          "pick_rate": 0.06,
-          "ban_rate": 0.2
+          "win_rate": 49.2,
+          "pick_rate": 0.05,
+          "ban_rate": 0.19
         }
       },
       "7d": {
@@ -12011,34 +12011,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 50.64,
+          "win_rate": 50.47,
           "pick_rate": 0.52,
-          "ban_rate": 1.29
+          "ban_rate": 1.25
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
+          "win_rate": 50.0,
+          "pick_rate": 0.02,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 50.0,
-          "pick_rate": 0.11,
-          "ban_rate": 0.45
+          "win_rate": 38.31,
+          "pick_rate": 0.23,
+          "ban_rate": 0.14
         },
         "7": {
-          "win_rate": 44.11,
-          "pick_rate": 0.29,
-          "ban_rate": 0.67
+          "win_rate": 46.72,
+          "pick_rate": 0.33,
+          "ban_rate": 0.45
         },
         "6": {
-          "win_rate": 48.83,
-          "pick_rate": 0.5,
-          "ban_rate": 0.83
+          "win_rate": 49.15,
+          "pick_rate": 0.52,
+          "ban_rate": 0.9
         },
         "5": {
-          "win_rate": 51.33,
-          "pick_rate": 0.53,
-          "ban_rate": 1.47
+          "win_rate": 51.41,
+          "pick_rate": 0.52,
+          "ban_rate": 1.51
         }
       },
       "7d": {
@@ -12164,34 +12164,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 49.14,
-          "pick_rate": 0.66,
+          "win_rate": 49.11,
+          "pick_rate": 0.67,
           "ban_rate": 0.16
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.12,
+          "win_rate": 42.61,
+          "pick_rate": 1.02,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 41.26,
-          "pick_rate": 0.59,
-          "ban_rate": 0.08
+          "win_rate": 46.83,
+          "pick_rate": 0.61,
+          "ban_rate": 0.01
         },
         "7": {
-          "win_rate": 47.94,
-          "pick_rate": 0.56,
-          "ban_rate": 0.05
+          "win_rate": 47.47,
+          "pick_rate": 0.66,
+          "ban_rate": 0.04
         },
         "6": {
-          "win_rate": 48.33,
-          "pick_rate": 0.82,
-          "ban_rate": 0.1
+          "win_rate": 48.69,
+          "pick_rate": 0.83,
+          "ban_rate": 0.11
         },
         "5": {
-          "win_rate": 49.58,
-          "pick_rate": 0.6,
-          "ban_rate": 0.19
+          "win_rate": 49.55,
+          "pick_rate": 0.57,
+          "ban_rate": 0.2
         }
       },
       "7d": {
@@ -12317,33 +12317,33 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 50.5,
+          "win_rate": 50.19,
           "pick_rate": 0.15,
           "ban_rate": 0.05
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "win_rate": 51.72,
+          "pick_rate": 0.39,
+          "ban_rate": 0.13
         },
         "8": {
-          "win_rate": 44.63,
-          "pick_rate": 0.37,
+          "win_rate": 51.77,
+          "pick_rate": 0.45,
           "ban_rate": 0.12
         },
         "7": {
-          "win_rate": 53.06,
-          "pick_rate": 0.47,
-          "ban_rate": 0.16
+          "win_rate": 53.36,
+          "pick_rate": 0.38,
+          "ban_rate": 0.13
         },
         "6": {
-          "win_rate": 51.89,
-          "pick_rate": 0.24,
-          "ban_rate": 0.06
+          "win_rate": 50.95,
+          "pick_rate": 0.21,
+          "ban_rate": 0.05
         },
         "5": {
-          "win_rate": 49.33,
-          "pick_rate": 0.11,
+          "win_rate": 48.91,
+          "pick_rate": 0.1,
           "ban_rate": 0.05
         }
       },
@@ -12470,34 +12470,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 48.59,
-          "pick_rate": 1.2,
-          "ban_rate": 2.27
+          "win_rate": 48.62,
+          "pick_rate": 1.18,
+          "ban_rate": 2.28
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "win_rate": 50.85,
+          "pick_rate": 0.26,
+          "ban_rate": 0.52
         },
         "8": {
-          "win_rate": 68.93,
-          "pick_rate": 0.55,
-          "ban_rate": 0.69
+          "win_rate": 46.98,
+          "pick_rate": 0.8,
+          "ban_rate": 0.79
         },
         "7": {
-          "win_rate": 48.65,
-          "pick_rate": 0.75,
+          "win_rate": 49.59,
+          "pick_rate": 0.84,
           "ban_rate": 0.68
         },
         "6": {
-          "win_rate": 48.28,
-          "pick_rate": 1.07,
-          "ban_rate": 1.43
+          "win_rate": 48.38,
+          "pick_rate": 1.1,
+          "ban_rate": 1.62
         },
         "5": {
-          "win_rate": 48.7,
-          "pick_rate": 1.25,
-          "ban_rate": 2.61
+          "win_rate": 48.76,
+          "pick_rate": 1.23,
+          "ban_rate": 2.75
         }
       },
       "7d": {
@@ -12623,33 +12623,33 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 50.08,
-          "pick_rate": 0.56,
+          "win_rate": 49.94,
+          "pick_rate": 0.55,
           "ban_rate": 0.11
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.12,
+          "win_rate": 30.43,
+          "pick_rate": 0.2,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 38.25,
-          "pick_rate": 0.45,
-          "ban_rate": 0.36
+          "win_rate": 48.7,
+          "pick_rate": 0.65,
+          "ban_rate": 0.11
         },
         "7": {
-          "win_rate": 48.02,
-          "pick_rate": 0.65,
-          "ban_rate": 0.09
+          "win_rate": 47.59,
+          "pick_rate": 0.63,
+          "ban_rate": 0.07
         },
         "6": {
-          "win_rate": 49.4,
-          "pick_rate": 0.61,
+          "win_rate": 49.51,
+          "pick_rate": 0.57,
           "ban_rate": 0.08
         },
         "5": {
-          "win_rate": 50.39,
-          "pick_rate": 0.54,
+          "win_rate": 50.31,
+          "pick_rate": 0.53,
           "ban_rate": 0.13
         }
       },
@@ -12777,7 +12777,7 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 50.16,
+          "win_rate": 50.05,
           "pick_rate": 0.19,
           "ban_rate": 0.06
         },
@@ -12787,24 +12787,24 @@
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 25.0,
-          "pick_rate": 0.01,
-          "ban_rate": 0.0
+          "win_rate": 37.96,
+          "pick_rate": 0.03,
+          "ban_rate": 0.03
         },
         "7": {
-          "win_rate": 44.85,
-          "pick_rate": 0.06,
+          "win_rate": 43.59,
+          "pick_rate": 0.08,
           "ban_rate": 0.03
         },
         "6": {
-          "win_rate": 46.31,
-          "pick_rate": 0.16,
+          "win_rate": 47.37,
+          "pick_rate": 0.18,
           "ban_rate": 0.04
         },
         "5": {
-          "win_rate": 51.38,
+          "win_rate": 51.65,
           "pick_rate": 0.2,
-          "ban_rate": 0.07
+          "ban_rate": 0.08
         }
       },
       "7d": {
@@ -12930,34 +12930,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 50.52,
+          "win_rate": 50.45,
           "pick_rate": 1.83,
-          "ban_rate": 9.45
+          "ban_rate": 10.18
         },
         "9": {
-          "win_rate": 85.71,
-          "pick_rate": 0.86,
-          "ban_rate": 32.61
+          "win_rate": 59.6,
+          "pick_rate": 0.67,
+          "ban_rate": 10.82
         },
         "8": {
-          "win_rate": 35.88,
-          "pick_rate": 1.36,
-          "ban_rate": 10.28
+          "win_rate": 40.14,
+          "pick_rate": 1.95,
+          "ban_rate": 15.73
         },
         "7": {
-          "win_rate": 41.93,
-          "pick_rate": 2.1,
-          "ban_rate": 12.36
+          "win_rate": 44.6,
+          "pick_rate": 2.43,
+          "ban_rate": 15.42
         },
         "6": {
-          "win_rate": 49.0,
-          "pick_rate": 2.18,
-          "ban_rate": 10.4
+          "win_rate": 49.66,
+          "pick_rate": 2.1,
+          "ban_rate": 10.89
         },
         "5": {
           "win_rate": 51.34,
-          "pick_rate": 1.7,
-          "ban_rate": 9.07
+          "pick_rate": 1.64,
+          "ban_rate": 9.57
         }
       },
       "7d": {
@@ -13083,34 +13083,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 49.91,
-          "pick_rate": 1.79,
-          "ban_rate": 22.78
+          "win_rate": 49.85,
+          "pick_rate": 1.76,
+          "ban_rate": 23.02
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.37,
-          "ban_rate": 4.35
+          "win_rate": 45.95,
+          "pick_rate": 0.16,
+          "ban_rate": 3.13
         },
         "8": {
-          "win_rate": 44.44,
-          "pick_rate": 0.57,
-          "ban_rate": 3.89
+          "win_rate": 45.55,
+          "pick_rate": 0.76,
+          "ban_rate": 4.21
         },
         "7": {
-          "win_rate": 47.66,
-          "pick_rate": 0.84,
-          "ban_rate": 6.09
+          "win_rate": 48.9,
+          "pick_rate": 0.9,
+          "ban_rate": 7.19
         },
         "6": {
-          "win_rate": 49.13,
-          "pick_rate": 1.41,
-          "ban_rate": 17.17
+          "win_rate": 49.12,
+          "pick_rate": 1.48,
+          "ban_rate": 19.41
         },
         "5": {
-          "win_rate": 50.13,
-          "pick_rate": 1.95,
-          "ban_rate": 25.05
+          "win_rate": 50.22,
+          "pick_rate": 1.96,
+          "ban_rate": 25.81
         }
       },
       "7d": {
@@ -13236,34 +13236,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 47.46,
+          "win_rate": 47.43,
           "pick_rate": 0.53,
           "ban_rate": 0.19
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.12,
-          "ban_rate": 0.0
+          "win_rate": 50.0,
+          "pick_rate": 0.03,
+          "ban_rate": 0.13
         },
         "8": {
-          "win_rate": 54.55,
-          "pick_rate": 0.01,
-          "ban_rate": 0.04
+          "win_rate": 48.64,
+          "pick_rate": 0.1,
+          "ban_rate": 0.02
         },
         "7": {
-          "win_rate": 42.27,
-          "pick_rate": 0.12,
+          "win_rate": 41.73,
+          "pick_rate": 0.14,
           "ban_rate": 0.02
         },
         "6": {
-          "win_rate": 44.5,
-          "pick_rate": 0.33,
-          "ban_rate": 0.06
+          "win_rate": 44.84,
+          "pick_rate": 0.37,
+          "ban_rate": 0.08
         },
         "5": {
-          "win_rate": 48.08,
-          "pick_rate": 0.61,
-          "ban_rate": 0.24
+          "win_rate": 48.44,
+          "pick_rate": 0.64,
+          "ban_rate": 0.26
         }
       },
       "7d": {
@@ -13390,34 +13390,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 48.71,
+          "win_rate": 48.15,
           "pick_rate": 0.04,
-          "ban_rate": 0.2
+          "ban_rate": 0.21
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.12,
-          "ban_rate": 43.48
+          "win_rate": 49.09,
+          "pick_rate": 0.49,
+          "ban_rate": 23.34
         },
         "8": {
-          "win_rate": 68.45,
-          "pick_rate": 0.58,
-          "ban_rate": 12.47
+          "win_rate": 62.31,
+          "pick_rate": 0.3,
+          "ban_rate": 5.1
         },
         "7": {
-          "win_rate": 64.32,
-          "pick_rate": 0.2,
-          "ban_rate": 3.42
+          "win_rate": 55.88,
+          "pick_rate": 0.14,
+          "ban_rate": 1.43
         },
         "6": {
-          "win_rate": 49.75,
-          "pick_rate": 0.06,
-          "ban_rate": 0.25
+          "win_rate": 48.47,
+          "pick_rate": 0.05,
+          "ban_rate": 0.21
         },
         "5": {
-          "win_rate": 47.35,
+          "win_rate": 46.61,
           "pick_rate": 0.03,
-          "ban_rate": 0.16
+          "ban_rate": 0.17
         }
       },
       "7d": {
@@ -13543,34 +13543,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 49.15,
+          "win_rate": 48.98,
           "pick_rate": 0.52,
           "ban_rate": 0.29
         },
         "9": {
-          "win_rate": 50.0,
-          "pick_rate": 0.49,
+          "win_rate": 57.36,
+          "pick_rate": 0.57,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 47.4,
-          "pick_rate": 0.55,
-          "ban_rate": 0.28
+          "win_rate": 45.13,
+          "pick_rate": 0.43,
+          "ban_rate": 0.14
         },
         "7": {
-          "win_rate": 45.85,
-          "pick_rate": 0.51,
-          "ban_rate": 0.17
+          "win_rate": 45.06,
+          "pick_rate": 0.48,
+          "ban_rate": 0.1
         },
         "6": {
-          "win_rate": 47.4,
+          "win_rate": 47.45,
           "pick_rate": 0.53,
-          "ban_rate": 0.15
+          "ban_rate": 0.17
         },
         "5": {
-          "win_rate": 49.87,
-          "pick_rate": 0.52,
-          "ban_rate": 0.35
+          "win_rate": 50.11,
+          "pick_rate": 0.51,
+          "ban_rate": 0.37
         }
       },
       "7d": {
@@ -13697,34 +13697,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 50.46,
+          "win_rate": 50.45,
           "pick_rate": 0.78,
-          "ban_rate": 3.99
+          "ban_rate": 4.04
         },
         "9": {
-          "win_rate": 77.78,
-          "pick_rate": 1.11,
-          "ban_rate": 0.0
+          "win_rate": 46.63,
+          "pick_rate": 1.52,
+          "ban_rate": 0.65
         },
         "8": {
-          "win_rate": 49.5,
-          "pick_rate": 1.86,
-          "ban_rate": 2.96
+          "win_rate": 47.18,
+          "pick_rate": 1.37,
+          "ban_rate": 2.26
         },
         "7": {
-          "win_rate": 49.54,
-          "pick_rate": 1.53,
-          "ban_rate": 3.25
+          "win_rate": 49.9,
+          "pick_rate": 1.46,
+          "ban_rate": 3.02
         },
         "6": {
-          "win_rate": 50.48,
-          "pick_rate": 1.1,
-          "ban_rate": 3.57
+          "win_rate": 50.56,
+          "pick_rate": 1.02,
+          "ban_rate": 3.79
         },
         "5": {
-          "win_rate": 50.45,
-          "pick_rate": 0.66,
-          "ban_rate": 4.16
+          "win_rate": 50.38,
+          "pick_rate": 0.6,
+          "ban_rate": 4.23
         }
       },
       "7d": {
@@ -13850,34 +13850,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 51.51,
+          "win_rate": 51.24,
           "pick_rate": 0.53,
           "ban_rate": 0.42
         },
         "9": {
-          "win_rate": 50.0,
-          "pick_rate": 0.25,
-          "ban_rate": 0.0
+          "win_rate": 43.17,
+          "pick_rate": 0.81,
+          "ban_rate": 0.65
         },
         "8": {
-          "win_rate": 55.6,
-          "pick_rate": 1.03,
-          "ban_rate": 0.49
+          "win_rate": 45.77,
+          "pick_rate": 0.88,
+          "ban_rate": 0.43
         },
         "7": {
-          "win_rate": 49.02,
-          "pick_rate": 0.98,
-          "ban_rate": 0.54
+          "win_rate": 48.84,
+          "pick_rate": 0.97,
+          "ban_rate": 0.41
         },
         "6": {
-          "win_rate": 50.71,
-          "pick_rate": 0.75,
+          "win_rate": 50.78,
+          "pick_rate": 0.7,
           "ban_rate": 0.37
         },
         "5": {
-          "win_rate": 52.07,
-          "pick_rate": 0.44,
-          "ban_rate": 0.44
+          "win_rate": 51.94,
+          "pick_rate": 0.4,
+          "ban_rate": 0.46
         }
       },
       "7d": {
@@ -14003,34 +14003,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 50.56,
-          "pick_rate": 0.39,
-          "ban_rate": 0.76
+          "win_rate": 50.38,
+          "pick_rate": 0.37,
+          "ban_rate": 0.73
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
+          "win_rate": 46.15,
+          "pick_rate": 0.06,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 56.38,
-          "pick_rate": 0.12,
-          "ban_rate": 0.32
+          "win_rate": 35.48,
+          "pick_rate": 0.17,
+          "ban_rate": 0.31
         },
         "7": {
-          "win_rate": 45.85,
-          "pick_rate": 0.24,
-          "ban_rate": 0.59
+          "win_rate": 44.77,
+          "pick_rate": 0.27,
+          "ban_rate": 0.55
         },
         "6": {
-          "win_rate": 48.48,
-          "pick_rate": 0.47,
-          "ban_rate": 0.99
+          "win_rate": 49.21,
+          "pick_rate": 0.44,
+          "ban_rate": 0.92
         },
         "5": {
-          "win_rate": 51.63,
-          "pick_rate": 0.36,
-          "ban_rate": 0.67
+          "win_rate": 51.57,
+          "pick_rate": 0.32,
+          "ban_rate": 0.61
         }
       },
       "7d": {
@@ -14156,34 +14156,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 49.36,
-          "pick_rate": 0.21,
-          "ban_rate": 0.14
+          "win_rate": 49.12,
+          "pick_rate": 0.22,
+          "ban_rate": 0.15
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.12,
+          "win_rate": 33.33,
+          "pick_rate": 0.04,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 51.52,
-          "pick_rate": 0.16,
-          "ban_rate": 0.04
+          "win_rate": 47.58,
+          "pick_rate": 0.12,
+          "ban_rate": 0.03
         },
         "7": {
-          "win_rate": 45.47,
+          "win_rate": 44.33,
           "pick_rate": 0.14,
-          "ban_rate": 0.09
+          "ban_rate": 0.04
         },
         "6": {
-          "win_rate": 46.8,
-          "pick_rate": 0.19,
-          "ban_rate": 0.08
+          "win_rate": 47.21,
+          "pick_rate": 0.21,
+          "ban_rate": 0.09
         },
         "5": {
-          "win_rate": 50.2,
+          "win_rate": 50.3,
           "pick_rate": 0.23,
-          "ban_rate": 0.17
+          "ban_rate": 0.18
         }
       },
       "7d": {
@@ -14309,34 +14309,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 47.51,
-          "pick_rate": 1.25,
-          "ban_rate": 0.95
+          "win_rate": 47.81,
+          "pick_rate": 1.22,
+          "ban_rate": 0.91
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "win_rate": 50.0,
+          "pick_rate": 0.01,
+          "ban_rate": 0.26
         },
         "8": {
-          "win_rate": 53.12,
-          "pick_rate": 0.04,
-          "ban_rate": 0.12
+          "win_rate": 51.01,
+          "pick_rate": 0.15,
+          "ban_rate": 0.15
         },
         "7": {
-          "win_rate": 41.67,
-          "pick_rate": 0.18,
-          "ban_rate": 0.19
+          "win_rate": 43.78,
+          "pick_rate": 0.2,
+          "ban_rate": 0.2
         },
         "6": {
-          "win_rate": 44.86,
-          "pick_rate": 0.56,
-          "ban_rate": 0.38
+          "win_rate": 45.78,
+          "pick_rate": 0.65,
+          "ban_rate": 0.43
         },
         "5": {
-          "win_rate": 47.89,
-          "pick_rate": 1.52,
-          "ban_rate": 1.17
+          "win_rate": 48.35,
+          "pick_rate": 1.62,
+          "ban_rate": 1.25
         }
       },
       "7d": {
@@ -14462,34 +14462,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 48.35,
-          "pick_rate": 0.68,
-          "ban_rate": 1.03
+          "win_rate": 48.31,
+          "pick_rate": 0.7,
+          "ban_rate": 1.06
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "win_rate": 42.11,
+          "pick_rate": 0.08,
+          "ban_rate": 0.13
         },
         "8": {
-          "win_rate": 39.77,
-          "pick_rate": 0.11,
-          "ban_rate": 0.24
+          "win_rate": 42.98,
+          "pick_rate": 0.26,
+          "ban_rate": 0.07
         },
         "7": {
-          "win_rate": 45.01,
-          "pick_rate": 0.27,
-          "ban_rate": 0.22
+          "win_rate": 47.31,
+          "pick_rate": 0.37,
+          "ban_rate": 0.16
         },
         "6": {
-          "win_rate": 47.75,
-          "pick_rate": 0.65,
-          "ban_rate": 0.42
+          "win_rate": 48.21,
+          "pick_rate": 0.7,
+          "ban_rate": 0.51
         },
         "5": {
-          "win_rate": 48.59,
-          "pick_rate": 0.69,
-          "ban_rate": 1.27
+          "win_rate": 48.39,
+          "pick_rate": 0.7,
+          "ban_rate": 1.45
         }
       },
       "7d": {
@@ -14615,34 +14615,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 46.3,
-          "pick_rate": 1.43,
-          "ban_rate": 2.2
+          "win_rate": 46.39,
+          "pick_rate": 1.4,
+          "ban_rate": 2.16
         },
         "9": {
-          "win_rate": 100.0,
-          "pick_rate": 0.12,
+          "win_rate": 33.33,
+          "pick_rate": 0.03,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 31.71,
-          "pick_rate": 0.05,
-          "ban_rate": 0.08
-        },
-        "7": {
-          "win_rate": 38.95,
-          "pick_rate": 0.15,
+          "win_rate": 29.64,
+          "pick_rate": 0.1,
           "ban_rate": 0.1
         },
+        "7": {
+          "win_rate": 38.41,
+          "pick_rate": 0.22,
+          "ban_rate": 0.16
+        },
         "6": {
-          "win_rate": 42.9,
-          "pick_rate": 0.7,
-          "ban_rate": 0.62
+          "win_rate": 43.46,
+          "pick_rate": 0.81,
+          "ban_rate": 0.77
         },
         "5": {
-          "win_rate": 46.85,
-          "pick_rate": 1.72,
-          "ban_rate": 2.83
+          "win_rate": 47.27,
+          "pick_rate": 1.83,
+          "ban_rate": 3.13
         }
       },
       "7d": {
@@ -14769,34 +14769,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 47.95,
-          "pick_rate": 0.64,
-          "ban_rate": 1.45
+          "win_rate": 47.97,
+          "pick_rate": 0.66,
+          "ban_rate": 1.48
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.12,
+          "win_rate": 50.0,
+          "pick_rate": 0.01,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 52.27,
-          "pick_rate": 0.05,
-          "ban_rate": 0.16
+          "win_rate": 49.25,
+          "pick_rate": 0.31,
+          "ban_rate": 0.24
         },
         "7": {
-          "win_rate": 49.15,
-          "pick_rate": 0.34,
-          "ban_rate": 0.28
+          "win_rate": 50.54,
+          "pick_rate": 0.33,
+          "ban_rate": 0.29
         },
         "6": {
-          "win_rate": 47.5,
-          "pick_rate": 0.39,
-          "ban_rate": 0.52
+          "win_rate": 47.4,
+          "pick_rate": 0.45,
+          "ban_rate": 0.63
         },
         "5": {
-          "win_rate": 48.04,
-          "pick_rate": 0.74,
-          "ban_rate": 1.83
+          "win_rate": 48.16,
+          "pick_rate": 0.82,
+          "ban_rate": 2.07
         }
       },
       "7d": {
@@ -14922,34 +14922,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 51.31,
+          "win_rate": 51.34,
           "pick_rate": 0.31,
-          "ban_rate": 0.98
+          "ban_rate": 1.01
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.12,
-          "ban_rate": 0.0
+          "win_rate": 60.0,
+          "pick_rate": 0.16,
+          "ban_rate": 0.39
         },
         "8": {
-          "win_rate": 45.19,
-          "pick_rate": 0.3,
-          "ban_rate": 0.97
+          "win_rate": 48.96,
+          "pick_rate": 0.61,
+          "ban_rate": 1.47
         },
         "7": {
-          "win_rate": 50.5,
-          "pick_rate": 0.67,
-          "ban_rate": 1.46
+          "win_rate": 52.0,
+          "pick_rate": 0.66,
+          "ban_rate": 1.83
         },
         "6": {
-          "win_rate": 52.23,
-          "pick_rate": 0.49,
-          "ban_rate": 1.64
+          "win_rate": 52.0,
+          "pick_rate": 0.44,
+          "ban_rate": 1.53
         },
         "5": {
-          "win_rate": 50.58,
-          "pick_rate": 0.23,
-          "ban_rate": 0.72
+          "win_rate": 50.39,
+          "pick_rate": 0.21,
+          "ban_rate": 0.65
         }
       },
       "7d": {
@@ -15075,34 +15075,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 53.33,
-          "pick_rate": 0.62,
-          "ban_rate": 1.23
+          "win_rate": 52.67,
+          "pick_rate": 0.66,
+          "ban_rate": 1.37
         },
         "9": {
-          "win_rate": 62.5,
-          "pick_rate": 1.97,
-          "ban_rate": 4.35
+          "win_rate": 56.19,
+          "pick_rate": 2.73,
+          "ban_rate": 4.56
         },
         "8": {
-          "win_rate": 57.77,
-          "pick_rate": 2.47,
-          "ban_rate": 3.81
+          "win_rate": 53.14,
+          "pick_rate": 1.91,
+          "ban_rate": 3.75
         },
         "7": {
-          "win_rate": 51.54,
-          "pick_rate": 1.77,
-          "ban_rate": 3.91
+          "win_rate": 52.48,
+          "pick_rate": 1.61,
+          "ban_rate": 3.58
         },
         "6": {
-          "win_rate": 53.32,
-          "pick_rate": 1.03,
-          "ban_rate": 1.9
+          "win_rate": 52.86,
+          "pick_rate": 0.96,
+          "ban_rate": 1.87
         },
         "5": {
-          "win_rate": 53.37,
-          "pick_rate": 0.46,
-          "ban_rate": 0.96
+          "win_rate": 52.4,
+          "pick_rate": 0.44,
+          "ban_rate": 0.99
         }
       },
       "7d": {
@@ -15228,34 +15228,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 46.63,
-          "pick_rate": 1.41,
+          "win_rate": 46.7,
+          "pick_rate": 1.4,
           "ban_rate": 1.08
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
+          "win_rate": 50.0,
+          "pick_rate": 0.22,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 47.92,
-          "pick_rate": 0.06,
-          "ban_rate": 0.12
+          "win_rate": 50.63,
+          "pick_rate": 0.28,
+          "ban_rate": 0.18
         },
         "7": {
-          "win_rate": 41.18,
-          "pick_rate": 0.28,
-          "ban_rate": 0.16
+          "win_rate": 44.69,
+          "pick_rate": 0.35,
+          "ban_rate": 0.23
         },
         "6": {
-          "win_rate": 46.25,
-          "pick_rate": 0.71,
-          "ban_rate": 0.5
+          "win_rate": 46.59,
+          "pick_rate": 0.79,
+          "ban_rate": 0.58
         },
         "5": {
-          "win_rate": 46.7,
-          "pick_rate": 1.69,
-          "ban_rate": 1.31
+          "win_rate": 46.74,
+          "pick_rate": 1.83,
+          "ban_rate": 1.43
         }
       },
       "7d": {
@@ -15381,34 +15381,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 48.06,
-          "pick_rate": 0.41,
-          "ban_rate": 0.75
+          "win_rate": 48.23,
+          "pick_rate": 0.42,
+          "ban_rate": 0.74
         },
         "9": {
-          "win_rate": 50.0,
-          "pick_rate": 0.49,
+          "win_rate": 61.82,
+          "pick_rate": 0.24,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 35.0,
-          "pick_rate": 0.27,
-          "ban_rate": 0.08
+          "win_rate": 44.37,
+          "pick_rate": 0.29,
+          "ban_rate": 0.1
         },
         "7": {
-          "win_rate": 44.52,
-          "pick_rate": 0.32,
-          "ban_rate": 0.13
+          "win_rate": 46.74,
+          "pick_rate": 0.34,
+          "ban_rate": 0.16
         },
         "6": {
-          "win_rate": 46.79,
-          "pick_rate": 0.37,
-          "ban_rate": 0.35
+          "win_rate": 47.35,
+          "pick_rate": 0.4,
+          "ban_rate": 0.42
         },
         "5": {
-          "win_rate": 48.52,
-          "pick_rate": 0.43,
-          "ban_rate": 0.91
+          "win_rate": 48.78,
+          "pick_rate": 0.44,
+          "ban_rate": 0.97
         }
       },
       "7d": {
@@ -15534,34 +15534,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 49.32,
-          "pick_rate": 0.44,
-          "ban_rate": 0.44
+          "win_rate": 49.28,
+          "pick_rate": 0.45,
+          "ban_rate": 0.46
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "win_rate": 50.0,
+          "pick_rate": 0.02,
+          "ban_rate": 0.13
         },
         "8": {
-          "win_rate": 52.38,
-          "pick_rate": 0.03,
-          "ban_rate": 0.08
+          "win_rate": 44.16,
+          "pick_rate": 0.09,
+          "ban_rate": 0.05
         },
         "7": {
-          "win_rate": 45.66,
-          "pick_rate": 0.11,
-          "ban_rate": 0.09
+          "win_rate": 47.9,
+          "pick_rate": 0.18,
+          "ban_rate": 0.1
         },
         "6": {
-          "win_rate": 48.64,
-          "pick_rate": 0.3,
-          "ban_rate": 0.29
+          "win_rate": 48.94,
+          "pick_rate": 0.34,
+          "ban_rate": 0.34
         },
         "5": {
-          "win_rate": 49.48,
-          "pick_rate": 0.5,
-          "ban_rate": 0.51
+          "win_rate": 49.44,
+          "pick_rate": 0.52,
+          "ban_rate": 0.55
         }
       },
       "7d": {
@@ -15688,34 +15688,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 46.69,
-          "pick_rate": 0.3,
-          "ban_rate": 0.43
+          "win_rate": 46.33,
+          "pick_rate": 0.31,
+          "ban_rate": 0.44
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
+          "win_rate": 50.0,
+          "pick_rate": 0.02,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 54.84,
-          "pick_rate": 0.08,
-          "ban_rate": 0.2
+          "win_rate": 46.63,
+          "pick_rate": 0.2,
+          "ban_rate": 0.17
         },
         "7": {
-          "win_rate": 43.64,
-          "pick_rate": 0.2,
+          "win_rate": 46.6,
+          "pick_rate": 0.22,
           "ban_rate": 0.16
         },
         "6": {
-          "win_rate": 45.87,
-          "pick_rate": 0.26,
-          "ban_rate": 0.32
+          "win_rate": 45.48,
+          "pick_rate": 0.28,
+          "ban_rate": 0.38
         },
         "5": {
-          "win_rate": 46.95,
-          "pick_rate": 0.32,
-          "ban_rate": 0.47
+          "win_rate": 46.79,
+          "pick_rate": 0.33,
+          "ban_rate": 0.5
         }
       },
       "7d": {
@@ -15841,34 +15841,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 50.46,
-          "pick_rate": 0.84,
-          "ban_rate": 1.22
+          "win_rate": 50.19,
+          "pick_rate": 0.81,
+          "ban_rate": 1.16
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.12,
-          "ban_rate": 0.0
+          "win_rate": 37.68,
+          "pick_rate": 0.61,
+          "ban_rate": 0.52
         },
         "8": {
-          "win_rate": 39.96,
-          "pick_rate": 1.2,
-          "ban_rate": 1.3
+          "win_rate": 49.63,
+          "pick_rate": 1.31,
+          "ban_rate": 1.8
         },
         "7": {
-          "win_rate": 48.85,
-          "pick_rate": 1.37,
-          "ban_rate": 1.7
+          "win_rate": 48.55,
+          "pick_rate": 1.27,
+          "ban_rate": 1.15
         },
         "6": {
-          "win_rate": 50.14,
-          "pick_rate": 1.09,
-          "ban_rate": 1.12
+          "win_rate": 49.98,
+          "pick_rate": 1.01,
+          "ban_rate": 1.04
         },
         "5": {
-          "win_rate": 50.66,
-          "pick_rate": 0.73,
-          "ban_rate": 1.26
+          "win_rate": 50.47,
+          "pick_rate": 0.67,
+          "ban_rate": 1.24
         }
       },
       "7d": {
@@ -15995,34 +15995,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 50.37,
-          "pick_rate": 1.03,
-          "ban_rate": 1.55
+          "win_rate": 50.27,
+          "pick_rate": 1.02,
+          "ban_rate": 1.59
         },
         "9": {
-          "win_rate": 100.0,
-          "pick_rate": 0.37,
-          "ban_rate": 0.0
+          "win_rate": 50.6,
+          "pick_rate": 2.24,
+          "ban_rate": 4.69
         },
         "8": {
-          "win_rate": 57.98,
-          "pick_rate": 1.67,
-          "ban_rate": 4.94
+          "win_rate": 55.29,
+          "pick_rate": 1.52,
+          "ban_rate": 3.05
         },
         "7": {
-          "win_rate": 55.18,
-          "pick_rate": 1.27,
-          "ban_rate": 2.32
+          "win_rate": 52.34,
+          "pick_rate": 1.19,
+          "ban_rate": 1.5
         },
         "6": {
-          "win_rate": 50.25,
+          "win_rate": 50.01,
           "pick_rate": 1.11,
-          "ban_rate": 1.17
+          "ban_rate": 1.31
         },
         "5": {
           "win_rate": 50.39,
-          "pick_rate": 1.0,
-          "ban_rate": 1.69
+          "pick_rate": 0.96,
+          "ban_rate": 1.77
         }
       },
       "7d": {
@@ -16148,34 +16148,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 56.36,
-          "pick_rate": 0.89,
-          "ban_rate": 1.29
+          "win_rate": 56.38,
+          "pick_rate": 0.92,
+          "ban_rate": 1.5
         },
         "9": {
-          "win_rate": 31.15,
-          "pick_rate": 7.52,
-          "ban_rate": 10.87
+          "win_rate": 54.41,
+          "pick_rate": 5.39,
+          "ban_rate": 20.6
         },
         "8": {
-          "win_rate": 60.79,
-          "pick_rate": 4.53,
-          "ban_rate": 13.77
+          "win_rate": 57.68,
+          "pick_rate": 3.2,
+          "ban_rate": 13.3
         },
         "7": {
-          "win_rate": 57.28,
-          "pick_rate": 2.94,
-          "ban_rate": 11.64
+          "win_rate": 56.88,
+          "pick_rate": 2.71,
+          "ban_rate": 10.97
         },
         "6": {
-          "win_rate": 57.99,
-          "pick_rate": 1.49,
-          "ban_rate": 2.91
+          "win_rate": 57.67,
+          "pick_rate": 1.33,
+          "ban_rate": 2.52
         },
         "5": {
-          "win_rate": 54.86,
-          "pick_rate": 0.64,
-          "ban_rate": 0.6
+          "win_rate": 54.42,
+          "pick_rate": 0.6,
+          "ban_rate": 0.59
         }
       },
       "7d": {
@@ -16301,34 +16301,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 48.14,
-          "pick_rate": 0.67,
-          "ban_rate": 0.3
+          "win_rate": 48.3,
+          "pick_rate": 0.69,
+          "ban_rate": 0.31
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "win_rate": 50.0,
+          "pick_rate": 0.01,
+          "ban_rate": 0.13
         },
         "8": {
-          "win_rate": 37.25,
-          "pick_rate": 0.06,
-          "ban_rate": 0.0
+          "win_rate": 44.14,
+          "pick_rate": 0.18,
+          "ban_rate": 0.02
         },
         "7": {
-          "win_rate": 45.26,
-          "pick_rate": 0.23,
-          "ban_rate": 0.04
+          "win_rate": 46.02,
+          "pick_rate": 0.32,
+          "ban_rate": 0.03
         },
         "6": {
-          "win_rate": 47.85,
-          "pick_rate": 0.47,
-          "ban_rate": 0.11
+          "win_rate": 48.13,
+          "pick_rate": 0.53,
+          "ban_rate": 0.14
         },
         "5": {
-          "win_rate": 48.22,
-          "pick_rate": 0.75,
-          "ban_rate": 0.37
+          "win_rate": 48.4,
+          "pick_rate": 0.81,
+          "ban_rate": 0.42
         }
       },
       "7d": {
@@ -16454,34 +16454,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 53.65,
-          "pick_rate": 1.77,
-          "ban_rate": 1.6
+          "win_rate": 53.54,
+          "pick_rate": 1.86,
+          "ban_rate": 1.94
         },
         "9": {
-          "win_rate": 57.45,
-          "pick_rate": 5.8,
-          "ban_rate": 4.35
+          "win_rate": 57.38,
+          "pick_rate": 5.39,
+          "ban_rate": 20.47
         },
         "8": {
-          "win_rate": 57.29,
-          "pick_rate": 4.23,
-          "ban_rate": 10.73
+          "win_rate": 52.92,
+          "pick_rate": 3.6,
+          "ban_rate": 7.37
         },
         "7": {
-          "win_rate": 52.92,
-          "pick_rate": 3.34,
-          "ban_rate": 5.94
+          "win_rate": 53.24,
+          "pick_rate": 3.55,
+          "ban_rate": 5.98
         },
         "6": {
           "win_rate": 54.41,
-          "pick_rate": 2.66,
-          "ban_rate": 3.05
+          "pick_rate": 2.59,
+          "ban_rate": 3.19
         },
         "5": {
-          "win_rate": 53.11,
-          "pick_rate": 1.42,
-          "ban_rate": 1.01
+          "win_rate": 52.46,
+          "pick_rate": 1.35,
+          "ban_rate": 1.0
         }
       },
       "7d": {
@@ -16608,34 +16608,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 49.17,
-          "pick_rate": 0.56,
-          "ban_rate": 0.78
+          "win_rate": 49.23,
+          "pick_rate": 0.55,
+          "ban_rate": 0.8
         },
         "9": {
-          "win_rate": 96.97,
-          "pick_rate": 4.07,
-          "ban_rate": 0.0
+          "win_rate": 60.82,
+          "pick_rate": 1.72,
+          "ban_rate": 2.74
         },
         "8": {
-          "win_rate": 62.86,
-          "pick_rate": 1.49,
-          "ban_rate": 1.78
+          "win_rate": 53.85,
+          "pick_rate": 1.17,
+          "ban_rate": 1.56
         },
         "7": {
-          "win_rate": 53.15,
-          "pick_rate": 1.03,
-          "ban_rate": 1.34
+          "win_rate": 51.65,
+          "pick_rate": 0.9,
+          "ban_rate": 1.21
         },
         "6": {
-          "win_rate": 49.61,
-          "pick_rate": 0.72,
-          "ban_rate": 1.07
+          "win_rate": 49.45,
+          "pick_rate": 0.67,
+          "ban_rate": 1.02
         },
         "5": {
-          "win_rate": 48.86,
-          "pick_rate": 0.5,
-          "ban_rate": 0.66
+          "win_rate": 48.88,
+          "pick_rate": 0.47,
+          "ban_rate": 0.64
         }
       },
       "7d": {
@@ -16761,34 +16761,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 44.34,
-          "pick_rate": 1.95,
-          "ban_rate": 4.81
+          "win_rate": 44.21,
+          "pick_rate": 1.96,
+          "ban_rate": 4.91
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "win_rate": 60.0,
+          "pick_rate": 0.09,
+          "ban_rate": 0.39
         },
         "8": {
-          "win_rate": 47.06,
-          "pick_rate": 0.25,
-          "ban_rate": 0.53
+          "win_rate": 43.16,
+          "pick_rate": 0.52,
+          "ban_rate": 0.69
         },
         "7": {
-          "win_rate": 42.26,
-          "pick_rate": 0.61,
-          "ban_rate": 0.67
+          "win_rate": 40.7,
+          "pick_rate": 0.73,
+          "ban_rate": 0.98
         },
         "6": {
-          "win_rate": 41.91,
-          "pick_rate": 1.5,
-          "ban_rate": 3.1
+          "win_rate": 42.15,
+          "pick_rate": 1.67,
+          "ban_rate": 3.77
         },
         "5": {
-          "win_rate": 45.01,
-          "pick_rate": 2.14,
-          "ban_rate": 5.5
+          "win_rate": 45.26,
+          "pick_rate": 2.19,
+          "ban_rate": 5.77
         }
       },
       "7d": {
@@ -16914,34 +16914,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 47.38,
-          "pick_rate": 1.56,
-          "ban_rate": 24.06
+          "win_rate": 47.27,
+          "pick_rate": 1.52,
+          "ban_rate": 24.52
         },
         "9": {
-          "win_rate": 54.55,
-          "pick_rate": 1.36,
-          "ban_rate": 15.22
+          "win_rate": 47.66,
+          "pick_rate": 1.61,
+          "ban_rate": 17.47
         },
         "8": {
-          "win_rate": 48.4,
-          "pick_rate": 1.51,
-          "ban_rate": 16.56
+          "win_rate": 49.44,
+          "pick_rate": 1.36,
+          "ban_rate": 18.27
         },
         "7": {
-          "win_rate": 47.64,
-          "pick_rate": 1.33,
-          "ban_rate": 22.7
+          "win_rate": 47.29,
+          "pick_rate": 1.4,
+          "ban_rate": 25.06
         },
         "6": {
-          "win_rate": 47.15,
-          "pick_rate": 1.64,
+          "win_rate": 47.08,
+          "pick_rate": 1.61,
           "ban_rate": 30.65
         },
         "5": {
-          "win_rate": 47.47,
-          "pick_rate": 1.52,
-          "ban_rate": 21.5
+          "win_rate": 47.4,
+          "pick_rate": 1.46,
+          "ban_rate": 20.49
         }
       },
       "7d": {
@@ -17068,34 +17068,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 48.23,
-          "pick_rate": 0.67,
+          "win_rate": 47.91,
+          "pick_rate": 0.65,
           "ban_rate": 0.35
         },
         "9": {
-          "win_rate": 85.71,
-          "pick_rate": 0.86,
-          "ban_rate": 0.0
+          "win_rate": 40.68,
+          "pick_rate": 0.26,
+          "ban_rate": 0.26
         },
         "8": {
-          "win_rate": 58.5,
-          "pick_rate": 0.73,
-          "ban_rate": 0.49
+          "win_rate": 49.81,
+          "pick_rate": 0.78,
+          "ban_rate": 0.41
         },
         "7": {
-          "win_rate": 49.04,
-          "pick_rate": 0.78,
-          "ban_rate": 0.58
+          "win_rate": 47.78,
+          "pick_rate": 0.73,
+          "ban_rate": 0.36
         },
         "6": {
-          "win_rate": 48.33,
-          "pick_rate": 0.72,
+          "win_rate": 47.95,
+          "pick_rate": 0.69,
           "ban_rate": 0.29
         },
         "5": {
-          "win_rate": 48.18,
-          "pick_rate": 0.65,
-          "ban_rate": 0.38
+          "win_rate": 47.88,
+          "pick_rate": 0.63,
+          "ban_rate": 0.39
         }
       },
       "7d": {
@@ -17221,34 +17221,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 49.57,
-          "pick_rate": 1.11,
+          "win_rate": 49.46,
+          "pick_rate": 1.13,
           "ban_rate": 1.91
         },
         "9": {
-          "win_rate": 92.86,
-          "pick_rate": 1.73,
-          "ban_rate": 0.0
+          "win_rate": 65.79,
+          "pick_rate": 1.01,
+          "ban_rate": 0.39
         },
         "8": {
-          "win_rate": 58.62,
-          "pick_rate": 0.47,
-          "ban_rate": 0.36
+          "win_rate": 46.54,
+          "pick_rate": 0.58,
+          "ban_rate": 0.15
         },
         "7": {
-          "win_rate": 47.73,
-          "pick_rate": 0.54,
-          "ban_rate": 0.16
+          "win_rate": 48.05,
+          "pick_rate": 0.65,
+          "ban_rate": 0.21
         },
         "6": {
-          "win_rate": 48.6,
-          "pick_rate": 0.93,
-          "ban_rate": 0.88
+          "win_rate": 48.82,
+          "pick_rate": 1.02,
+          "ban_rate": 1.09
         },
         "5": {
-          "win_rate": 49.87,
-          "pick_rate": 1.19,
-          "ban_rate": 2.32
+          "win_rate": 49.84,
+          "pick_rate": 1.21,
+          "ban_rate": 2.49
         }
       },
       "7d": {
@@ -17374,34 +17374,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 46.72,
-          "pick_rate": 0.25,
+          "win_rate": 46.71,
+          "pick_rate": 0.26,
           "ban_rate": 0.11
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
+          "win_rate": 54.55,
+          "pick_rate": 0.05,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 62.3,
-          "pick_rate": 0.08,
-          "ban_rate": 0.04
+          "win_rate": 46.88,
+          "pick_rate": 0.11,
+          "ban_rate": 0.02
         },
         "7": {
-          "win_rate": 49.59,
-          "pick_rate": 0.13,
+          "win_rate": 46.14,
+          "pick_rate": 0.16,
           "ban_rate": 0.01
         },
         "6": {
-          "win_rate": 47.07,
+          "win_rate": 46.97,
           "pick_rate": 0.2,
           "ban_rate": 0.04
         },
         "5": {
-          "win_rate": 46.62,
-          "pick_rate": 0.28,
-          "ban_rate": 0.14
+          "win_rate": 46.61,
+          "pick_rate": 0.29,
+          "ban_rate": 0.16
         }
       },
       "7d": {
@@ -17528,34 +17528,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 45.74,
-          "pick_rate": 1.56,
-          "ban_rate": 1.2
+          "win_rate": 46.0,
+          "pick_rate": 1.53,
+          "ban_rate": 1.26
         },
         "9": {
           "win_rate": 0.0,
-          "pick_rate": 0.12,
-          "ban_rate": 0.0
+          "pick_rate": 0.0,
+          "ban_rate": 0.13
         },
         "8": {
-          "win_rate": 30.77,
-          "pick_rate": 0.02,
-          "ban_rate": 0.12
+          "win_rate": 36.47,
+          "pick_rate": 0.15,
+          "ban_rate": 0.15
         },
         "7": {
-          "win_rate": 37.18,
-          "pick_rate": 0.17,
-          "ban_rate": 0.21
+          "win_rate": 41.21,
+          "pick_rate": 0.27,
+          "ban_rate": 0.24
         },
         "6": {
-          "win_rate": 43.6,
-          "pick_rate": 0.86,
-          "ban_rate": 0.77
+          "win_rate": 44.37,
+          "pick_rate": 1.0,
+          "ban_rate": 0.91
         },
         "5": {
-          "win_rate": 46.14,
-          "pick_rate": 1.84,
-          "ban_rate": 1.37
+          "win_rate": 46.58,
+          "pick_rate": 1.91,
+          "ban_rate": 1.52
         }
       },
       "7d": {
@@ -17681,7 +17681,7 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 46.32,
+          "win_rate": 46.56,
           "pick_rate": 1.06,
           "ban_rate": 0.48
         },
@@ -17691,24 +17691,24 @@
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 30.77,
-          "pick_rate": 0.02,
-          "ban_rate": 0.0
+          "win_rate": 30.43,
+          "pick_rate": 0.07,
+          "ban_rate": 0.03
         },
         "7": {
-          "win_rate": 32.89,
-          "pick_rate": 0.14,
-          "ban_rate": 0.04
+          "win_rate": 38.2,
+          "pick_rate": 0.16,
+          "ban_rate": 0.05
         },
         "6": {
-          "win_rate": 42.68,
-          "pick_rate": 0.49,
-          "ban_rate": 0.13
+          "win_rate": 43.92,
+          "pick_rate": 0.58,
+          "ban_rate": 0.15
         },
         "5": {
-          "win_rate": 46.86,
-          "pick_rate": 1.28,
-          "ban_rate": 0.62
+          "win_rate": 47.29,
+          "pick_rate": 1.4,
+          "ban_rate": 0.71
         }
       },
       "7d": {
@@ -17835,34 +17835,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 43.62,
-          "pick_rate": 0.44,
+          "win_rate": 43.75,
+          "pick_rate": 0.45,
           "ban_rate": 0.22
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.37,
-          "ban_rate": 0.0
+          "win_rate": 33.33,
+          "pick_rate": 0.07,
+          "ban_rate": 0.39
         },
         "8": {
-          "win_rate": 61.98,
-          "pick_rate": 0.15,
-          "ban_rate": 0.0
-        },
-        "7": {
-          "win_rate": 50.77,
-          "pick_rate": 0.15,
+          "win_rate": 53.7,
+          "pick_rate": 0.13,
           "ban_rate": 0.05
         },
+        "7": {
+          "win_rate": 46.61,
+          "pick_rate": 0.13,
+          "ban_rate": 0.04
+        },
         "6": {
-          "win_rate": 42.15,
-          "pick_rate": 0.21,
-          "ban_rate": 0.09
+          "win_rate": 41.95,
+          "pick_rate": 0.25,
+          "ban_rate": 0.1
         },
         "5": {
-          "win_rate": 43.84,
-          "pick_rate": 0.53,
-          "ban_rate": 0.27
+          "win_rate": 44.23,
+          "pick_rate": 0.59,
+          "ban_rate": 0.31
         }
       },
       "7d": {
@@ -17988,34 +17988,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 46.98,
+          "win_rate": 47.13,
           "pick_rate": 0.12,
           "ban_rate": 0.05
         },
         "9": {
           "win_rate": 0.0,
-          "pick_rate": 0.0,
+          "pick_rate": 0.01,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 50.0,
-          "pick_rate": 0.01,
-          "ban_rate": 0.04
+          "win_rate": 51.25,
+          "pick_rate": 0.04,
+          "ban_rate": 0.01
         },
         "7": {
-          "win_rate": 47.9,
-          "pick_rate": 0.06,
-          "ban_rate": 0.02
+          "win_rate": 46.19,
+          "pick_rate": 0.08,
+          "ban_rate": 0.01
         },
         "6": {
-          "win_rate": 45.84,
+          "win_rate": 46.31,
           "pick_rate": 0.11,
           "ban_rate": 0.03
         },
         "5": {
-          "win_rate": 47.34,
+          "win_rate": 47.58,
           "pick_rate": 0.13,
-          "ban_rate": 0.05
+          "ban_rate": 0.06
         }
       },
       "7d": {
@@ -18141,8 +18141,8 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 46.43,
-          "pick_rate": 0.51,
+          "win_rate": 46.34,
+          "pick_rate": 0.52,
           "ban_rate": 0.32
         },
         "9": {
@@ -18151,24 +18151,24 @@
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 31.43,
-          "pick_rate": 0.04,
-          "ban_rate": 0.04
+          "win_rate": 40.16,
+          "pick_rate": 0.2,
+          "ban_rate": 0.08
         },
         "7": {
-          "win_rate": 41.85,
-          "pick_rate": 0.25,
+          "win_rate": 44.09,
+          "pick_rate": 0.29,
           "ban_rate": 0.1
         },
         "6": {
-          "win_rate": 46.25,
-          "pick_rate": 0.37,
-          "ban_rate": 0.17
+          "win_rate": 46.32,
+          "pick_rate": 0.4,
+          "ban_rate": 0.2
         },
         "5": {
-          "win_rate": 46.48,
-          "pick_rate": 0.57,
-          "ban_rate": 0.37
+          "win_rate": 46.38,
+          "pick_rate": 0.61,
+          "ban_rate": 0.41
         }
       },
       "7d": {
@@ -18294,34 +18294,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 45.14,
-          "pick_rate": 1.1,
-          "ban_rate": 2.92
+          "win_rate": 45.26,
+          "pick_rate": 1.08,
+          "ban_rate": 3.03
         },
         "9": {
-          "win_rate": 68.75,
-          "pick_rate": 1.97,
-          "ban_rate": 0.0
+          "win_rate": 51.98,
+          "pick_rate": 0.79,
+          "ban_rate": 0.13
         },
         "8": {
-          "win_rate": 65.28,
-          "pick_rate": 0.8,
-          "ban_rate": 0.57
+          "win_rate": 54.18,
+          "pick_rate": 0.73,
+          "ban_rate": 0.47
         },
         "7": {
-          "win_rate": 50.54,
-          "pick_rate": 0.65,
-          "ban_rate": 0.54
+          "win_rate": 45.72,
+          "pick_rate": 0.64,
+          "ban_rate": 0.52
         },
         "6": {
-          "win_rate": 45.27,
-          "pick_rate": 0.95,
-          "ban_rate": 1.73
+          "win_rate": 45.3,
+          "pick_rate": 0.97,
+          "ban_rate": 1.97
         },
         "5": {
-          "win_rate": 45.08,
-          "pick_rate": 1.16,
-          "ban_rate": 3.4
+          "win_rate": 45.22,
+          "pick_rate": 1.17,
+          "ban_rate": 3.79
         }
       },
       "7d": {
@@ -18448,34 +18448,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 48.14,
+          "win_rate": 48.3,
           "pick_rate": 2.1,
-          "ban_rate": 7.27
+          "ban_rate": 7.46
         },
         "9": {
-          "win_rate": 50.0,
-          "pick_rate": 0.49,
-          "ban_rate": 6.52
+          "win_rate": 70.61,
+          "pick_rate": 1.39,
+          "ban_rate": 2.61
         },
         "8": {
-          "win_rate": 57.95,
-          "pick_rate": 1.52,
-          "ban_rate": 2.75
+          "win_rate": 46.79,
+          "pick_rate": 1.2,
+          "ban_rate": 3.82
         },
         "7": {
-          "win_rate": 47.17,
-          "pick_rate": 1.21,
-          "ban_rate": 3.74
+          "win_rate": 48.01,
+          "pick_rate": 1.24,
+          "ban_rate": 3.73
         },
         "6": {
-          "win_rate": 47.74,
-          "pick_rate": 1.84,
-          "ban_rate": 5.07
+          "win_rate": 48.06,
+          "pick_rate": 1.96,
+          "ban_rate": 5.81
         },
         "5": {
-          "win_rate": 48.26,
+          "win_rate": 48.45,
           "pick_rate": 2.21,
-          "ban_rate": 8.15
+          "ban_rate": 8.64
         }
       },
       "7d": {
@@ -18601,34 +18601,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 48.42,
-          "pick_rate": 1.04,
-          "ban_rate": 7.98
+          "win_rate": 48.3,
+          "pick_rate": 1.0,
+          "ban_rate": 8.22
         },
         "9": {
-          "win_rate": 0.0,
+          "win_rate": 42.31,
           "pick_rate": 0.12,
-          "ban_rate": 2.17
+          "ban_rate": 0.39
         },
         "8": {
-          "win_rate": 35.48,
-          "pick_rate": 0.23,
-          "ban_rate": 1.62
+          "win_rate": 43.75,
+          "pick_rate": 0.58,
+          "ban_rate": 3.82
         },
         "7": {
-          "win_rate": 43.97,
-          "pick_rate": 0.65,
-          "ban_rate": 3.31
+          "win_rate": 45.8,
+          "pick_rate": 0.7,
+          "ban_rate": 4.47
         },
         "6": {
-          "win_rate": 47.07,
-          "pick_rate": 0.9,
-          "ban_rate": 7.57
+          "win_rate": 47.55,
+          "pick_rate": 0.91,
+          "ban_rate": 8.31
         },
         "5": {
-          "win_rate": 48.88,
-          "pick_rate": 1.09,
-          "ban_rate": 8.17
+          "win_rate": 48.76,
+          "pick_rate": 1.07,
+          "ban_rate": 8.25
         }
       },
       "7d": {
@@ -18755,34 +18755,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 51.38,
+          "win_rate": 51.45,
           "pick_rate": 0.57,
-          "ban_rate": 5.37
+          "ban_rate": 5.98
         },
         "9": {
-          "win_rate": 77.78,
-          "pick_rate": 1.11,
-          "ban_rate": 69.57
+          "win_rate": 65.4,
+          "pick_rate": 2.45,
+          "ban_rate": 67.14
         },
         "8": {
-          "win_rate": 65.16,
-          "pick_rate": 2.08,
-          "ban_rate": 54.53
+          "win_rate": 60.54,
+          "pick_rate": 1.39,
+          "ban_rate": 46.54
         },
         "7": {
-          "win_rate": 59.43,
-          "pick_rate": 1.26,
-          "ban_rate": 46.46
+          "win_rate": 56.91,
+          "pick_rate": 1.15,
+          "ban_rate": 42.03
         },
         "6": {
-          "win_rate": 53.25,
-          "pick_rate": 0.81,
-          "ban_rate": 13.8
+          "win_rate": 52.57,
+          "pick_rate": 0.73,
+          "ban_rate": 11.35
         },
         "5": {
-          "win_rate": 50.03,
-          "pick_rate": 0.48,
-          "ban_rate": 1.86
+          "win_rate": 49.84,
+          "pick_rate": 0.44,
+          "ban_rate": 1.51
         }
       },
       "7d": {
@@ -18908,33 +18908,33 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 53.96,
-          "pick_rate": 0.62,
-          "ban_rate": 0.51
+          "win_rate": 53.86,
+          "pick_rate": 0.64,
+          "ban_rate": 0.53
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "win_rate": 59.72,
+          "pick_rate": 0.32,
+          "ban_rate": 0.13
         },
         "8": {
-          "win_rate": 46.87,
-          "pick_rate": 0.61,
-          "ban_rate": 0.2
+          "win_rate": 49.15,
+          "pick_rate": 0.75,
+          "ban_rate": 0.57
         },
         "7": {
-          "win_rate": 49.83,
-          "pick_rate": 0.7,
-          "ban_rate": 0.46
+          "win_rate": 50.92,
+          "pick_rate": 0.84,
+          "ban_rate": 0.56
         },
         "6": {
-          "win_rate": 52.93,
-          "pick_rate": 0.89,
-          "ban_rate": 0.61
+          "win_rate": 53.38,
+          "pick_rate": 0.86,
+          "ban_rate": 0.63
         },
         "5": {
-          "win_rate": 54.68,
-          "pick_rate": 0.52,
+          "win_rate": 54.57,
+          "pick_rate": 0.48,
           "ban_rate": 0.47
         }
       },
@@ -19061,34 +19061,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 43.05,
-          "pick_rate": 1.15,
-          "ban_rate": 2.91
+          "win_rate": 43.19,
+          "pick_rate": 1.14,
+          "ban_rate": 3.02
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
+          "win_rate": 65.52,
+          "pick_rate": 0.13,
           "ban_rate": 0.0
         },
         "8": {
-          "win_rate": 61.76,
-          "pick_rate": 0.08,
-          "ban_rate": 0.16
+          "win_rate": 47.48,
+          "pick_rate": 0.24,
+          "ban_rate": 0.55
         },
         "7": {
-          "win_rate": 44.77,
-          "pick_rate": 0.21,
-          "ban_rate": 0.54
+          "win_rate": 40.37,
+          "pick_rate": 0.28,
+          "ban_rate": 0.85
         },
         "6": {
-          "win_rate": 41.86,
-          "pick_rate": 0.7,
-          "ban_rate": 1.96
+          "win_rate": 42.52,
+          "pick_rate": 0.8,
+          "ban_rate": 2.29
         },
         "5": {
-          "win_rate": 43.3,
-          "pick_rate": 1.33,
-          "ban_rate": 3.29
+          "win_rate": 43.45,
+          "pick_rate": 1.39,
+          "ban_rate": 3.56
         }
       },
       "7d": {
@@ -19215,34 +19215,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 48.41,
-          "pick_rate": 0.81,
-          "ban_rate": 1.86
+          "win_rate": 48.35,
+          "pick_rate": 0.82,
+          "ban_rate": 1.97
         },
         "9": {
-          "win_rate": 66.67,
-          "pick_rate": 3.33,
-          "ban_rate": 10.87
+          "win_rate": 55.28,
+          "pick_rate": 2.52,
+          "ban_rate": 6.39
         },
         "8": {
-          "win_rate": 49.8,
-          "pick_rate": 1.53,
-          "ban_rate": 4.17
+          "win_rate": 50.01,
+          "pick_rate": 1.13,
+          "ban_rate": 3.31
         },
         "7": {
-          "win_rate": 47.59,
-          "pick_rate": 1.05,
-          "ban_rate": 2.74
+          "win_rate": 46.78,
+          "pick_rate": 0.99,
+          "ban_rate": 1.96
         },
         "6": {
-          "win_rate": 46.82,
-          "pick_rate": 0.95,
-          "ban_rate": 1.75
+          "win_rate": 47.34,
+          "pick_rate": 0.96,
+          "ban_rate": 1.91
         },
         "5": {
-          "win_rate": 49.2,
-          "pick_rate": 0.75,
-          "ban_rate": 1.89
+          "win_rate": 49.28,
+          "pick_rate": 0.73,
+          "ban_rate": 2.0
         }
       },
       "7d": {
@@ -19369,34 +19369,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 47.83,
+          "win_rate": 47.76,
           "pick_rate": 0.23,
-          "ban_rate": 0.81
+          "ban_rate": 0.82
         },
         "9": {
-          "win_rate": 44.44,
-          "pick_rate": 2.22,
-          "ban_rate": 8.7
+          "win_rate": 43.88,
+          "pick_rate": 0.62,
+          "ban_rate": 4.17
         },
         "8": {
-          "win_rate": 54.91,
-          "pick_rate": 0.79,
-          "ban_rate": 5.02
+          "win_rate": 52.83,
+          "pick_rate": 0.69,
+          "ban_rate": 3.4
         },
         "7": {
-          "win_rate": 51.49,
-          "pick_rate": 0.63,
-          "ban_rate": 3.7
+          "win_rate": 48.17,
+          "pick_rate": 0.51,
+          "ban_rate": 2.75
         },
         "6": {
-          "win_rate": 47.67,
-          "pick_rate": 0.33,
-          "ban_rate": 1.5
+          "win_rate": 47.49,
+          "pick_rate": 0.3,
+          "ban_rate": 1.28
         },
         "5": {
-          "win_rate": 47.87,
-          "pick_rate": 0.19,
-          "ban_rate": 0.53
+          "win_rate": 47.99,
+          "pick_rate": 0.17,
+          "ban_rate": 0.46
         }
       },
       "7d": {
@@ -19522,34 +19522,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 48.1,
-          "pick_rate": 1.02,
-          "ban_rate": 1.76
+          "win_rate": 47.73,
+          "pick_rate": 1.01,
+          "ban_rate": 1.79
         },
         "9": {
-          "win_rate": 40.0,
-          "pick_rate": 0.62,
-          "ban_rate": 0.0
+          "win_rate": 31.61,
+          "pick_rate": 0.69,
+          "ban_rate": 3.13
         },
         "8": {
-          "win_rate": 49.39,
-          "pick_rate": 1.12,
-          "ban_rate": 5.47
+          "win_rate": 49.89,
+          "pick_rate": 0.93,
+          "ban_rate": 3.83
         },
         "7": {
-          "win_rate": 50.99,
-          "pick_rate": 0.91,
-          "ban_rate": 4.04
+          "win_rate": 46.11,
+          "pick_rate": 0.93,
+          "ban_rate": 3.34
         },
         "6": {
-          "win_rate": 46.93,
-          "pick_rate": 1.2,
-          "ban_rate": 2.34
+          "win_rate": 46.96,
+          "pick_rate": 1.17,
+          "ban_rate": 2.17
         },
         "5": {
-          "win_rate": 48.66,
-          "pick_rate": 0.95,
-          "ban_rate": 1.52
+          "win_rate": 48.42,
+          "pick_rate": 0.91,
+          "ban_rate": 1.5
         }
       },
       "7d": {
@@ -19675,34 +19675,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 43.43,
+          "win_rate": 43.72,
           "pick_rate": 0.53,
           "ban_rate": 0.3
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.0,
-          "ban_rate": 0.0
+          "win_rate": 50.0,
+          "pick_rate": 0.01,
+          "ban_rate": 0.13
         },
         "8": {
-          "win_rate": 45.45,
-          "pick_rate": 0.01,
-          "ban_rate": 0.16
+          "win_rate": 42.41,
+          "pick_rate": 0.02,
+          "ban_rate": 0.13
         },
         "7": {
-          "win_rate": 34.93,
-          "pick_rate": 0.06,
-          "ban_rate": 0.09
+          "win_rate": 39.21,
+          "pick_rate": 0.07,
+          "ban_rate": 0.07
         },
         "6": {
-          "win_rate": 40.43,
-          "pick_rate": 0.23,
-          "ban_rate": 0.14
+          "win_rate": 41.44,
+          "pick_rate": 0.27,
+          "ban_rate": 0.15
         },
         "5": {
-          "win_rate": 43.84,
-          "pick_rate": 0.66,
-          "ban_rate": 0.37
+          "win_rate": 44.31,
+          "pick_rate": 0.71,
+          "ban_rate": 0.4
         }
       },
       "7d": {
@@ -19828,33 +19828,33 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 45.15,
-          "pick_rate": 0.2,
+          "win_rate": 44.99,
+          "pick_rate": 0.19,
           "ban_rate": 0.09
         },
         "9": {
-          "win_rate": 0.0,
-          "pick_rate": 0.12,
-          "ban_rate": 0.0
+          "win_rate": 58.13,
+          "pick_rate": 0.71,
+          "ban_rate": 0.39
         },
         "8": {
-          "win_rate": 59.19,
-          "pick_rate": 0.79,
-          "ban_rate": 0.32
+          "win_rate": 52.87,
+          "pick_rate": 0.48,
+          "ban_rate": 0.23
         },
         "7": {
-          "win_rate": 49.23,
-          "pick_rate": 0.47,
-          "ban_rate": 0.35
+          "win_rate": 46.95,
+          "pick_rate": 0.43,
+          "ban_rate": 0.27
         },
         "6": {
-          "win_rate": 45.1,
-          "pick_rate": 0.32,
+          "win_rate": 44.87,
+          "pick_rate": 0.27,
           "ban_rate": 0.11
         },
         "5": {
-          "win_rate": 45.1,
-          "pick_rate": 0.16,
+          "win_rate": 44.92,
+          "pick_rate": 0.13,
           "ban_rate": 0.07
         }
       },
@@ -19981,34 +19981,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 44.46,
+          "win_rate": 44.29,
           "pick_rate": 0.6,
-          "ban_rate": 1.78
+          "ban_rate": 1.82
         },
         "9": {
-          "win_rate": 55.0,
-          "pick_rate": 2.47,
-          "ban_rate": 45.65
+          "win_rate": 70.51,
+          "pick_rate": 1.31,
+          "ban_rate": 49.41
         },
         "8": {
-          "win_rate": 68.79,
-          "pick_rate": 1.48,
-          "ban_rate": 27.29
+          "win_rate": 60.07,
+          "pick_rate": 1.2,
+          "ban_rate": 11.96
         },
         "7": {
-          "win_rate": 56.3,
-          "pick_rate": 1.04,
-          "ban_rate": 9.6
+          "win_rate": 51.01,
+          "pick_rate": 0.87,
+          "ban_rate": 5.44
         },
         "6": {
-          "win_rate": 45.88,
-          "pick_rate": 0.7,
-          "ban_rate": 1.86
+          "win_rate": 44.88,
+          "pick_rate": 0.68,
+          "ban_rate": 1.75
         },
         "5": {
-          "win_rate": 43.63,
-          "pick_rate": 0.56,
-          "ban_rate": 1.7
+          "win_rate": 43.48,
+          "pick_rate": 0.54,
+          "ban_rate": 1.75
         }
       },
       "7d": {
@@ -20134,34 +20134,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 44.63,
-          "pick_rate": 1.38,
-          "ban_rate": 1.49
+          "win_rate": 44.23,
+          "pick_rate": 1.41,
+          "ban_rate": 1.53
         },
         "9": {
-          "win_rate": 84.62,
-          "pick_rate": 3.21,
-          "ban_rate": 2.17
+          "win_rate": 63.92,
+          "pick_rate": 2.43,
+          "ban_rate": 5.74
         },
         "8": {
-          "win_rate": 49.93,
-          "pick_rate": 2.71,
-          "ban_rate": 8.74
+          "win_rate": 53.43,
+          "pick_rate": 2.67,
+          "ban_rate": 15.0
         },
         "7": {
-          "win_rate": 51.03,
-          "pick_rate": 2.61,
-          "ban_rate": 12.15
+          "win_rate": 49.13,
+          "pick_rate": 2.47,
+          "ban_rate": 9.11
         },
         "6": {
-          "win_rate": 47.79,
-          "pick_rate": 1.67,
-          "ban_rate": 1.42
+          "win_rate": 46.19,
+          "pick_rate": 1.57,
+          "ban_rate": 1.12
         },
         "5": {
-          "win_rate": 42.93,
+          "win_rate": 42.37,
           "pick_rate": 1.27,
-          "ban_rate": 1.46
+          "ban_rate": 1.59
         }
       },
       "7d": {
@@ -20245,34 +20245,34 @@
     "history": {
       "1d": {
         "101": {
-          "win_rate": 53.24,
-          "pick_rate": 0.84,
-          "ban_rate": 55.25
+          "win_rate": 53.07,
+          "pick_rate": 0.81,
+          "ban_rate": 56.69
         },
         "9": {
-          "win_rate": 58.33,
-          "pick_rate": 4.44,
-          "ban_rate": 47.83
+          "win_rate": 49.33,
+          "pick_rate": 3.95,
+          "ban_rate": 53.72
         },
         "8": {
-          "win_rate": 54.46,
-          "pick_rate": 2.62,
-          "ban_rate": 60.57
+          "win_rate": 48.02,
+          "pick_rate": 1.71,
+          "ban_rate": 65.28
         },
         "7": {
-          "win_rate": 47.64,
-          "pick_rate": 1.41,
-          "ban_rate": 70.32
+          "win_rate": 47.95,
+          "pick_rate": 1.24,
+          "ban_rate": 76.69
         },
         "6": {
-          "win_rate": 51.93,
-          "pick_rate": 1.04,
-          "ban_rate": 76.96
+          "win_rate": 52.64,
+          "pick_rate": 0.99,
+          "ban_rate": 76.37
         },
         "5": {
-          "win_rate": 54.0,
-          "pick_rate": 0.76,
-          "ban_rate": 46.71
+          "win_rate": 53.72,
+          "pick_rate": 0.69,
+          "ban_rate": 43.26
         }
       },
       "7d": {
